@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "fl-anho",
+    "state": "FL",
+    "code": "ANHO",
+    "name": "ACADEMY FOR NURSING AND HEALTH OCCUPATIONS",
+    "scnsInstitutionValue": "136",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-aceir",
+    "state": "FL",
+    "code": "ACEIR",
+    "name": "ADULT AND COMMUNITY EDUCATION-INDIAN RIVER (INACTIVE AS OF 10/20/25)",
+    "scnsInstitutionValue": "135",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ac",
+    "state": "FL",
+    "code": "AC",
+    "name": "ALTIERUS CAREER COLLEGE (INACTIVE AS OF 8/29/18)",
+    "scnsInstitutionValue": "66",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-altc",
+    "state": "FL",
+    "code": "ALTC",
+    "name": "APARICIO-LEVY TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "133",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-aifl",
+    "state": "FL",
+    "code": "AIFL",
+    "name": "ART INSTITUTE OF FT LAUDERDALE (INACTIVE AS OF 5/23/19)",
+    "scnsInstitutionValue": "65",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-atc",
+    "state": "FL",
+    "code": "ATC",
+    "name": "ATLANTIC TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "67",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-au",
+    "state": "FL",
+    "code": "AU",
+    "name": "ATLANTIS UNIVERSITY",
+    "scnsInstitutionValue": "142",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-bu",
+    "state": "FL",
+    "code": "BU",
+    "name": "BARRY UNIVERSITY",
+    "scnsInstitutionValue": "153",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-bbtc",
+    "state": "FL",
+    "code": "BBTC",
+    "name": "BIG BEND TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "81",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hbtc",
+    "state": "FL",
+    "code": "HBTC",
+    "name": "BREWSTER TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "97",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-bc",
+    "state": "FL",
+    "code": "BC",
+    "name": "BROWARD COLLEGE",
+    "scnsInstitutionValue": "26",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-bmc",
+    "state": "FL",
+    "code": "BMC",
+    "name": "BROWN MACKIE COLLEGE (INACTIVE AS OF 6/13/17)",
+    "scnsInstitutionValue": "130",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ccht",
+    "state": "FL",
+    "code": "CCHT",
+    "name": "CAMBRIDGE COLLEGE OF HEALTHCARE &amp; TECHNOLOGY",
+    "scnsInstitutionValue": "169",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cctc",
+    "state": "FL",
+    "code": "CCTC",
+    "name": "CAPE CORAL TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "115",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cbt",
+    "state": "FL",
+    "code": "CBT",
+    "name": "CBT TECHNOLOGY INSTITUTE",
+    "scnsInstitutionValue": "110",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ctc",
+    "state": "FL",
+    "code": "CTC",
+    "name": "CHARLOTTE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "30",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cc",
+    "state": "FL",
+    "code": "CC",
+    "name": "CHIPOLA COLLEGE",
+    "scnsInstitutionValue": "94",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cic",
+    "state": "FL",
+    "code": "CIC",
+    "name": "CITY COLLEGE (INACTIVE AS OF 6/30/25)",
+    "scnsInstitutionValue": "24",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ccc",
+    "state": "FL",
+    "code": "CCC",
+    "name": "CITY COLLEGE-CASSELBERRY (INACTIVE AS OF 4/1/10)",
+    "scnsInstitutionValue": "43",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cps",
+    "state": "FL",
+    "code": "CPS",
+    "name": "COLLEGE FOR PROF. STUDIES (INACTIVE AS OF 1/1/07)",
+    "scnsInstitutionValue": "84",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cf",
+    "state": "FL",
+    "code": "CF",
+    "name": "COLLEGE OF CENTRAL FLORIDA",
+    "scnsInstitutionValue": "69",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cmvc",
+    "state": "FL",
+    "code": "CMVC",
+    "name": "COMPU-MED VOCATIONAL CAREERS",
+    "scnsInstitutionValue": "163",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-csri",
+    "state": "FL",
+    "code": "CSRI",
+    "name": "CORAL SPRINGS REGIONAL INSTITUTE OF PUBLIC SAFETY",
+    "scnsInstitutionValue": "151",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-dadec",
+    "state": "FL",
+    "code": "DADEC",
+    "name": "D.A. DORSEY TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "134",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-dmc",
+    "state": "FL",
+    "code": "DMC",
+    "name": "DADE MEDICAL COLLEGE (INACTIVE AS OF 12/30/15)",
+    "scnsInstitutionValue": "131",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-dc",
+    "state": "FL",
+    "code": "DC",
+    "name": "DAYTONA COLLEGE",
+    "scnsInstitutionValue": "141",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-dsc",
+    "state": "FL",
+    "code": "DSC",
+    "name": "DAYTONA STATE COLLEGE",
+    "scnsInstitutionValue": "56",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-doral",
+    "state": "FL",
+    "code": "DORAL",
+    "name": "DORAL COLLEGE",
+    "scnsInstitutionValue": "156",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-efsc",
+    "state": "FL",
+    "code": "EFSC",
+    "name": "EASTERN FLORIDA STATE COLLEGE",
+    "scnsInstitutionValue": "68",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-edut",
+    "state": "FL",
+    "code": "EDUT",
+    "name": "EDUTECH CENTERS (INACTIVE AS OF 10/22/07)",
+    "scnsInstitutionValue": "105",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ewu",
+    "state": "FL",
+    "code": "EWU",
+    "name": "EDWARD WATERS UNIVERSITY",
+    "scnsInstitutionValue": "139",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-erau",
+    "state": "FL",
+    "code": "ERAU",
+    "name": "EMBRY-RIDDLE AERONAUTICAL UNIVERSITY",
+    "scnsInstitutionValue": "128",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ectc",
+    "state": "FL",
+    "code": "ECTC",
+    "name": "EMERALD COAST TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "127",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-eta",
+    "state": "FL",
+    "code": "ETA",
+    "name": "EMERGENCY TRAINING ACADEMY",
+    "scnsInstitutionValue": "165",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-etc",
+    "state": "FL",
+    "code": "ETC",
+    "name": "ERWIN TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "90",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-evin",
+    "state": "FL",
+    "code": "EVIN",
+    "name": "EVEREST INSTITUTE (INACTIVE AS OF 7/28/17)",
+    "scnsInstitutionValue": "122",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-eu",
+    "state": "FL",
+    "code": "EU",
+    "name": "EVERGLADES UNIVERSITY",
+    "scnsInstitutionValue": "57",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fctc",
+    "state": "FL",
+    "code": "FCTC",
+    "name": "FIRST COAST TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "99",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fcnh",
+    "state": "FL",
+    "code": "FCNH",
+    "name": "FL COLL. OF NATURAL HEALTH (INACTIVE AS OF 8/1/10)",
+    "scnsInstitutionValue": "16",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-flag",
+    "state": "FL",
+    "code": "FLAG",
+    "name": "FLAGLER COLLEGE",
+    "scnsInstitutionValue": "171",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-flagtc",
+    "state": "FL",
+    "code": "FLAGTC",
+    "name": "FLAGLER TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "125",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-famu",
+    "state": "FL",
+    "code": "FAMU",
+    "name": "FLORIDA A &amp; M UNIVERSITY",
+    "scnsInstitutionValue": "13",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fau",
+    "state": "FL",
+    "code": "FAU",
+    "name": "FLORIDA ATLANTIC UNIVERSITY",
+    "scnsInstitutionValue": "75",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fcc",
+    "state": "FL",
+    "code": "FCC",
+    "name": "FLORIDA CAREER COLLEGE (INACTIVE AS OF 11/19/07)",
+    "scnsInstitutionValue": "103",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-flac",
+    "state": "FL",
+    "code": "FLAC",
+    "name": "FLORIDA COLLEGE",
+    "scnsInstitutionValue": "61",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fgc",
+    "state": "FL",
+    "code": "FGC",
+    "name": "FLORIDA GATEWAY COLLEGE",
+    "scnsInstitutionValue": "55",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fgcu",
+    "state": "FL",
+    "code": "FGCU",
+    "name": "FLORIDA GULF COAST UNIVERSITY",
+    "scnsInstitutionValue": "64",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fiu",
+    "state": "FL",
+    "code": "FIU",
+    "name": "FLORIDA INTERNATIONAL UNIVERSITY",
+    "scnsInstitutionValue": "17",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fmu",
+    "state": "FL",
+    "code": "FMU",
+    "name": "FLORIDA MEMORIAL UNIVERSITY",
+    "scnsInstitutionValue": "152",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fnu",
+    "state": "FL",
+    "code": "FNU",
+    "name": "FLORIDA NATIONAL UNIVERSITY",
+    "scnsInstitutionValue": "109",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-whtc",
+    "state": "FL",
+    "code": "WHTC",
+    "name": "FLORIDA PANHANDLE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "32",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-flpoly",
+    "state": "FL",
+    "code": "FLPOLY",
+    "name": "FLORIDA POLYTECHNIC UNIVERSITY",
+    "scnsInstitutionValue": "137",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fswsc",
+    "state": "FL",
+    "code": "FSWSC",
+    "name": "FLORIDA SOUTHWESTERN STATE COLLEGE",
+    "scnsInstitutionValue": "79",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fscj",
+    "state": "FL",
+    "code": "FSCJ",
+    "name": "FLORIDA STATE COLLEGE AT JACKSONVILLE",
+    "scnsInstitutionValue": "20",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fsu",
+    "state": "FL",
+    "code": "FSU",
+    "name": "FLORIDA STATE UNIVERSITY",
+    "scnsInstitutionValue": "85",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ftc",
+    "state": "FL",
+    "code": "FTC",
+    "name": "FLORIDA TECHNICAL COLLEGE (INACTIVE AS OF 7/1/06)",
+    "scnsInstitutionValue": "50",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fmtc",
+    "state": "FL",
+    "code": "FMTC",
+    "name": "FORT MYERS TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "3",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fc",
+    "state": "FL",
+    "code": "FC",
+    "name": "FORTIS COLLEGE (INACTIVE AS OF 12/20/16)",
+    "scnsInstitutionValue": "33",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mtec",
+    "state": "FL",
+    "code": "MTEC",
+    "name": "FRED K. MARCHMAN TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "91",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fullsail",
+    "state": "FL",
+    "code": "FULLSAIL",
+    "name": "FULL SAIL UNIVERSITY",
+    "scnsInstitutionValue": "54",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-gtc",
+    "state": "FL",
+    "code": "GTC",
+    "name": "GADSDEN TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "149",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-gstc",
+    "state": "FL",
+    "code": "GSTC",
+    "name": "GEORGE STONE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "6",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-gtba",
+    "state": "FL",
+    "code": "GTBA",
+    "name": "GEORGE T. BAKER AVIATION TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "118",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-gcc",
+    "state": "FL",
+    "code": "GCC",
+    "name": "GULF COAST COLLEGE (INACTIVE AS OF 10/6/07)",
+    "scnsInstitutionValue": "113",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-gcsc",
+    "state": "FL",
+    "code": "GCSC",
+    "name": "GULF COAST STATE COLLEGE",
+    "scnsInstitutionValue": "27",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hci",
+    "state": "FL",
+    "code": "HCI",
+    "name": "HCI COLLEGE",
+    "scnsInstitutionValue": "124",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hec",
+    "state": "FL",
+    "code": "HEC",
+    "name": "HERZING COLLEGE (INACTIVE AS OF 11/19/07)",
+    "scnsInstitutionValue": "35",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hc",
+    "state": "FL",
+    "code": "HC",
+    "name": "HILLSBOROUGH COLLEGE",
+    "scnsInstitutionValue": "102",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hsbc",
+    "state": "FL",
+    "code": "HSBC",
+    "name": "HOBE SOUND BIBLE COLLEGE",
+    "scnsInstitutionValue": "47",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-hu",
+    "state": "FL",
+    "code": "HU",
+    "name": "HODGES UNIVERSITY (INACTIVE AS OF 9/3/24)",
+    "scnsInstitutionValue": "157",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-itech",
+    "state": "FL",
+    "code": "ITECH",
+    "name": "IMMOKALEE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "126",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-irsc",
+    "state": "FL",
+    "code": "IRSC",
+    "name": "INDIAN RIVER STATE COLLEGE",
+    "scnsInstitutionValue": "59",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-iadt",
+    "state": "FL",
+    "code": "IADT",
+    "name": "INT&#39;L ACAD OF DES. &amp; TEC. (INACTIVE AS OF 10/7/07)",
+    "scnsInstitutionValue": "41",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ichs",
+    "state": "FL",
+    "code": "ICHS",
+    "name": "INTERNATIONAL COLLEGE OF HEALTH SCIENCES",
+    "scnsInstitutionValue": "146",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-itt",
+    "state": "FL",
+    "code": "ITT",
+    "name": "ITT TECHNICAL INSTITUTE FL (INACTIVE 2016)",
+    "scnsInstitutionValue": "145",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-jwu",
+    "state": "FL",
+    "code": "JWU",
+    "name": "JOHNSON &amp; WALES UNIVERSITY (INACTIVE AS OF 5/3/22)",
+    "scnsInstitutionValue": "158",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-jsou",
+    "state": "FL",
+    "code": "JSOU",
+    "name": "JOINT SPECIAL OPERATIONS UNIVERSITY",
+    "scnsInstitutionValue": "132",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-jc",
+    "state": "FL",
+    "code": "JC",
+    "name": "JONES COLLEGE (INACTIVE 11/28/17)",
+    "scnsInstitutionValue": "46",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-jmvu",
+    "state": "FL",
+    "code": "JMVU",
+    "name": "JOSE MARIA VARGAS UNIVERSITY",
+    "scnsInstitutionValue": "129",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ku",
+    "state": "FL",
+    "code": "KU",
+    "name": "KEISER UNIVERSITY",
+    "scnsInstitutionValue": "93",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-keyc",
+    "state": "FL",
+    "code": "KEYC",
+    "name": "KEY COLLEGE (INACTIVE 8/30/24)",
+    "scnsInstitutionValue": "104",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ltc",
+    "state": "FL",
+    "code": "LTC",
+    "name": "LAKE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "10",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-lssc",
+    "state": "FL",
+    "code": "LSSC",
+    "name": "LAKE-SUMTER STATE COLLEGE",
+    "scnsInstitutionValue": "5",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-fltc",
+    "state": "FL",
+    "code": "FLTC",
+    "name": "LEAREY TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "120",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-lti",
+    "state": "FL",
+    "code": "LTI",
+    "name": "LINCOLN TECH INSTITUTE-FERN PARK (INACTIVE 12/16)",
+    "scnsInstitutionValue": "143",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-lhtec",
+    "state": "FL",
+    "code": "LHTEC",
+    "name": "LINDSEY HOPKINS TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "95",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-lmltc",
+    "state": "FL",
+    "code": "LMLTC",
+    "name": "LIVELY TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "18",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-rltc",
+    "state": "FL",
+    "code": "RLTC",
+    "name": "LOCKLIN TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "25",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-lwtc",
+    "state": "FL",
+    "code": "LWTC",
+    "name": "LORENZO WALKER TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "44",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mti",
+    "state": "FL",
+    "code": "MTI",
+    "name": "MANATEE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "88",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mtc",
+    "state": "FL",
+    "code": "MTC",
+    "name": "MARION TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "117",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mc",
+    "state": "FL",
+    "code": "MC",
+    "name": "MATTIA COLLEGE (INACTIVE 2/16)",
+    "scnsInstitutionValue": "123",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-wmtc",
+    "state": "FL",
+    "code": "WMTC",
+    "name": "MCFATTER TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "74",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mca",
+    "state": "FL",
+    "code": "MCA",
+    "name": "MEDICAL CAREER ACADEMY",
+    "scnsInstitutionValue": "164",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mdc",
+    "state": "FL",
+    "code": "MDC",
+    "name": "MIAMI DADE COLLEGE",
+    "scnsInstitutionValue": "37",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mlec",
+    "state": "FL",
+    "code": "MLEC",
+    "name": "MIAMI LAKES EDUCATIONAL CENTER &amp; TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "15",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mru",
+    "state": "FL",
+    "code": "MRU",
+    "name": "MIAMI REGIONAL UNIVERSITY",
+    "scnsInstitutionValue": "148",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mau",
+    "state": "FL",
+    "code": "MAU",
+    "name": "MILLENNIA ATLANTIC UNIVERSITY",
+    "scnsInstitutionValue": "159",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ncf",
+    "state": "FL",
+    "code": "NCF",
+    "name": "NEW COLLEGE OF FLORIDA",
+    "scnsInstitutionValue": "147",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-npti",
+    "state": "FL",
+    "code": "NPTI",
+    "name": "NEW PROFESSIONS TECHNICAL INSTITUTE",
+    "scnsInstitutionValue": "140",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-nfc",
+    "state": "FL",
+    "code": "NFC",
+    "name": "NORTH FLORIDA COLLEGE",
+    "scnsInstitutionValue": "73",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-nfi",
+    "state": "FL",
+    "code": "NFI",
+    "name": "NORTH FLORIDA INSTITUTE (INACTIVE AS OF 11/19/07)",
+    "scnsInstitutionValue": "108",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-nftc",
+    "state": "FL",
+    "code": "NFTC",
+    "name": "NORTH FLORIDA TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "38",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ntec",
+    "state": "FL",
+    "code": "NTEC",
+    "name": "NORTH TECH EDUCATION CENTER (INACTIVE)",
+    "scnsInstitutionValue": "36",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-nwfsc",
+    "state": "FL",
+    "code": "NWFSC",
+    "name": "NORTHWEST FLORIDA STATE COLLEGE",
+    "scnsInstitutionValue": "29",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-nova",
+    "state": "FL",
+    "code": "NOVA",
+    "name": "NOVA SOUTHEASTERN UNIVERSITY",
+    "scnsInstitutionValue": "162",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-otc",
+    "state": "FL",
+    "code": "OTC",
+    "name": "OKALOOSA TECHINCAL COLLEGE",
+    "scnsInstitutionValue": "119",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-otcmc",
+    "state": "FL",
+    "code": "OTCMC",
+    "name": "ORANGE TECHNICAL COLLEGE-MAIN CAMPUS",
+    "scnsInstitutionValue": "80",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-otcsc",
+    "state": "FL",
+    "code": "OTCSC",
+    "name": "ORANGE TECHNICAL COLLEGE-SOUTH CAMPUS",
+    "scnsInstitutionValue": "60",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-otcwc",
+    "state": "FL",
+    "code": "OTCWC",
+    "name": "ORANGE TECHNICAL COLLEGE-WEST CAMPUS",
+    "scnsInstitutionValue": "42",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-otcwp",
+    "state": "FL",
+    "code": "OTCWP",
+    "name": "ORANGE TECHNICAL COLLEGE-WINTER PARK",
+    "scnsInstitutionValue": "12",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-teco",
+    "state": "FL",
+    "code": "TECO",
+    "name": "OSCEOLA TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "28",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-pbsc",
+    "state": "FL",
+    "code": "PBSC",
+    "name": "PALM BEACH STATE COLLEGE",
+    "scnsInstitutionValue": "31",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-phsc",
+    "state": "FL",
+    "code": "PHSC",
+    "name": "PASCO-HERNANDO STATE COLLEGE",
+    "scnsInstitutionValue": "4",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-pesc",
+    "state": "FL",
+    "code": "PESC",
+    "name": "PENSACOLA STATE COLLEGE",
+    "scnsInstitutionValue": "76",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ptcc",
+    "state": "FL",
+    "code": "PTCC",
+    "name": "PINELLAS TECHNICAL COLLEGE-CLEARWATER",
+    "scnsInstitutionValue": "34",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ptcsp",
+    "state": "FL",
+    "code": "PTCSP",
+    "name": "PINELLAS TECHNICAL COLLEGE-ST PETERSBURG",
+    "scnsInstitutionValue": "53",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-psc",
+    "state": "FL",
+    "code": "PSC",
+    "name": "POLK STATE COLLEGE",
+    "scnsInstitutionValue": "48",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ru",
+    "state": "FL",
+    "code": "RU",
+    "name": "RASMUSSEN UNIVERSITY",
+    "scnsInstitutionValue": "14",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-rc",
+    "state": "FL",
+    "code": "RC",
+    "name": "REMINGTON COLLEGE (INACTIVE AS OF 8/13/08)",
+    "scnsInstitutionValue": "112",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-rtc",
+    "state": "FL",
+    "code": "RTC",
+    "name": "RIDGE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "39",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-shtc",
+    "state": "FL",
+    "code": "SHTC",
+    "name": "RIVEROAK TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "70",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-rme",
+    "state": "FL",
+    "code": "RME",
+    "name": "ROBERT MORGAN EDUCATIONAL",
+    "scnsInstitutionValue": "77",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sc",
+    "state": "FL",
+    "code": "SC",
+    "name": "SABER COLLEGE",
+    "scnsInstitutionValue": "161",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-slu",
+    "state": "FL",
+    "code": "SLU",
+    "name": "SAINT LEO UNIVERSITY",
+    "scnsInstitutionValue": "167",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-siun",
+    "state": "FL",
+    "code": "SIUN",
+    "name": "SAN IGNACIO UNIVERSITY",
+    "scnsInstitutionValue": "144",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sfc",
+    "state": "FL",
+    "code": "SFC",
+    "name": "SANTA FE COLLEGE",
+    "scnsInstitutionValue": "52",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-siu",
+    "state": "FL",
+    "code": "SIU",
+    "name": "SCHILLER INT&#39;L UNIV. (INACTIVE AS OF 10/10/07)",
+    "scnsInstitutionValue": "100",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sscf",
+    "state": "FL",
+    "code": "SSCF",
+    "name": "SEMINOLE STATE COLLEGE OF FLORIDA",
+    "scnsInstitutionValue": "89",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-svec",
+    "state": "FL",
+    "code": "SVEC",
+    "name": "SEMINOLE VOC. ED. CENTER (INACTIVE)",
+    "scnsInstitutionValue": "83",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-stc",
+    "state": "FL",
+    "code": "STC",
+    "name": "SHERIDAN TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "8",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sdtc",
+    "state": "FL",
+    "code": "SDTC",
+    "name": "SOUTH DADE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "150",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sfbc",
+    "state": "FL",
+    "code": "SFBC",
+    "name": "SOUTH FLORIDA BIBLE COLLEGE &amp; THEOLOGICAL SEMINARY",
+    "scnsInstitutionValue": "155",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sfsc",
+    "state": "FL",
+    "code": "SFSC",
+    "name": "SOUTH FLORIDA STATE COLLEGE",
+    "scnsInstitutionValue": "1",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-stec",
+    "state": "FL",
+    "code": "STEC",
+    "name": "SOUTH TECH EDUCATION CENTER (INACTIVE)",
+    "scnsInstitutionValue": "92",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sec",
+    "state": "FL",
+    "code": "SEC",
+    "name": "SOUTHEASTERN COLLEGE",
+    "scnsInstitutionValue": "106",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-seu",
+    "state": "FL",
+    "code": "SEU",
+    "name": "SOUTHEASTERN UNIVERSITY",
+    "scnsInstitutionValue": "172",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sotc",
+    "state": "FL",
+    "code": "SOTC",
+    "name": "SOUTHERN TECHNICAL COLLEGE (INACTIVE 6/20/15)",
+    "scnsInstitutionValue": "7",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-sjrsc",
+    "state": "FL",
+    "code": "SJRSC",
+    "name": "ST. JOHNS RIVER STATE COLLEGE",
+    "scnsInstitutionValue": "2",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-spts",
+    "state": "FL",
+    "code": "SPTS",
+    "name": "ST. PETE. THEO. SEMINARY (INACTIVE AS OF 5/17/10)",
+    "scnsInstitutionValue": "40",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-spc",
+    "state": "FL",
+    "code": "SPC",
+    "name": "ST. PETERSBURG COLLEGE",
+    "scnsInstitutionValue": "51",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-stu",
+    "state": "FL",
+    "code": "STU",
+    "name": "ST. THOMAS UNIVERSITY",
+    "scnsInstitutionValue": "138",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-scfms",
+    "state": "FL",
+    "code": "SCFMS",
+    "name": "STATE COLLEGE OF FLORIDA, MANATEE-SARASOTA",
+    "scnsInstitutionValue": "11",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-scti",
+    "state": "FL",
+    "code": "SCTI",
+    "name": "SUNCOAST TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "19",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tsc",
+    "state": "FL",
+    "code": "TSC",
+    "name": "TALLAHASSEE STATE COLLEGE",
+    "scnsInstitutionValue": "98",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tbav",
+    "state": "FL",
+    "code": "TBAV",
+    "name": "TAMPA BAY AREA VO-TECH CENTER (INACTIVE)",
+    "scnsInstitutionValue": "21",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tayc",
+    "state": "FL",
+    "code": "TAYC",
+    "name": "TAYLOR COLLEGE (INACTIVE 5/11-5/12, AS OF 7/17/20)",
+    "scnsInstitutionValue": "121",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-cfk",
+    "state": "FL",
+    "code": "CFK",
+    "name": "THE COLLEGE OF THE FLORIDA KEYS",
+    "scnsInstitutionValue": "96",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tec",
+    "state": "FL",
+    "code": "TEC",
+    "name": "THE ENGLISH CENTER",
+    "scnsInstitutionValue": "116",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-thtc",
+    "state": "FL",
+    "code": "THTC",
+    "name": "THOMAS P. HANEY TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "45",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-mtcc",
+    "state": "FL",
+    "code": "MTCC",
+    "name": "TRAVISS TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "72",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tcmf",
+    "state": "FL",
+    "code": "TCMF",
+    "name": "TREASURE COAST MEDICAL &amp; FIRE INSTITUTE",
+    "scnsInstitutionValue": "170",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tcf",
+    "state": "FL",
+    "code": "TCF",
+    "name": "TRINITY COLLEGE OF FLORIDA",
+    "scnsInstitutionValue": "114",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-tcj",
+    "state": "FL",
+    "code": "TCJ",
+    "name": "TRINITY COLLEGE OF JACKSONVILLE",
+    "scnsInstitutionValue": "107",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-uic",
+    "state": "FL",
+    "code": "UIC",
+    "name": "UNITED INTERNATIONAL COLLEGE",
+    "scnsInstitutionValue": "168",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ucf",
+    "state": "FL",
+    "code": "UCF",
+    "name": "UNIVERSITY OF CENTRAL FLORIDA",
+    "scnsInstitutionValue": "23",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-uf",
+    "state": "FL",
+    "code": "UF",
+    "name": "UNIVERSITY OF FLORIDA",
+    "scnsInstitutionValue": "101",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-ufl",
+    "state": "FL",
+    "code": "UFL",
+    "name": "UNIVERSITY OF FORT LAUDERDALE",
+    "scnsInstitutionValue": "160",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-unf",
+    "state": "FL",
+    "code": "UNF",
+    "name": "UNIVERSITY OF NORTH FLORIDA",
+    "scnsInstitutionValue": "9",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-usf",
+    "state": "FL",
+    "code": "USF",
+    "name": "UNIVERSITY OF SOUTH FLORIDA",
+    "scnsInstitutionValue": "22",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-uwf",
+    "state": "FL",
+    "code": "UWF",
+    "name": "UNIVERSITY OF WEST FLORIDA",
+    "scnsInstitutionValue": "82",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-vc",
+    "state": "FL",
+    "code": "VC",
+    "name": "VALENCIA COLLEGE",
+    "scnsInstitutionValue": "49",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-wit",
+    "state": "FL",
+    "code": "WIT",
+    "name": "WEBSTER INST. OF TECH. (INACTIVE AS OF 8/28/06)",
+    "scnsInstitutionValue": "71",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-wtec",
+    "state": "FL",
+    "code": "WTEC",
+    "name": "WEST TECH EDUCATION CENTER (INACTIVE)",
+    "scnsInstitutionValue": "86",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-wmu",
+    "state": "FL",
+    "code": "WMU",
+    "name": "WESTERN MICHIGAN UNIVERSITY (INACTIVE)",
+    "scnsInstitutionValue": "154",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  },
+  {
+    "id": "fl-wti",
+    "state": "FL",
+    "code": "WTI",
+    "name": "WITHLACOOCHEE TECHNICAL COLLEGE",
+    "scnsInstitutionValue": "63",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida Statewide Course Numbering System (SCNS) - Institution list",
+      "url": "https://flscns.fldoe.org/PbInstituteSearch.aspx"
+    }
+  }
+]

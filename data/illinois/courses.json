@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "course-aWwtaWFpOjpDMTkwMA",
+    "institutionId": "il-iai",
+    "code": "C1900",
+    "title": "IAI C1900"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVOR0xJMTEwMQ",
+    "institutionId": "il-college-of-dupage",
+    "code": "ENGLI1101",
+    "title": "English Composition I"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkVORzEwMQ",
+    "institutionId": "il-harper-college",
+    "code": "ENG101",
+    "title": "Composition I"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTAx",
+    "institutionId": "il-illinois-state-university",
+    "code": "ENG101",
+    "title": "Composition as Critical Inquiry"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTAxQTEw",
+    "institutionId": "il-illinois-state-university",
+    "code": "ENG101A10",
+    "title": "Composition as Critical Inquiry"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDEwMw",
+    "institutionId": "il-northern-illinois-university",
+    "code": "ENGL103",
+    "title": "Rhetoric and Composition I"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6RU5HMTAx",
+    "institutionId": "il-parkland-college",
+    "code": "ENG101",
+    "title": "Composition I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpFTkdMMTYw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "ENGL160",
+    "title": "Academic Writing I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTAx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "RHET101",
+    "title": "Principles of Writing"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDMTkwMFI",
+    "institutionId": "il-iai",
+    "code": "C1900R",
+    "title": "IAI C1900R"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDMTkwMQ",
+    "institutionId": "il-iai",
+    "code": "C1901",
+    "title": "IAI C1901"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDMTkwMVI",
+    "institutionId": "il-iai",
+    "code": "C1901R",
+    "title": "IAI C1901R"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVOR0xJMTEwMg",
+    "institutionId": "il-college-of-dupage",
+    "code": "ENGLI1102",
+    "title": "English Composition II"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkVORzEwMg",
+    "institutionId": "il-harper-college",
+    "code": "ENG102",
+    "title": "Composition"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTQ1",
+    "institutionId": "il-illinois-state-university",
+    "code": "ENG145",
+    "title": "Writing in the Academic Disciplines"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTQ1QTEz",
+    "institutionId": "il-illinois-state-university",
+    "code": "ENG145A13",
+    "title": "Writing Business & Government Organizations"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDIwMw",
+    "institutionId": "il-northern-illinois-university",
+    "code": "ENGL203",
+    "title": "Rhetoric and Composition II"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDIwNA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "ENGL204",
+    "title": "Rhetoric and Composition, Accelerated Researched W"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6RU5HMTAy",
+    "institutionId": "il-parkland-college",
+    "code": "ENG102",
+    "title": "Composition II"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpFTkdMMTYx",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "ENGL161",
+    "title": "Academic Writing II"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDTU4xMTE",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "CMN111",
+    "title": "Oral & Written Comm I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTAy",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "RHET102",
+    "title": "Principles of Research"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTA1",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "RHET105",
+    "title": "Writing and Research"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDMjkwMA",
+    "institutionId": "il-iai",
+    "code": "C2900",
+    "title": "IAI C2900"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNQRUVDMTEwMA",
+    "institutionId": "il-college-of-dupage",
+    "code": "SPEEC1100",
+    "title": "Fundamentals of Speech Communication"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNQRUVDMTEwMChPTkxJTkUp",
+    "institutionId": "il-college-of-dupage",
+    "code": "SPEEC1100(ONLINE)",
+    "title": "Fundamentals of Speech Communication (ONLINE)"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OlNQRTEwMQ",
+    "institutionId": "il-harper-college",
+    "code": "SPE101",
+    "title": "Fund of Speech Commun"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q09NMTEw",
+    "institutionId": "il-illinois-state-university",
+    "code": "COM110",
+    "title": "Communication as Critical Inquiry"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q09NMTEwQTAx",
+    "institutionId": "il-illinois-state-university",
+    "code": "COM110A01",
+    "title": "Communication as Critical Inquiry: Classroom Comm."
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q09NUzEwMA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "COMS100",
+    "title": "Fundamentals of Oral Communication"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q09NMTAz",
+    "institutionId": "il-parkland-college",
+    "code": "COM103",
+    "title": "Introduction to Public Speaking"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q09NMTAzT05MSU5F",
+    "institutionId": "il-parkland-college",
+    "code": "COM103ONLINE",
+    "title": "Introduction to Public Speaking"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpDT01NMTAw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "COMM100",
+    "title": "Fundamentals of Human Communication"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBTEVDMTE1",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "ALEC115",
+    "title": "Let's Talk About Food, Agriculture, & Environment"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDTU4xMDE",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "CMN101",
+    "title": "Public Speaking"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMC0x",
+    "institutionId": "il-iai",
+    "code": "M1900-1",
+    "title": "IAI M1900-1"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMx",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH2231",
+    "title": "Calculus & Analytic Geometry I"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMA",
+    "institutionId": "il-harper-college",
+    "code": "MTH200",
+    "title": "Calculus I"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ1",
+    "institutionId": "il-illinois-state-university",
+    "code": "MAT145",
+    "title": "Calculus I"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIyOQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "MATH229",
+    "title": "Calculus I"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTI4",
+    "institutionId": "il-parkland-college",
+    "code": "MAT128",
+    "title": "Calculus & Analytic Geometry I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTgw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "MATH180",
+    "title": "Calculus I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjIw",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "MATH220",
+    "title": "Calculus"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMC0y",
+    "institutionId": "il-iai",
+    "code": "M1900-2",
+    "title": "IAI M1900-2"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMy",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH2232",
+    "title": "Calculus & Analytic Geometry II"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMQ",
+    "institutionId": "il-harper-college",
+    "code": "MTH201",
+    "title": "Calculus II"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ2",
+    "institutionId": "il-illinois-state-university",
+    "code": "MAT146",
+    "title": "Calculus II"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIzMA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "MATH230",
+    "title": "Calculus II"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTI5",
+    "institutionId": "il-parkland-college",
+    "code": "MAT129",
+    "title": "Calculus/Analytic Geometry II"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTgx",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "MATH181",
+    "title": "Calculus II"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjMx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "MATH231",
+    "title": "Calculus II"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMC0z",
+    "institutionId": "il-iai",
+    "code": "M1900-3",
+    "title": "IAI M1900-3"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMz",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH2233",
+    "title": "Calculus & Analytic Geometry III"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMg",
+    "institutionId": "il-harper-college",
+    "code": "MTH202",
+    "title": "Calculus III"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ3",
+    "institutionId": "il-illinois-state-university",
+    "code": "MAT147",
+    "title": "Calculus III"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIzMg",
+    "institutionId": "il-northern-illinois-university",
+    "code": "MATH232",
+    "title": "Calculus III"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMjI4",
+    "institutionId": "il-parkland-college",
+    "code": "MAT228",
+    "title": "Calculus/Analytic Geometry III"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMjEw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "MATH210",
+    "title": "Calculus III"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjQx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "MATH241",
+    "title": "Calculus III"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMC1C",
+    "institutionId": "il-iai",
+    "code": "M1900-B",
+    "title": "IAI M1900-B"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMTM0",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH2134",
+    "title": "Calc for Business & Soc Sciences"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDEzNA",
+    "institutionId": "il-harper-college",
+    "code": "MTH134",
+    "title": "Calculus for Business and Social Sciences"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIxMQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "MATH211",
+    "title": "Calculus for Bus&Soc Sci"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTQz",
+    "institutionId": "il-parkland-college",
+    "code": "MAT143",
+    "title": "Calculus for Business & Social Sci"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTY1",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "MATH165",
+    "title": "Calculus for Business"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjM0",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "MATH234",
+    "title": "Calculus for Business I"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMQ",
+    "institutionId": "il-iai",
+    "code": "M1901",
+    "title": "IAI M1901"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxMjIw",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH1220",
+    "title": "Quantitative Lit"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDEwMQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "MATH101",
+    "title": "Core Competency in Mathematics"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwMg",
+    "institutionId": "il-iai",
+    "code": "M1902",
+    "title": "IAI M1902"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxNjM1",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH1635",
+    "title": "Stats"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlBTWUNIMjI4MA",
+    "institutionId": "il-college-of-dupage",
+    "code": "PSYCH2280",
+    "title": "Statistics for the Social Behavioral Sciences"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNPQ0lPMjIwNQ",
+    "institutionId": "il-college-of-dupage",
+    "code": "SOCIO2205",
+    "title": "Statistics for the Social & Behavioral Sciences"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDE2NQ",
+    "institutionId": "il-harper-college",
+    "code": "MTH165",
+    "title": "Elementary Statistics"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIyNQ",
+    "institutionId": "il-harper-college",
+    "code": "MTH225",
+    "title": "Business Statistics"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RUNPMTM4",
+    "institutionId": "il-illinois-state-university",
+    "code": "ECO138",
+    "title": "Economic Reasoning Using Statistics"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUdUMTAw",
+    "institutionId": "il-illinois-state-university",
+    "code": "MGT100",
+    "title": "Statistical Reasoning"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6UFNZMTM4",
+    "institutionId": "il-illinois-state-university",
+    "code": "PSY138",
+    "title": "Reasoning in Psychology Using Statistics"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTA4",
+    "institutionId": "il-parkland-college",
+    "code": "MAT108",
+    "title": "Introduction to Applied Statistics"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTYw",
+    "institutionId": "il-parkland-college",
+    "code": "MAT160",
+    "title": "Statistics"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpFUFNZMjgw",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "EPSY280",
+    "title": "Elements of Statistics"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpQU1lDMjM1",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "PSYC235",
+    "title": "Intro to Statistics"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpTT0MyODA",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "SOC280",
+    "title": "Intro to Social Statistics"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpTVEFUMTAw",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "STAT100",
+    "title": "Statistics"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNMTkwNA",
+    "institutionId": "il-iai",
+    "code": "M1904",
+    "title": "IAI M1904"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxMjE4",
+    "institutionId": "il-college-of-dupage",
+    "code": "MATH1218",
+    "title": "General Education Mathematics"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDEwMg",
+    "institutionId": "il-harper-college",
+    "code": "MTH102",
+    "title": "General Education Mathematics"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTEz",
+    "institutionId": "il-illinois-state-university",
+    "code": "MAT113",
+    "title": "Elements of Mathematical Reasoning"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTEzQTAx",
+    "institutionId": "il-illinois-state-university",
+    "code": "MAT113A01",
+    "title": "Elements of Mathematical Reasoning: With Math Prin"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTA3",
+    "institutionId": "il-parkland-college",
+    "code": "MAT107",
+    "title": "General Education Mathematics"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwMA",
+    "institutionId": "il-iai",
+    "code": "L1900",
+    "title": "IAI L1900"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwMQ",
+    "institutionId": "il-harper-college",
+    "code": "BIO101",
+    "title": "Biology Survey"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwMw",
+    "institutionId": "il-northern-illinois-university",
+    "code": "BIOS103",
+    "title": "General Biology"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwMEw",
+    "institutionId": "il-iai",
+    "code": "L1900L",
+    "title": "IAI L1900L"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTEwMA",
+    "institutionId": "il-college-of-dupage",
+    "code": "BIOLO1100",
+    "title": "Survey of Biology"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExMA",
+    "institutionId": "il-harper-college",
+    "code": "BIO110",
+    "title": "Introduction to Biology and Society"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTAx",
+    "institutionId": "il-illinois-state-university",
+    "code": "BSC101",
+    "title": "Fundamental Concepts in Biology"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTAxQTAx",
+    "institutionId": "il-illinois-state-university",
+    "code": "BSC101A01",
+    "title": "Fundamental Concepts in Biology: For Future Elem."
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwNQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "BIOS105",
+    "title": "General Biology Laboratory"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTAx",
+    "institutionId": "il-parkland-college",
+    "code": "BIO101",
+    "title": "General Biology"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwNA",
+    "institutionId": "il-iai",
+    "code": "L1904",
+    "title": "IAI L1904"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwOQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "BIOS109",
+    "title": "Human Biology"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwNEw",
+    "institutionId": "il-iai",
+    "code": "L1904L",
+    "title": "IAI L1904L"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTA1",
+    "institutionId": "il-parkland-college",
+    "code": "BIO105",
+    "title": "Human Biology"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwNQ",
+    "institutionId": "il-iai",
+    "code": "L1905",
+    "title": "IAI L1905"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwMw",
+    "institutionId": "il-harper-college",
+    "code": "BIO103",
+    "title": "Humans and the Environment"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpJQjEwNQ",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "IB105",
+    "title": "Environment Biology"
+  },
+  {
+    "id": "course-aWwtaWFpOjpMMTkwNUw",
+    "institutionId": "il-iai",
+    "code": "L1905L",
+    "title": "IAI L1905L"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTExMA",
+    "institutionId": "il-college-of-dupage",
+    "code": "BIOLO1110",
+    "title": "Environmental Biology"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwNA",
+    "institutionId": "il-harper-college",
+    "code": "BIO104",
+    "title": "Environmental Lab Biology"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTA0",
+    "institutionId": "il-parkland-college",
+    "code": "BIO104",
+    "title": "Environmental Biology and Sustainability"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQMTkwMg",
+    "institutionId": "il-iai",
+    "code": "P1902",
+    "title": "IAI P1902"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTEw",
+    "institutionId": "il-illinois-state-university",
+    "code": "CHE110",
+    "title": "Fundamentals of Chemistry"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTExMA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "CHEM110",
+    "title": "Chemistry"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTIxMA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "CHEM210",
+    "title": "General Chemistry I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDSEVNMTAx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "CHEM101",
+    "title": "Introductory Chemistry"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDSEVNMTAyJjEwMw",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "CHEM102&103",
+    "title": "General Chemistry I with Lab"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQMTkwMkw",
+    "institutionId": "il-iai",
+    "code": "P1902L",
+    "title": "IAI P1902L"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkNIRU1JMTIxMQ",
+    "institutionId": "il-college-of-dupage",
+    "code": "CHEMI1211",
+    "title": "Survey of General Chemistry"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkNIRU1JMTU1MQ",
+    "institutionId": "il-college-of-dupage",
+    "code": "CHEMI1551",
+    "title": "Principles of Chemistry I"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTEwMA",
+    "institutionId": "il-harper-college",
+    "code": "CHM100",
+    "title": "Chem for Health Scien"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTExMA",
+    "institutionId": "il-harper-college",
+    "code": "CHM110",
+    "title": "Fundamentals of Chemistry"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTEyMQ",
+    "institutionId": "il-harper-college",
+    "code": "CHM121",
+    "title": "General Chemistry I"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTEy",
+    "institutionId": "il-illinois-state-university",
+    "code": "CHE112",
+    "title": "Fundamentals of Chemistry Lab"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTQw",
+    "institutionId": "il-illinois-state-university",
+    "code": "CHE140",
+    "title": "General Chemistry I"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTExMQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "CHEM111",
+    "title": "Chemistry Laboratory"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTIxMg",
+    "institutionId": "il-northern-illinois-university",
+    "code": "CHEM212",
+    "title": "General Chemistry Laboratory I"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTAw",
+    "institutionId": "il-parkland-college",
+    "code": "CHE100",
+    "title": "Introduction to Chemistry"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTA2",
+    "institutionId": "il-parkland-college",
+    "code": "CHE106",
+    "title": "Chemistry for the Health Professions"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTQx",
+    "institutionId": "il-parkland-college",
+    "code": "CHE141",
+    "title": "General Chemistry I"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpDSEVNMTIyJkNIRU0xMjM",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "CHEM122&CHEM123",
+    "title": "Matter and Energy and Foundations of Chemical Inqu"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQMTkwNg",
+    "institutionId": "il-iai",
+    "code": "P1906",
+    "title": "IAI P1906"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyMA",
+    "institutionId": "il-college-of-dupage",
+    "code": "EARTH1120",
+    "title": "Introduction to Astronomy"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDEwMA",
+    "institutionId": "il-harper-college",
+    "code": "AST100",
+    "title": "Astronomy Survey"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6UEhZUzE2Mg",
+    "institutionId": "il-northern-illinois-university",
+    "code": "PHYS162",
+    "title": "Elementary Astronomy"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBU1RSMTAw",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "ASTR100",
+    "title": "Introduction to Astronomy"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBU1RSMTIx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "ASTR121",
+    "title": "Solar System and Worlds Beyond"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQMTkwNkw",
+    "institutionId": "il-iai",
+    "code": "P1906L",
+    "title": "IAI P1906L"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyMg",
+    "institutionId": "il-college-of-dupage",
+    "code": "EARTH1122",
+    "title": "Astronomy Solar System"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyNA",
+    "institutionId": "il-college-of-dupage",
+    "code": "EARTH1124",
+    "title": "Astronomy Stars & Galaxy"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyNg",
+    "institutionId": "il-college-of-dupage",
+    "code": "EARTH1126",
+    "title": "Observational Astronomy"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDExMg",
+    "institutionId": "il-harper-college",
+    "code": "AST112",
+    "title": "The Solar System"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDExNQ",
+    "institutionId": "il-harper-college",
+    "code": "AST115",
+    "title": "Stars and Galaxies"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QVNUMTAx",
+    "institutionId": "il-parkland-college",
+    "code": "AST101",
+    "title": "The Solar System"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QVNUMTAy",
+    "institutionId": "il-parkland-college",
+    "code": "AST102",
+    "title": "Stars, Galaxies, and the Universe"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpQSFlTMTEy",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "PHYS112",
+    "title": "Astronomy & the Universe"
+  },
+  {
+    "id": "course-aWwtaWFpOjpTMjkwMA",
+    "institutionId": "il-iai",
+    "code": "S2900",
+    "title": "IAI S2900"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMTEzMA",
+    "institutionId": "il-college-of-dupage",
+    "code": "HISTO1130",
+    "title": "U.S.History to 1865"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDExMQ",
+    "institutionId": "il-harper-college",
+    "code": "HST111",
+    "title": "Amer Exper to 1877"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6SElTVDI2MA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "HIST260",
+    "title": "American History to 1865"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTA0",
+    "institutionId": "il-parkland-college",
+    "code": "HIS104",
+    "title": "History of the United States to 1877"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpISVNUMTAz",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "HIST103",
+    "title": "Early America:From Colonization to Civil War & Rec"
+  },
+  {
+    "id": "course-aWwtaWFpOjpTMjkwMQ",
+    "institutionId": "il-iai",
+    "code": "S2901",
+    "title": "IAI S2901"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMTE0MA",
+    "institutionId": "il-college-of-dupage",
+    "code": "HISTO1140",
+    "title": "U.S.History since 1865"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMjI2MA",
+    "institutionId": "il-college-of-dupage",
+    "code": "HISTO2260",
+    "title": "United States Since 1945"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDExMg",
+    "institutionId": "il-harper-college",
+    "code": "HST112",
+    "title": "Amer Exper Since 1877"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6SElTVDI2MQ",
+    "institutionId": "il-northern-illinois-university",
+    "code": "HIST261",
+    "title": "American History since 1865"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTA1",
+    "institutionId": "il-parkland-college",
+    "code": "HIS105",
+    "title": "History of the United States since 1877"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpISVNUMTA0",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "HIST104",
+    "title": "Modern America: From Industrialization to Globaliz"
+  },
+  {
+    "id": "course-aWwtaWFpOjpTMjkwMg",
+    "institutionId": "il-iai",
+    "code": "S2902",
+    "title": "IAI S2902"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDE0MQ",
+    "institutionId": "il-harper-college",
+    "code": "HST141",
+    "title": "History of Western Civilization to 1650"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTAx",
+    "institutionId": "il-parkland-college",
+    "code": "HIS101",
+    "title": "History of Western Civilization I"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDUzkxMQ",
+    "institutionId": "il-iai",
+    "code": "CS911",
+    "title": "IAI CS911"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDUzkxMg",
+    "institutionId": "il-iai",
+    "code": "CS912",
+    "title": "IAI CS912"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNVEg5MDE",
+    "institutionId": "il-iai",
+    "code": "MTH901",
+    "title": "IAI MTH901"
+  },
+  {
+    "id": "course-aWwtaWFpOjpNVEg5MDI",
+    "institutionId": "il-iai",
+    "code": "MTH902",
+    "title": "IAI MTH902"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQSFk5MTE",
+    "institutionId": "il-iai",
+    "code": "PHY911",
+    "title": "IAI PHY911"
+  },
+  {
+    "id": "course-aWwtaWFpOjpQSFk5MTI",
+    "institutionId": "il-iai",
+    "code": "PHY912",
+    "title": "IAI PHY912"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDSE05MTE",
+    "institutionId": "il-iai",
+    "code": "CHM911",
+    "title": "IAI CHM911"
+  },
+  {
+    "id": "course-aWwtaWFpOjpDSE05MTI",
+    "institutionId": "il-iai",
+    "code": "CHM912",
+    "title": "IAI CHM912"
+  },
+  {
+    "id": "course-aWwtaWFpOjpCSU85MTA",
+    "institutionId": "il-iai",
+    "code": "BIO910",
+    "title": "IAI BIO910"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTE1MQ",
+    "institutionId": "il-college-of-dupage",
+    "code": "BIOLO1151",
+    "title": "Principles of Biological Science"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTE1Mg",
+    "institutionId": "il-college-of-dupage",
+    "code": "BIOLO1152",
+    "title": "Principles of Biological Science"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExNQ",
+    "institutionId": "il-harper-college",
+    "code": "BIO115",
+    "title": "Fundamentals of Cellular Biology"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExNg",
+    "institutionId": "il-harper-college",
+    "code": "BIO116",
+    "title": "Fundamentals of Organismal Biology"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTk2",
+    "institutionId": "il-illinois-state-university",
+    "code": "BSC196",
+    "title": "Biological Diversity"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTk3",
+    "institutionId": "il-illinois-state-university",
+    "code": "BSC197",
+    "title": "Molecular/Cellular Basis of Life"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzIwOCYyMTA",
+    "institutionId": "il-northern-illinois-university",
+    "code": "BIOS208&210",
+    "title": "Fundamentals of Cellular Biology & Lab"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzIwOSYyMTE",
+    "institutionId": "il-northern-illinois-university",
+    "code": "BIOS209&211",
+    "title": "Fundamentals of Organismal Biology&Lab"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTQx",
+    "institutionId": "il-parkland-college",
+    "code": "BIO141",
+    "title": "Principles of Biology I"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTQy",
+    "institutionId": "il-parkland-college",
+    "code": "BIO142",
+    "title": "Principles of Biology II"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpCSU9TMTEw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "BIOS110",
+    "title": "Biology of Cells & Organisms"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpCSU9TMTIw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "BIOS120",
+    "title": "Biology of Population & Communities"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpJQjE1MC8xNTE",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "IB150/151",
+    "title": "Organismal & Evolutionary Biol"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQ0IxNTAvMTUx",
+    "institutionId": "il-university-of-illinois-at-urbana-champaign",
+    "code": "MCB150/151",
+    "title": "Molec & Cellular Basis of Life"
+  },
+  {
+    "id": "course-aWwtaWFpOjpCVVM5MDM",
+    "institutionId": "il-iai",
+    "code": "BUS903",
+    "title": "IAI BUS903"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkFDQ09VMjE0MA",
+    "institutionId": "il-college-of-dupage",
+    "code": "ACCOU2140",
+    "title": "Financial Accounting"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFDQzEwMQ",
+    "institutionId": "il-harper-college",
+    "code": "ACC101",
+    "title": "Introduction to Financial Accounting"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QUNDMTMx",
+    "institutionId": "il-illinois-state-university",
+    "code": "ACC131",
+    "title": "Financial Accounting"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNg",
+    "institutionId": "il-northern-illinois-university",
+    "code": "ACCY206",
+    "title": "Introductory Financial Accounting"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QUNDMTAx",
+    "institutionId": "il-parkland-college",
+    "code": "ACC101",
+    "title": "Financial Accounting"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpBQ1RHMjEw",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "ACTG210",
+    "title": "Introduction to Financial Accounting"
+  },
+  {
+    "id": "course-aWwtaWFpOjpCVVM5MDQ",
+    "institutionId": "il-iai",
+    "code": "BUS904",
+    "title": "IAI BUS904"
+  },
+  {
+    "id": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkFDQ09VMjE1MA",
+    "institutionId": "il-college-of-dupage",
+    "code": "ACCOU2150",
+    "title": "Managerial Accounting"
+  },
+  {
+    "id": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFDQzEwMg",
+    "institutionId": "il-harper-college",
+    "code": "ACC102",
+    "title": "Introduction to Managerial Accounting"
+  },
+  {
+    "id": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QUNDMTMy",
+    "institutionId": "il-illinois-state-university",
+    "code": "ACC132",
+    "title": "Managerial Accounting"
+  },
+  {
+    "id": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNw",
+    "institutionId": "il-northern-illinois-university",
+    "code": "ACCY207",
+    "title": "Introductory Cost Management"
+  },
+  {
+    "id": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QUNDMTAy",
+    "institutionId": "il-parkland-college",
+    "code": "ACC102",
+    "title": "Managerial Accounting"
+  },
+  {
+    "id": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpBQ1RHMjEx",
+    "institutionId": "il-university-of-illinois-at-chicago",
+    "code": "ACTG211",
+    "title": "Intro to Managerial Accounting"
+  }
+]

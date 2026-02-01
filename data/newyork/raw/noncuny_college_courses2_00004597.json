@@ -1,0 +1,499 @@
+{
+  "data": [
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ACC",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Financial Accounting",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ANT",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Cultural Anthropology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ANT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Physical Anthr",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ART",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art Hist I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "AST",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Astronomy Of Stars&Galaxies",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "BIO",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Survey Of The Human Biology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "BUS",
+      "COURSE_NUMBER": "123",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Entrepreneurship",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "CHE",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Chemistry",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "CHE",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Chemistry",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "CIN",
+      "COURSE_NUMBER": "117",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Digital Filmmaking I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "COL",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Seminar",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "COL",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "College Seminar",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "COL",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Personal Growth &College Life",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "COM",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introduction To Communication",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "CUL",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Sanitation",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ECO",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Microeconomics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "EDU",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Found Of Early Childhood Edu",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Freshman Composition",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Freshman Composition",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Literature",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro To Literature",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "170",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Journalism",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Advanced Expository Writing",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENG",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Contemporary Literature",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ENV",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intr To Environmental Sciences",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ESC",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introduction To Geology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "FRE",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary French I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "HIS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Western Civilization I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "HIS",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Western Civilization II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "HIS",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Foundations Of American Hist",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "HIS",
+      "COURSE_NUMBER": "119",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "The Far Eastern World",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "HSC",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Gerontology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "ITL",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Italian I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MAT",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Mathematical Reasoning",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MAT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "A Survey Of Contemp Math Topic",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MAT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Statistics I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MAT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Statistics I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MUS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Understanding Music",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MUS",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "The History Of Rock And Roll",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "MUS",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "History Of Jazz",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PED",
+      "COURSE_NUMBER": "126",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Pilates",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PED",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Lifetime Fitness",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PED",
+      "COURSE_NUMBER": "146",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Badminton/Pickleball",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PED",
+      "COURSE_NUMBER": "147",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Special Topics In Phys Ed-Yoga",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PHL",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Issues In Philosophy",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "POL",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "State&Local Poli&Government",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "POL",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Amer National Poli&Gvnmt",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PSY",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introduction To Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PSY",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Child Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PSY",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Health Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "PSY",
+      "COURSE_NUMBER": "213",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "The Exceptional Child",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "SOC",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introduction To Sociology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "SOC",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introduction To Sociology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "SOC",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Modern Social Problems",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00004597",
+      "SUBJECT": "SPN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elem Spanish I",
+      "TARGET_COLLEGE": "BKL01"
+    }
+  ]
+}

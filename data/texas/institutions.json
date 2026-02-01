@@ -1,0 +1,188 @@
+[
+  {
+    "id": "tx-austin-cc",
+    "name": "Austin Community College",
+    "shortName": "Austin Community College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06759"
+  },
+  {
+    "id": "tx-houston-cc",
+    "name": "Houston Community College System",
+    "shortName": "Houston Community College System",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "00929"
+  },
+  {
+    "id": "tx-dallas-college",
+    "name": "Dallas College (formerly Dallas County Community College District)",
+    "shortName": "Dallas College (formerly Dallas County Community College District)",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "08836"
+  },
+  {
+    "id": "tx-tarrant-county-college",
+    "name": "Tarrant County College",
+    "shortName": "Tarrant County College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06845"
+  },
+  {
+    "id": "tx-alamo-colleges",
+    "name": "Alamo Colleges (courses taken at all campuses fall semester 2010 & later)",
+    "shortName": "Alamo Colleges (courses taken at all campuses fall semester 2010 & later)",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "09000"
+  },
+  {
+    "id": "tx-lone-star",
+    "name": "Lone Star College System",
+    "shortName": "Lone Star College System",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06508"
+  },
+  {
+    "id": "tx-collin-college",
+    "name": "Collin College",
+    "shortName": "Collin College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "01951"
+  },
+  {
+    "id": "tx-san-jacinto",
+    "name": "San Jacinto College",
+    "shortName": "San Jacinto College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06694"
+  },
+  {
+    "id": "tx-el-paso-cc",
+    "name": "El Paso Community College",
+    "shortName": "El Paso Community College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06203"
+  },
+  {
+    "id": "tx-south-texas-college",
+    "name": "South Texas College",
+    "shortName": "South Texas College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06654"
+  },
+  {
+    "id": "tx-blinn",
+    "name": "Blinn College",
+    "shortName": "Blinn College",
+    "state": "TX",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06043"
+  },
+  {
+    "id": "tx-texas-am",
+    "name": "Texas A&M University–Central Texas",
+    "shortName": "Texas A&M University–Central Texas",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06756"
+  },
+  {
+    "id": "tx-ut-dallas",
+    "name": "University of Texas–Dallas",
+    "shortName": "University of Texas–Dallas",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06897"
+  },
+  {
+    "id": "tx-texas-tech",
+    "name": "Texas Tech University",
+    "shortName": "Texas Tech University",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06827"
+  },
+  {
+    "id": "tx-ut-arlington",
+    "name": "University of Texas–Arlington",
+    "shortName": "University of Texas–Arlington",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06013"
+  },
+  {
+    "id": "tx-ut-san-antonio",
+    "name": "University of Texas–San Antonio",
+    "shortName": "University of Texas–San Antonio",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "UT_AUSTIN_ATE",
+    "sourceOrgId": "06919"
+  },
+  {
+    "id": "tx-ut-austin",
+    "name": "The University of Texas at Austin",
+    "shortName": "UT Austin",
+    "state": "TX",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": "https://www.utexas.edu",
+    "sourceSystem": "UT_AUSTIN_ATE"
+  }
+]

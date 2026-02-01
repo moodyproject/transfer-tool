@@ -1,0 +1,6475 @@
+{
+  "data": [
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Cult Anthropology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Cult Anthropology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Cult Anthropology",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AN",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Archaeology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AR",
+      "COURSE_NUMBER": "108",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Arch Graphics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Astronomy",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Astronomy",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Astronomy",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Astronomy",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Astronomy",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Lab For As 180",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "181",
+      "TYPE": "2",
+      "ESSC": "0001",
+      "TITLE": "Lab For As 180",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AS",
+      "COURSE_NUMBER": "182",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Stellar Astronomy",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art Drawing 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art Drawing 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Art Drawing 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Art Drawing 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Art Drawing 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Art Drawing 2",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Painting I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Painting I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "211",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Painting Workshop",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "211",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Painting Workshop",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "213",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Intro To Watercolor Painting",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "213",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Intro To Watercolor Painting",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0027",
+      "TITLE": "Photography I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Photography II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "222",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Digital Photography",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "222",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Digital Photography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "222",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Digital Photography",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "225",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Photography Workshop",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Design I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Design I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Design I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "3d Design",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "3d Design",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Exploratory Art Casting",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "235",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Typography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "At-250",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "251",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "At-251",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "255",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "At-255",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "256",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "At-256",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "260",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Digital Art And Design",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "260",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Digital Art And Design",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "262",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Animation I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "263",
+      "TYPE": "1",
+      "ESSC": "0028",
+      "TITLE": "Digital Drawing And Painting",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "280",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Art Appreciation",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "280",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Art Appreciation",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "281",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "281",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "281",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "281",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "281",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "282",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Art History II",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "282",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Art History II",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "282",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Art History II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "282",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "Art History II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "288",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Art And Design Practices",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "288",
+      "TYPE": "1",
+      "ESSC": "0023",
+      "TITLE": "Art And Design Practices",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "300",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Art Appreciation",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "300",
+      "TYPE": "1",
+      "ESSC": "0024",
+      "TITLE": "Art Appreciation",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "301",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "301",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "301",
+      "TYPE": "1",
+      "ESSC": "0025",
+      "TITLE": "Art History I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "302",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Art Survey Post 1900",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "302",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Art Survey Post 1900",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "AT",
+      "COURSE_NUMBER": "302",
+      "TYPE": "1",
+      "ESSC": "0026",
+      "TITLE": "Art Survey Post 1900",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Survey Of Biological Sciences",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Lab Survey Biological Sciences",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Human Heredity",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Biology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Biology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Biology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Biology",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Human Biology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "108",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Practical Horticulture",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "108",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Practical Horticulture",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Laboratory For Bi 107",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Biology 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Biology 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Biology 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Biology 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Biology 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "115",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Lab For Bi 110",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "115",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Lab For Bi 110",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "115",
+      "TYPE": "2",
+      "ESSC": "0011",
+      "TITLE": "Lab For Bi 110",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "117",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Lab For Bi 112",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Zoology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Zoology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Lab For Bi121",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Lab For Bi121",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "124",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "Western New York Flora",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0023",
+      "TITLE": "Laboratory For Bi 124",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0024",
+      "TITLE": "Human Reproduction",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "147",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Survey Anatomy And Physiology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "147",
+      "TYPE": "1",
+      "ESSC": "0025",
+      "TITLE": "Survey Anatomy And Physiology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "148",
+      "TYPE": "1",
+      "ESSC": "0026",
+      "TITLE": "Laboratory For Bi 147",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Anatomy Physiology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "2",
+      "ESSC": "0001",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "151",
+      "TYPE": "2",
+      "ESSC": "0002",
+      "TITLE": "Lab For Bi 150",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "152",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Anatomy Physiology 2",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "152",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Anatomy Physiology 2",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "152",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Anatomy Physiology 2",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "152",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Anatomy Physiology 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "152",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Anatomy Physiology 2",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "153",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Lab For Bi 152",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "153",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Lab For Bi 152",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "153",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Lab For Bi 152",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "153",
+      "TYPE": "2",
+      "ESSC": "0002",
+      "TITLE": "Lab For Bi 152",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "153",
+      "TYPE": "2",
+      "ESSC": "0004",
+      "TITLE": "Lab For Bi 152",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "169",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Nutrition",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "169",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Nutrition",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "169",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Nutrition",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "169",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Nutrition",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "170",
+      "TYPE": "1",
+      "ESSC": "0027",
+      "TITLE": "Laboratory For Bi 169",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0028",
+      "TITLE": "Genetics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0029",
+      "TITLE": "Laboratory For Bi 220",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Microbiology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "2",
+      "ESSC": "0003",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "2",
+      "ESSC": "0007",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "2",
+      "ESSC": "0008",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "2",
+      "ESSC": "0010",
+      "TITLE": "Lab For Bi 230",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Applied Physiology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BI",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Applied Physiology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Accounting Principles I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Accounting Principles I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Accounting Principles I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Accounting Principles 2",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Accounting Principles 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Accounting Principles 2",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Quant Business Methods",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Quant Business Methods",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Quant Business Methods",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Quant Business Methods",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "131",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Comp Appl In Business",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "131",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Comp Appl In Business",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "131",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Comp Appl In Business",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "131",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Comp Appl In Business",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "131",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Comp Appl In Business",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "137",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Sports Managemen",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "137",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Intro To Sports Managemen",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Intro To Business",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Intro To Business",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Intro To Business",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Marketing 1",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Marketing 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Marketing 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Marketing 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "151",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Marketing 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Accounting Principles 1",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Accounting Principles 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Accounting Principles 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "225",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Intro To Income Tax",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "225",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Intro To Income Tax",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "225",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Intro To Income Tax",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Business Finance",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Business Finance",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Business Finance",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Business Finance",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "233",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Consumer Finance",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "234",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Investments",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "234",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Investments",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "234",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Investments",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Principles Of Management",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Principles Of Management",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Principles Of Management",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Principles Of Management",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Principles Of Management",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Organizational Behavior",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Organizational Behavior",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Organizational Behavior",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Organizational Behavior",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "251",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Marketing II",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "251",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Marketing II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "252",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Marketing Management",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "252",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Marketing Management",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "252",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Marketing Management",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "261",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Business Law I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "261",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Business Law I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "261",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Business Law I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "262",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Business Law 2",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "262",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Business Law 2",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "262",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Business Law 2",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "262",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Business Law 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "315",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Comp App In Bus",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "315",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Comp App In Bus",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "315",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Comp App In Bus",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "400",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Business Organization",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "BU",
+      "COURSE_NUMBER": "400",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Business Organization",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Rhetoric",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Rhetoric",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Communications Theory",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Communications Theory",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Rhetoric Of Vision & Soun",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Rhetoric Of Vision & Soun",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Speech Communication",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Speech Communication",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Intro To Broadcasting",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Intro To Broadcasting",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Writing For Media",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Writing For Media",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Video Field Production",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Video Field Production",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "295",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Video Postproduction",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "295",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Video Postproduction",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "299",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Communic Arts Internship",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CA",
+      "COURSE_NUMBER": "998",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Topics In Communic Arts",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Early Childhood Ed I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Early Childhood Ed I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Early Childhood Ed I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Early Childhood Lab I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Early Childhood Lab I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Early Lab II",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Early Lab II",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Curr Plan For Young Children",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CC",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Curr Plan For Young Children",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Survey Of Science",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Understanding Drugs",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "116",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Chemistry And The Environment",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "118",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Forensic Science",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "119",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Lab For Ch 118",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Understanding Drugs",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Understanding Drugs",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Chemistry I",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "College Chemistry I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "College Chemistry I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "141",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Lab For Ch 140",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "141",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Lab For Ch 140",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "144",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Gen Chem Intro Organic & Bioc",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "144",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Gen Chem Intro Organic & Bioc",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "145",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Lab For Ch 144",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "145",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Lab For Ch 144",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "University Chemistry 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "University Chemistry 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "University Chemistry 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "University Chemistry 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "University Chemistry 1",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Lab For Ch 180",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "182",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "University Chemistry 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "183",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "University Chemistry 2 Lab",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Organic Chemistry 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Lab For  Ch 220",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Analytical Chemistry",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Lab For Ch 240",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "300",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Gen Chem For Science Majors &",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "302",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Ch-302",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "303",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Ch-303",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "352",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "Ch-352",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CH",
+      "COURSE_NUMBER": "353",
+      "TYPE": "1",
+      "ESSC": "0023",
+      "TITLE": "Ch-353",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CR",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro Crim Justice",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CR",
+      "COURSE_NUMBER": "160",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Criminology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CR",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Deviant Behavior",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CR",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Criminal Justice Ethics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Computer Literacy",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Computer Literacy",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Computer Literacy",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Computer Science I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "132",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Computer Science II",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "CS",
+      "COURSE_NUMBER": "232",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Advanced Data Structure",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DA",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Comp Info System",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DA",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro Microcomputer Appli",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DA",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro Microcomputer Appli",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DA",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro Microcomputer Appli",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DA",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Programming Visual Basics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DN",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Modern Jazz Dance I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DN",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Modern Jazz Dance I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Ab Beginning Tap Dance",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Fundamentals Of Acting",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Fundamentals Of Acting",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Dt-101",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Dt-101",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Contemp Theatre Wksp",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Contemp Theatre Wksp",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Theatre",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Theatre",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Intro To Theatre",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Theatre In The Real World",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Theatre In The Real World",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Theatre In The Real World",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Theatre Practicum",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Introduction To Stagecraft",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Introduction To Stagecraft",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "19th Century Russian Theatre",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "108",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "20th Century Russian Theatre",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "DT",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Acting For The Screen",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Introduction To Economics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Consumer Economics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Macroeconomics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Macroeconomics",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Macroeconomics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Macroeconomics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Macroeconomics",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Microeconomics",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Microeconomics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Microeconomics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Microeconomics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EC",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Money And Banking",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Rhetorical Strategies",
+      "TARGET_COLLEGE": "JJC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Rhetorical Strategies",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Rhetorical Strategies",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Rhetorical Strategies",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Rhetorical Strategies",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Composition For The Humanities",
+      "TARGET_COLLEGE": "JJC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Composition For The Humanities",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Composition For The Humanities",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Composition For The Humanities",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Composition For The Humanities",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Comp For The Stem Disciplines",
+      "TARGET_COLLEGE": "JJC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Comp For The Stem Disciplines",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Comp For The Stem Disciplines",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "JJC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "SLU01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Composition",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "JJC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "SLU01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Comp & Interpret Of Lit",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "En-112",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "En-112",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "En-120",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "En-120",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Comp Read In Sci & Lit",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Comp Read In Sci & Lit",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Comp Read In Sci & Lit",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "En-130",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "130",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "En-130",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "132",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Reading/Writing 3",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "132",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Reading/Writing 3",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "132",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Reading/Writing 3",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Creative Writing I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Creative Writing I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Creative Writing I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "141",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Creative Writing II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "142",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Oral/Aural 3",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "142",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Oral/Aural 3",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "142",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Oral/Aural 3",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "En-206",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "American Lit To (1865) I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "211",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "American Lit Since (1865) II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "215",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Afro American Lit",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "215",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Afro American Lit",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "220",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "British Literature I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "221",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "British Literature II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "225",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Shakespeare",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "World Literature",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "World Literature",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "230",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "World Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "235",
+      "TYPE": "1",
+      "ESSC": "0023",
+      "TITLE": "U.S. Latino Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "236",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Images Of Women In Literature",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "236",
+      "TYPE": "1",
+      "ESSC": "0024",
+      "TITLE": "Images Of Women In Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Studies/Short Story",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Studies/Short Story",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0025",
+      "TITLE": "Studies/Short Story",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "245",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Present Day Short Fiction",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "245",
+      "TYPE": "1",
+      "ESSC": "0026",
+      "TITLE": "Present Day Short Fiction",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "20th Cent Amer Novel",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0027",
+      "TITLE": "20th Cent Amer Novel",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "260",
+      "TYPE": "1",
+      "ESSC": "0028",
+      "TITLE": "Studies In Poetry",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "265",
+      "TYPE": "1",
+      "ESSC": "0029",
+      "TITLE": "Modern And Contemporary Poetry",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "270",
+      "TYPE": "1",
+      "ESSC": "0030",
+      "TITLE": "Studies In Drama",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "275",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Culture In Community",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "275",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Culture In Community",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "275",
+      "TYPE": "1",
+      "ESSC": "0031",
+      "TITLE": "Culture In Community",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "280",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Literature And Film",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "280",
+      "TYPE": "1",
+      "ESSC": "0032",
+      "TITLE": "Literature And Film",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "285",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Intro To Film",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "285",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Intro To Film",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "285",
+      "TYPE": "1",
+      "ESSC": "0033",
+      "TITLE": "Intro To Film",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "286",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Contemporary Cinema",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "286",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Contemporary Cinema",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "286",
+      "TYPE": "1",
+      "ESSC": "0034",
+      "TITLE": "Contemporary Cinema",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "290",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Intro Mass Media",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "290",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Intro Mass Media",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "290",
+      "TYPE": "1",
+      "ESSC": "0035",
+      "TITLE": "Intro Mass Media",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "292",
+      "TYPE": "1",
+      "ESSC": "0036",
+      "TITLE": "Childrens Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "294",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Mythology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "294",
+      "TYPE": "1",
+      "ESSC": "0037",
+      "TITLE": "Mythology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "296",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Bible As Lit",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "296",
+      "TYPE": "1",
+      "ESSC": "0038",
+      "TITLE": "Bible As Lit",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "297",
+      "TYPE": "1",
+      "ESSC": "0039",
+      "TITLE": "Topics In Lit:Major Authors",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "298",
+      "TYPE": "1",
+      "ESSC": "0040",
+      "TITLE": "Literary Periods & Movements",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "299",
+      "TYPE": "1",
+      "ESSC": "0041",
+      "TITLE": "Topics In Lit: Genre & Theme",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "310",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Creat Writ I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "310",
+      "TYPE": "1",
+      "ESSC": "0042",
+      "TITLE": "Creat Writ I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "320",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Ab Journalism 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "320",
+      "TYPE": "1",
+      "ESSC": "0043",
+      "TITLE": "Ab Journalism 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "331",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Ab Pub Practicim 2",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "331",
+      "TYPE": "1",
+      "ESSC": "0044",
+      "TITLE": "Ab Pub Practicim 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "410",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "410",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Public Speaking",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "426",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Interpersonal Communicat",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "426",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Interpersonal Communicat",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "426",
+      "TYPE": "1",
+      "ESSC": "0045",
+      "TITLE": "Interpersonal Communicat",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "520",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Topics In Literature",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "EN",
+      "COURSE_NUMBER": "520",
+      "TYPE": "1",
+      "ESSC": "0046",
+      "TITLE": "Topics In Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "FR",
+      "COURSE_NUMBER": "113",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Inter French II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Political Science",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Political Science",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "American Government",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "American Government",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "American Government",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "American Government",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "American Government",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "American Government II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GO",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "International Political Rel",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Physical Geography",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Intro To Physical Geography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Human Geography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro To Human Geography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "World Regional Geography",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "150",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Intro To Geographic Info Sys",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Geo Info Sys Skills & Techn",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GP",
+      "COURSE_NUMBER": "290",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Adv Topics Geo Info Systems",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "GS",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Success Skills",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Foundations Of Western Ci",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Foundations Of Western Ci",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Foundations Of Western Ci",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "American History 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "American History 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "American History 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "American History 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "American History 2",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "African-American History",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "African-American History",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "African-American History",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "World Civilizations I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "World Civilizations I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "World Civilizations I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "World Civilizations I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Wrld Civilization II",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Wrld Civilization II",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Wrld Civilization II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "107",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Wrld Civilization II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "108",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "American Labor History",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Modern Europe I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Modern Europe I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Modern Europe II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "British History To 1688",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "British Hist Since 1688",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "British Hist Since 1688",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "British Hist Since 1688",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "115",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "History Of Poverty In America",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "136",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Sanitation",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "East Asia To 1800",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "182",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "East Asia Since 1800",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "209",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "History Of Modern China",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Civil War And Reconstruction",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "231",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Civil War And Reconstruction",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Hist Of World War II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "241",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Hist Of World War II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HI",
+      "COURSE_NUMBER": "260",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "History Of American Women",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Health Education",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Health",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Drug Use & Abuse",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Drug Use & Abuse",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Drug Use & Abuse",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Community Health",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Personal Health",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Personal Health",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Personal Health",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Current Issues In Health",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "106",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Current Issues In Health",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Foundations Of Health",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "First Aid",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "First Aid",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HT",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "First Aid",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Interaction",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Interaction",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Interaction",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Human Interaction",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Human Services II",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Human Services II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Human Services II",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro To Helping Relationships",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro To Helping Relationships",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intro To Helping Relationships",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Human Services Iv",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Human Services Iv",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "HU",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Human Services Iv",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MH",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Fundamentals Of Electronics",
+      "TARGET_COLLEGE": "NCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Math Of Dosage",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Math Of Dosage",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Survey Of Mathematics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Survey Of Mathematics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Survey Of Mathematics",
+      "TARGET_COLLEGE": "NCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Survey Of Mathematics",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Survey Of Mathematics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "116",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Algebra In The Real World",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "116",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Algebra In The Real World",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "116",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Algebra In The Real World",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "118",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Math For Elem Educ Teachers I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "119",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Math For Elem Educ Teachers II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Technical Mathematics I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Technical Mathematics I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Technical Mathematics II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "College Math 1",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "College Math 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "College Math 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "College Math 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "126",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "College Mathematics II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "126",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "College Mathematics II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Elem Inferential Statistics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Elem Inferential Statistics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "140",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Elem Inferential Statistics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "143",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Introductory Statistics 1",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "143",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Introductory Statistics 1",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "143",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Introductory Statistics 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "143",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Introductory Statistics 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "143",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Introductory Statistics 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "144",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Introductory Statistics II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "167",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Discrete Mathematics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "171",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Elements Calc W Technical App",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "175",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Survey Calculus I",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "175",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Survey Calculus I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "175",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Survey Calculus I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "176",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Survey Of Calculus II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "177",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Mathematical Analysis For Mgmt",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Pre Calculus Mathematics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "180",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Pre Calculus Mathematics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Calc & Analyt 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Calc & Analyt 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "181",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Calc & Analyt 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "182",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Calc & Analytic Geometry II",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "182",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Calc & Analytic Geometry II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "191",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "App Of The Digital Computer",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "283",
+      "TYPE": "1",
+      "ESSC": "0023",
+      "TITLE": "Calc & Analytic Geometry Iii",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "284",
+      "TYPE": "1",
+      "ESSC": "0024",
+      "TITLE": "Intro Differential Equations",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MT",
+      "COURSE_NUMBER": "292",
+      "TYPE": "1",
+      "ESSC": "0025",
+      "TITLE": "Introduction To Linear Algebra",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Exploring World Music",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Exploring World Music",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "115",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Pep Band",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "116",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Pep Band II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Fund Of Music",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "200",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Fund Of Music",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Instrumentation And Arranging",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Jazz Ensemble I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Jazz Ensemble II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "204",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Jazz Ensemble Iii",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Jazz Ensemble Iv",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Chorus I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Chorus I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "207",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Chorus II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "208",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Chorus Iii",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "209",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Chorus Iv",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "209",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Chorus Iv",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "The Enjoyment Of Music",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "The Enjoyment Of Music",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "210",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "The Enjoyment Of Music",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "213",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Twentieth Century Music",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Introduction To Folk Guitar",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Introduction To Folk Guitar",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Introduction To Folk Guitar",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "215",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "History Of Jazz",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "215",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "History Of Jazz",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "217",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Hist Pop Music",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "217",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Hist Pop Music",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Beginning Piano I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "MU",
+      "COURSE_NUMBER": "240",
+      "TYPE": "1",
+      "ESSC": "0019",
+      "TITLE": "Beginning Piano I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "OF",
+      "COURSE_NUMBER": "400",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Business Communication",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "OF",
+      "COURSE_NUMBER": "402",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Bus Communciation II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Outdoor Educ",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Exercise Sci",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "109",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Exercise Sci",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Found Of Physical Ed",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "History Of Sports In The",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Social Psyc. Of Sport",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "121",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Stud Athlete & Coll",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "122",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Fund Inter/ Coll Atl I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "123",
+      "TYPE": "1",
+      "ESSC": "0020",
+      "TITLE": "Fund Inter/Coll Ath II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "124",
+      "TYPE": "1",
+      "ESSC": "0021",
+      "TITLE": "Fund Of Intercoll Athletics 3",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "125",
+      "TYPE": "1",
+      "ESSC": "0022",
+      "TITLE": "Fund Of Intercoll Athletics Iv",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Physical Fitness I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0010",
+      "TITLE": "Physical Fitness II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0011",
+      "TITLE": "Yoga I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "223",
+      "TYPE": "1",
+      "ESSC": "0012",
+      "TITLE": "Weight Training I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "250",
+      "TYPE": "1",
+      "ESSC": "0013",
+      "TITLE": "Football",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "260",
+      "TYPE": "1",
+      "ESSC": "0014",
+      "TITLE": "Physical Ed Pract I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "265",
+      "TYPE": "1",
+      "ESSC": "0015",
+      "TITLE": "Phys Ed Pract II",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "300",
+      "TYPE": "1",
+      "ESSC": "0016",
+      "TITLE": "Beginning Swimming",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "303",
+      "TYPE": "1",
+      "ESSC": "0017",
+      "TITLE": "Lifeguarding",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PE",
+      "COURSE_NUMBER": "304",
+      "TYPE": "1",
+      "ESSC": "0018",
+      "TITLE": "Water Safety Inst.",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Science Of Disasters",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Environmental Sci.",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Environmental Sci.",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "120",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Environmental Sci.",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "270",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "College Physics 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PH",
+      "COURSE_NUMBER": "482",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Physics + Lab",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "SLU01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "General Psychology",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Skills For Effective Parenting",
+      "TARGET_COLLEGE": "NCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Skills For Effective Parenting",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "The Sci Of Happiness",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "SLU01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Developmental Psychology",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Abnormal Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Abnormal Psychology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Abnormal Psychology",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Abnormal Psychology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Social Psychology",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Social Psychology",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Social Psychology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "204",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Personality",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "204",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Personality",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "204",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Personality",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "204",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Personality",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Health Psych",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Health Psych",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "207",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Child Psych",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "207",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Child Psych",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PS",
+      "COURSE_NUMBER": "207",
+      "TYPE": "1",
+      "ESSC": "0009",
+      "TITLE": "Child Psych",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Critical Thinking",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Critical Thinking",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Critical Thinking",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Critical Thinking",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Critical Thinking",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Knowledge & Reality",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Knowledge & Reality",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Logic",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Logic",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Philosophy Of Religion I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Philosophy Of Religion I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Philosophy Of Religion I",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Philosophy Of Religion I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Social & Political Philosophy",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Social & Political Philosophy",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Ethics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Ethics",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Ethics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Biomedical Ethics",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Biomedical Ethics",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Biomedical Ethics",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Biomedical Ethics",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "PY",
+      "COURSE_NUMBER": "115",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Philosophy Of Law",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Life Science",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "104",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Aquatics",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Recreation Skills I",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "105",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Recreation Skills I",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Leadership Practicum Iv",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "RE",
+      "COURSE_NUMBER": "114",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Leadership Practicum Iv",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "QCC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "SLU01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "100",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Intro To Soc 1",
+      "TARGET_COLLEGE": "YRK01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Social Institutions",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Urban Sociology",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Sociology Of The Family",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SO",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Origins Of Modern World System",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "101",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Sp-101",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Spanish 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Spanish 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Spanish 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Spanish 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "110",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Elementary Spanish 1",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Elementary Spanish 2",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Elementary Spanish 2",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Elementary Spanish 2",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Elementary Spanish 2",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "111",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Elementary Spanish 2",
+      "TARGET_COLLEGE": "SPS01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intermediate Spanish 1",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intermediate Spanish 1",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intermediate Spanish 1",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "112",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Intermediate Spanish 1",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "201",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Spanish Composition I",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "202",
+      "TYPE": "1",
+      "ESSC": "0006",
+      "TITLE": "Spanish Composition II",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0007",
+      "TITLE": "Intro To Spanish Literature",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SP",
+      "COURSE_NUMBER": "206",
+      "TYPE": "1",
+      "ESSC": "0008",
+      "TITLE": "Spanish Lit In Translation",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Social Problems",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "102",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Social Problems",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "103",
+      "TYPE": "1",
+      "ESSC": "0003",
+      "TITLE": "Technology And Society",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "203",
+      "TYPE": "1",
+      "ESSC": "0004",
+      "TITLE": "Human Sexualities",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Aging  Dying & Death",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "205",
+      "TYPE": "1",
+      "ESSC": "0002",
+      "TITLE": "Aging  Dying & Death",
+      "TARGET_COLLEGE": "BKL01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Exceptional Education",
+      "TARGET_COLLEGE": "BMC01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Exceptional Education",
+      "TARGET_COLLEGE": "LEH01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "SS",
+      "COURSE_NUMBER": "214",
+      "TYPE": "1",
+      "ESSC": "0005",
+      "TITLE": "Exceptional Education",
+      "TARGET_COLLEGE": "HTR01"
+    },
+    {
+      "SOURCE_COLLEGE": "00001609",
+      "SUBJECT": "TE",
+      "COURSE_NUMBER": "222",
+      "TYPE": "1",
+      "ESSC": "0001",
+      "TITLE": "Television Productions",
+      "TARGET_COLLEGE": "BKL01"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "institutions": [
+    {
+      "id": "harvard",
+      "name": "Harvard University",
+      "shortName": "Harvard",
+      "type": "university",
+      "location": {
+        "city": "Cambridge",
+        "state": "MA",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": 16,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 5,
+          "notes": "AP credits only count toward Advanced Standing if student has 4+ scores of 5. Does not count toward graduation requirements unless Advanced Standing is activated."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 7,
+          "notes": "Higher Level only. Similar rules as AP for Advanced Standing."
+        }
+      },
+      "website": "https://college.harvard.edu",
+      "registrarUrl": "https://registrar.fas.harvard.edu"
+    },
+    {
+      "id": "yale",
+      "name": "Yale University",
+      "shortName": "Yale",
+      "type": "university",
+      "location": {
+        "city": "New Haven",
+        "state": "CT",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": null,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 4,
+          "notes": "Credits called 'acceleration credits'. Max 2 credits per subject. Some subjects require score of 5."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 6,
+          "notes": "Higher Level only. Score of 6 or 7 required for most subjects."
+        }
+      },
+      "website": "https://yale.edu",
+      "registrarUrl": "https://registrar.yale.edu"
+    },
+    {
+      "id": "princeton",
+      "name": "Princeton University",
+      "shortName": "Princeton",
+      "type": "university",
+      "location": {
+        "city": "Princeton",
+        "state": "NJ",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": null,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 5,
+          "notes": "Most subjects require score of 5 for advanced placement credit. Each AP unit replaces one Princeton course."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 7,
+          "notes": "Higher Level only. Score of 7 typically required."
+        }
+      },
+      "website": "https://princeton.edu",
+      "registrarUrl": "https://registrar.princeton.edu"
+    },
+    {
+      "id": "columbia",
+      "name": "Columbia University",
+      "shortName": "Columbia",
+      "type": "university",
+      "location": {
+        "city": "New York",
+        "state": "NY",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": 64,
+        "minGradeForTransfer": "C-",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 5,
+          "notes": "Max 16 points of AP credit. Cannot be used for Core Curriculum courses."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 6,
+          "notes": "Higher Level only. Scores of 6 or 7 earn 6 points per exam."
+        }
+      },
+      "website": "https://columbia.edu",
+      "registrarUrl": "https://registrar.columbia.edu"
+    },
+    {
+      "id": "upenn",
+      "name": "University of Pennsylvania",
+      "shortName": "Penn",
+      "type": "university",
+      "location": {
+        "city": "Philadelphia",
+        "state": "PA",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": null,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 5,
+          "notes": "XCAT system used for all external credit evaluation. Most credits require score of 5."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 6,
+          "notes": "Higher Level only. Scores of 6 or 7 required for credit."
+        }
+      },
+      "website": "https://upenn.edu",
+      "registrarUrl": "https://srfs.upenn.edu"
+    },
+    {
+      "id": "brown",
+      "name": "Brown University",
+      "shortName": "Brown",
+      "type": "university",
+      "location": {
+        "city": "Providence",
+        "state": "RI",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": null,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 4,
+          "notes": "Brown awards placement credit only - does NOT count toward 30 course graduation requirement. Placement notation appears on transcript."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 5,
+          "notes": "Higher Level only. Used for placement, not graduation credit."
+        }
+      },
+      "website": "https://brown.edu",
+      "registrarUrl": "https://registrar.brown.edu"
+    },
+    {
+      "id": "dartmouth",
+      "name": "Dartmouth College",
+      "shortName": "Dartmouth",
+      "type": "university",
+      "location": {
+        "city": "Hanover",
+        "state": "NH",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": null,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 4,
+          "notes": "Credit on entrance appears on transcript but does NOT count toward 35 credits required to graduate."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 6,
+          "notes": "Higher Level only. Scores of 6 or 7 grant credit on entrance."
+        }
+      },
+      "website": "https://dartmouth.edu",
+      "registrarUrl": "https://www.dartmouth.edu/reg/"
+    },
+    {
+      "id": "cornell",
+      "name": "Cornell University",
+      "shortName": "Cornell",
+      "type": "university",
+      "location": {
+        "city": "Ithaca",
+        "state": "NY",
+        "country": "US"
+      },
+      "transferPolicy": {
+        "acceptsTransferCredits": true,
+        "maxTransferCredits": 60,
+        "minGradeForTransfer": "C",
+        "apPolicy": {
+          "acceptsAP": true,
+          "minScore": 4,
+          "notes": "Policies vary by college within Cornell. TES database contains evaluated equivalencies."
+        },
+        "ibPolicy": {
+          "acceptsIB": true,
+          "minScore": 5,
+          "notes": "Higher Level exams evaluated similarly to AP. Check specific college policies."
+        }
+      },
+      "website": "https://cornell.edu",
+      "registrarUrl": "https://registrar.cornell.edu"
+    }
+  ],
+  "metadata": {
+    "source": "Official university websites and registrar pages",
+    "scrapedAt": "2026-02-01T17:45:00Z",
+    "notes": "Ivy League transfer credit policies. Most Ivies are restrictive - AP/IB credits typically grant placement rather than graduation credit."
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "uwmadison",
+    "name": "University of Wisconsin–Madison",
+    "shortName": "UW–Madison",
+    "state": "WI",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": "https://www.wisc.edu/"
+  },
+  {
+    "id": "wtcs",
+    "name": "Wisconsin Technical College System (WTCS)",
+    "shortName": "WTCS",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": "https://www.wtcsystem.edu/"
+  }
+]

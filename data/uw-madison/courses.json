@@ -1,0 +1,758 @@
+[
+  {
+    "id": "wtcs__ENGLISH101",
+    "institutionId": "wtcs",
+    "code": "ENGLISH 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__801-195",
+    "institutionId": "uwmadison",
+    "code": "801-195",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__801-136",
+    "institutionId": "uwmadison",
+    "code": "801-136",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ENG101",
+    "institutionId": "wtcs",
+    "code": "ENG 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ENG1130",
+    "institutionId": "wtcs",
+    "code": "ENG 1130",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ENG100",
+    "institutionId": "wtcs",
+    "code": "ENG 100",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CJ203",
+    "institutionId": "wtcs",
+    "code": "CJ 203",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHIL120",
+    "institutionId": "wtcs",
+    "code": "PHIL 120",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-166",
+    "institutionId": "uwmadison",
+    "code": "809-166",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHILOS103",
+    "institutionId": "wtcs",
+    "code": "PHILOS 103",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-103",
+    "institutionId": "uwmadison",
+    "code": "809-103",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-159",
+    "institutionId": "uwmadison",
+    "code": "809-159",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHIL230",
+    "institutionId": "wtcs",
+    "code": "PHIL 230",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHIL121",
+    "institutionId": "wtcs",
+    "code": "PHIL 121",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__LOG250",
+    "institutionId": "wtcs",
+    "code": "LOG 250",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHIL212",
+    "institutionId": "wtcs",
+    "code": "PHIL 212",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC251",
+    "institutionId": "wtcs",
+    "code": "PSYC 251",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH303",
+    "institutionId": "wtcs",
+    "code": "PSYCH 303",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-188",
+    "institutionId": "uwmadison",
+    "code": "809-188",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCHLGY4430",
+    "institutionId": "wtcs",
+    "code": "PSYCHLGY 4430",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC325",
+    "institutionId": "wtcs",
+    "code": "PSYC 325",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC362",
+    "institutionId": "wtcs",
+    "code": "PSYC 362",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC230",
+    "institutionId": "wtcs",
+    "code": "PSYC 230",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH203",
+    "institutionId": "wtcs",
+    "code": "PSYCH 203",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC100",
+    "institutionId": "wtcs",
+    "code": "PSYC 100",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-199",
+    "institutionId": "uwmadison",
+    "code": "809-199",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH102",
+    "institutionId": "wtcs",
+    "code": "PSYCH 102",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSY100",
+    "institutionId": "wtcs",
+    "code": "PSY 100",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC202",
+    "institutionId": "wtcs",
+    "code": "PSYC 202",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH101",
+    "institutionId": "wtcs",
+    "code": "PSYCH 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSY202",
+    "institutionId": "wtcs",
+    "code": "PSY 202",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC101",
+    "institutionId": "wtcs",
+    "code": "PSYC 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC1130",
+    "institutionId": "wtcs",
+    "code": "PSYC 1130",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYC110",
+    "institutionId": "wtcs",
+    "code": "PSYC 110",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH211",
+    "institutionId": "wtcs",
+    "code": "PSYCH 211",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSY205",
+    "institutionId": "wtcs",
+    "code": "PSY 205",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__GEL999",
+    "institutionId": "wtcs",
+    "code": "GEL 999",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCHLGY2030",
+    "institutionId": "wtcs",
+    "code": "PSYCHLGY 2030",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-197",
+    "institutionId": "uwmadison",
+    "code": "809-197",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PSYCH104",
+    "institutionId": "wtcs",
+    "code": "PSYCH 104",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCIOL102",
+    "institutionId": "wtcs",
+    "code": "SOCIOL 102",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-196",
+    "institutionId": "uwmadison",
+    "code": "809-196",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-172",
+    "institutionId": "uwmadison",
+    "code": "809-172",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOC130",
+    "institutionId": "wtcs",
+    "code": "SOC 130",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCI210",
+    "institutionId": "wtcs",
+    "code": "SOCI 210",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__STUD213",
+    "institutionId": "wtcs",
+    "code": "STUD 213",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOC225",
+    "institutionId": "wtcs",
+    "code": "SOC 225",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCIOL224",
+    "institutionId": "wtcs",
+    "code": "SOCIOL 224",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOC234",
+    "institutionId": "wtcs",
+    "code": "SOC 234",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ETHNSTDY1030",
+    "institutionId": "wtcs",
+    "code": "ETHNSTDY 1030",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCI220",
+    "institutionId": "wtcs",
+    "code": "SOCI 220",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCI273",
+    "institutionId": "wtcs",
+    "code": "SOCI 273",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOC101",
+    "institutionId": "wtcs",
+    "code": "SOC 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOCIOL101",
+    "institutionId": "wtcs",
+    "code": "SOCIOL 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SOC110",
+    "institutionId": "wtcs",
+    "code": "SOC 110",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__POLS110",
+    "institutionId": "wtcs",
+    "code": "POLS 110",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-122",
+    "institutionId": "uwmadison",
+    "code": "809-122",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__SCI101",
+    "institutionId": "wtcs",
+    "code": "SCI 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__POL101",
+    "institutionId": "wtcs",
+    "code": "POL 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__POLS104",
+    "institutionId": "wtcs",
+    "code": "POLS 104",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__809-195",
+    "institutionId": "uwmadison",
+    "code": "809-195",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON201",
+    "institutionId": "wtcs",
+    "code": "ECON 201",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__806-114",
+    "institutionId": "uwmadison",
+    "code": "806-114",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON100",
+    "institutionId": "wtcs",
+    "code": "ECON 100",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECO101",
+    "institutionId": "wtcs",
+    "code": "ECO 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON101",
+    "institutionId": "wtcs",
+    "code": "ECON 101",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON1010",
+    "institutionId": "wtcs",
+    "code": "ECON 1010",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON110",
+    "institutionId": "wtcs",
+    "code": "ECON 110",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__ECON235",
+    "institutionId": "wtcs",
+    "code": "ECON 235",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYSICS103",
+    "institutionId": "wtcs",
+    "code": "PHYSICS 103",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYSICS121",
+    "institutionId": "wtcs",
+    "code": "PHYSICS 121",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHY121",
+    "institutionId": "wtcs",
+    "code": "PHY 121",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__AST171",
+    "institutionId": "wtcs",
+    "code": "AST 171",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS105",
+    "institutionId": "wtcs",
+    "code": "PHYS 105",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYSICS1350",
+    "institutionId": "wtcs",
+    "code": "PHYSICS 1350",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS114",
+    "institutionId": "wtcs",
+    "code": "PHYS 114",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__BIOL105",
+    "institutionId": "wtcs",
+    "code": "BIOL 105",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__BIOLOGY201",
+    "institutionId": "wtcs",
+    "code": "BIOLOGY 201",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS211",
+    "institutionId": "wtcs",
+    "code": "PHYS 211",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__806-186",
+    "institutionId": "uwmadison",
+    "code": "806-186",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHY103",
+    "institutionId": "wtcs",
+    "code": "PHY 103",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYSICS120",
+    "institutionId": "wtcs",
+    "code": "PHYSICS 120",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHY120",
+    "institutionId": "wtcs",
+    "code": "PHY 120",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS121",
+    "institutionId": "wtcs",
+    "code": "PHYS 121",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS241",
+    "institutionId": "wtcs",
+    "code": "PHYS 241",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYS107",
+    "institutionId": "wtcs",
+    "code": "PHYS 107",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__PHYSICS140",
+    "institutionId": "wtcs",
+    "code": "PHYSICS 140",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CHEM102",
+    "institutionId": "wtcs",
+    "code": "CHEM 102",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__806-134",
+    "institutionId": "uwmadison",
+    "code": "806-134",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CHEM215",
+    "institutionId": "wtcs",
+    "code": "CHEM 215",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CHEM189",
+    "institutionId": "wtcs",
+    "code": "CHEM 189",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CHEM103",
+    "institutionId": "wtcs",
+    "code": "CHEM 103",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__806-197",
+    "institutionId": "uwmadison",
+    "code": "806-197",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__CHE204",
+    "institutionId": "wtcs",
+    "code": "CHE 204",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__BIO306",
+    "institutionId": "wtcs",
+    "code": "BIO 306",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__804-197",
+    "institutionId": "uwmadison",
+    "code": "804-197",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__BIOL355",
+    "institutionId": "wtcs",
+    "code": "BIOL 355",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH112",
+    "institutionId": "wtcs",
+    "code": "MATH 112",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH104",
+    "institutionId": "wtcs",
+    "code": "MATH 104",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MTH151",
+    "institutionId": "wtcs",
+    "code": "MTH 151",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH114",
+    "institutionId": "wtcs",
+    "code": "MATH 114",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__BIO324",
+    "institutionId": "wtcs",
+    "code": "BIO 324",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__804-198",
+    "institutionId": "uwmadison",
+    "code": "804-198",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH111",
+    "institutionId": "wtcs",
+    "code": "MATH 111",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH202",
+    "institutionId": "wtcs",
+    "code": "MATH 202",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MTH207",
+    "institutionId": "wtcs",
+    "code": "MTH 207",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "wtcs__MATH113",
+    "institutionId": "wtcs",
+    "code": "MATH 113",
+    "title": "",
+    "credits": 0
+  },
+  {
+    "id": "uwmadison__804-196",
+    "institutionId": "uwmadison",
+    "code": "804-196",
+    "title": "",
+    "credits": 0
+  }
+]

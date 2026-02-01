@@ -1,0 +1,6690 @@
+[
+  {
+    "id": "fl-prefix-aae",
+    "state": "FL",
+    "prefix": "AAE",
+    "title": "APPLIED ACADEMICS FOR ADULT EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-abe",
+    "state": "FL",
+    "prefix": "ABE",
+    "title": "AGRICULTURAL AND BIOLOGICAL ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-abt",
+    "state": "FL",
+    "prefix": "ABT",
+    "title": "ARABIC CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-abw",
+    "state": "FL",
+    "prefix": "ABW",
+    "title": "ARABIC LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-abx",
+    "state": "FL",
+    "prefix": "ABX",
+    "title": "ADULT BASIC EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-acg",
+    "state": "FL",
+    "prefix": "ACG",
+    "title": "ACCOUNTING: GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aco",
+    "state": "FL",
+    "prefix": "ACO",
+    "title": "ACCOUNTING: OCCUPATIONAL/TECHNICAL VARIABLE PACED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-acr",
+    "state": "FL",
+    "prefix": "ACR",
+    "title": "HVACR: HEATING/VENTILATION/AC/REFRIGERATION: TECH/TRADES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ade",
+    "state": "FL",
+    "prefix": "ADE",
+    "title": "ADULT EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-adv",
+    "state": "FL",
+    "prefix": "ADV",
+    "title": "ADVERTISING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aeb",
+    "state": "FL",
+    "prefix": "AEB",
+    "title": "AGRICULTURAL ECONOMICS AND BUSINESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aec",
+    "state": "FL",
+    "prefix": "AEC",
+    "title": "AGRICULTURAL EDUCATION AND COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aee",
+    "state": "FL",
+    "prefix": "AEE",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aer",
+    "state": "FL",
+    "prefix": "AER",
+    "title": "AUTOMOTIVE MECHANICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-afa",
+    "state": "FL",
+    "prefix": "AFA",
+    "title": "AFRICAN-AMERICAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-afh",
+    "state": "FL",
+    "prefix": "AFH",
+    "title": "AFRICAN HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-afr",
+    "state": "FL",
+    "prefix": "AFR",
+    "title": "AEROSPACE STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-afs",
+    "state": "FL",
+    "prefix": "AFS",
+    "title": "AFRICAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-age",
+    "state": "FL",
+    "prefix": "AGE",
+    "title": "(DISCONTINUED--SEE AOM)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-agg",
+    "state": "FL",
+    "prefix": "AGG",
+    "title": "AGRICULTURE - GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-agr",
+    "state": "FL",
+    "prefix": "AGR",
+    "title": "AGRONOMY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ahm",
+    "state": "FL",
+    "prefix": "AHM",
+    "title": "AMHARIC LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aht",
+    "state": "FL",
+    "prefix": "AHT",
+    "title": "AMHARIC CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ahw",
+    "state": "FL",
+    "prefix": "AHW",
+    "title": "AMHARIC LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aka",
+    "state": "FL",
+    "prefix": "AKA",
+    "title": "AKAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-akt",
+    "state": "FL",
+    "prefix": "AKT",
+    "title": "AKAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-akw",
+    "state": "FL",
+    "prefix": "AKW",
+    "title": "AKAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-als",
+    "state": "FL",
+    "prefix": "ALS",
+    "title": "AGRICULTURE AND LIFE SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-amh",
+    "state": "FL",
+    "prefix": "AMH",
+    "title": "AMERICAN HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aml",
+    "state": "FL",
+    "prefix": "AML",
+    "title": "AMERICAN LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ams",
+    "state": "FL",
+    "prefix": "AMS",
+    "title": "AMERICAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-amt",
+    "state": "FL",
+    "prefix": "AMT",
+    "title": "AVIATION MAINTENANCE TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ane",
+    "state": "FL",
+    "prefix": "ANE",
+    "title": "ANESTHESIA TECHNOLOGY (OBSOLETE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ang",
+    "state": "FL",
+    "prefix": "ANG",
+    "title": "ANTHROPOLOGY--GRADUATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ans",
+    "state": "FL",
+    "prefix": "ANS",
+    "title": "ANIMAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ant",
+    "state": "FL",
+    "prefix": "ANT",
+    "title": "ANTHROPOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aom",
+    "state": "FL",
+    "prefix": "AOM",
+    "title": "AGRICULTURAL OPERATIONS MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-apa",
+    "state": "FL",
+    "prefix": "APA",
+    "title": "APPLIED ACCOUNTING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-apk",
+    "state": "FL",
+    "prefix": "APK",
+    "title": "APPLIED KINESIOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ara",
+    "state": "FL",
+    "prefix": "ARA",
+    "title": "ARABIC LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-arc",
+    "state": "FL",
+    "prefix": "ARC",
+    "title": "ARCHITECTURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ard",
+    "state": "FL",
+    "prefix": "ARD",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-are",
+    "state": "FL",
+    "prefix": "ARE",
+    "title": "ART EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-arh",
+    "state": "FL",
+    "prefix": "ARH",
+    "title": "ART HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-arr",
+    "state": "FL",
+    "prefix": "ARR",
+    "title": "AUTOBODY REPAIR AND REFINISHING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-art",
+    "state": "FL",
+    "prefix": "ART",
+    "title": "ART",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-arv",
+    "state": "FL",
+    "prefix": "ARV",
+    "title": "ART, VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-asb",
+    "state": "FL",
+    "prefix": "ASB",
+    "title": "ACADEMIC SKILLS BUILDING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-asc",
+    "state": "FL",
+    "prefix": "ASC",
+    "title": "AVIATION SCIENCE: GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-asg",
+    "state": "FL",
+    "prefix": "ASG",
+    "title": "OBSOLETE, NO LONGER IN USE (SEE ANS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ash",
+    "state": "FL",
+    "prefix": "ASH",
+    "title": "ASIAN HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-asl",
+    "state": "FL",
+    "prefix": "ASL",
+    "title": "AMERICAN SIGN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-asn",
+    "state": "FL",
+    "prefix": "ASN",
+    "title": "ASIAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ast",
+    "state": "FL",
+    "prefix": "AST",
+    "title": "ASTRONOMY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ate",
+    "state": "FL",
+    "prefix": "ATE",
+    "title": "ANIMAL SCIENCE TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-atf",
+    "state": "FL",
+    "prefix": "ATF",
+    "title": "AVIATION TECHNOLOGY: FLIGHT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-atr",
+    "state": "FL",
+    "prefix": "ATR",
+    "title": "ATHLETIC TRAINING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-att",
+    "state": "FL",
+    "prefix": "ATT",
+    "title": "AVIATION TECHNOLOGY: THEORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-avm",
+    "state": "FL",
+    "prefix": "AVM",
+    "title": "AVIATION MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-avs",
+    "state": "FL",
+    "prefix": "AVS",
+    "title": "AVIONICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-aym",
+    "state": "FL",
+    "prefix": "AYM",
+    "title": "AYMARA LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ban",
+    "state": "FL",
+    "prefix": "BAN",
+    "title": "COMMERCIAL BANKING (AIB COURSES ONLY)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bca",
+    "state": "FL",
+    "prefix": "BCA",
+    "title": "BUILDING CONSTRUCTION APPRENTICESHIPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bcc",
+    "state": "FL",
+    "prefix": "BCC",
+    "title": "ENTIRE PREFIX OBSOLETE (TO MDC EFF 5/1/2013)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bch",
+    "state": "FL",
+    "prefix": "BCH",
+    "title": "BIOCHEMISTRY (BIOPHYSICS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bcn",
+    "state": "FL",
+    "prefix": "BCN",
+    "title": "BUILDING CONSTRUCTION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bct",
+    "state": "FL",
+    "prefix": "BCT",
+    "title": "BUILDING CONSTRUCTION TRADES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bcv",
+    "state": "FL",
+    "prefix": "BCV",
+    "title": "BUILDING CONSTRUCTION: VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bme",
+    "state": "FL",
+    "prefix": "BME",
+    "title": "BIOMEDICAL ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bms",
+    "state": "FL",
+    "prefix": "BMS",
+    "title": "BASIC MEDICAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bot",
+    "state": "FL",
+    "prefix": "BOT",
+    "title": "BOTANY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-brc",
+    "state": "FL",
+    "prefix": "BRC",
+    "title": "BANKING RELATED COURSES (NOT AIB OR IFE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bsc",
+    "state": "FL",
+    "prefix": "BSC",
+    "title": "BIOLOGICAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bte",
+    "state": "FL",
+    "prefix": "BTE",
+    "title": "BUSINESS TEACHER EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-bul",
+    "state": "FL",
+    "prefix": "BUL",
+    "title": "BUSINESS LAW",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cai",
+    "state": "FL",
+    "prefix": "CAI",
+    "title": "COMPUTING:  ARTIFICIAL INTELLIGENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cap",
+    "state": "FL",
+    "prefix": "CAP",
+    "title": "COMPUTER APPLICATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cas",
+    "state": "FL",
+    "prefix": "CAS",
+    "title": "CLINICAL AUDIOLOGY AND SPEECH LANGUAGE PATHOLOGY(SEE SPA)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cat",
+    "state": "FL",
+    "prefix": "CAT",
+    "title": "CATALAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cbh",
+    "state": "FL",
+    "prefix": "CBH",
+    "title": "COMPARATIVE PSYCHOLOGY AND ANIMAL BEHAVIOR",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cce",
+    "state": "FL",
+    "prefix": "CCE",
+    "title": "CIVIL CONSTRUCTION ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ccj",
+    "state": "FL",
+    "prefix": "CCJ",
+    "title": "CRIMINOLOGY AND CRIMINAL JUSTICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cda",
+    "state": "FL",
+    "prefix": "CDA",
+    "title": "COMPUTER DESIGN/ARCHITECTURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ceg",
+    "state": "FL",
+    "prefix": "CEG",
+    "title": "CIVIL GEOTECHNICAL ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cen",
+    "state": "FL",
+    "prefix": "CEN",
+    "title": "COMPUTER SOFTWARE ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ces",
+    "state": "FL",
+    "prefix": "CES",
+    "title": "CIVIL ENGINEERING STRUCTURES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cet",
+    "state": "FL",
+    "prefix": "CET",
+    "title": "COMPUTER ENGINEERING TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cgn",
+    "state": "FL",
+    "prefix": "CGN",
+    "title": "CIVIL ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cgs",
+    "state": "FL",
+    "prefix": "CGS",
+    "title": "COMPUTER GENERAL STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chd",
+    "state": "FL",
+    "prefix": "CHD",
+    "title": "HOME ECONOMICS: CHILD DEVELOPMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chi",
+    "state": "FL",
+    "prefix": "CHI",
+    "title": "CHINESE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chm",
+    "state": "FL",
+    "prefix": "CHM",
+    "title": "CHEMISTRY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chr",
+    "state": "FL",
+    "prefix": "CHR",
+    "title": "CHIROPRACTIC",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chs",
+    "state": "FL",
+    "prefix": "CHS",
+    "title": "CHEMISTRY - SPECIALIZED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cht",
+    "state": "FL",
+    "prefix": "CHT",
+    "title": "CHINESE CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-chw",
+    "state": "FL",
+    "prefix": "CHW",
+    "title": "CHINESE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cis",
+    "state": "FL",
+    "prefix": "CIS",
+    "title": "COMPUTER SCIENCE AND INFORMATION SYSTEMS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjb",
+    "state": "FL",
+    "prefix": "CJB",
+    "title": "COLLEGE LEVEL APPLICATION IN CRIMINAL JUSTICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjc",
+    "state": "FL",
+    "prefix": "CJC",
+    "title": "CORRECTIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjd",
+    "state": "FL",
+    "prefix": "CJD",
+    "title": "CRIMINAL JUSTICE DEVELOPMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cje",
+    "state": "FL",
+    "prefix": "CJE",
+    "title": "LAW ENFORCEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjj",
+    "state": "FL",
+    "prefix": "CJJ",
+    "title": "JUVENILE JUSTICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjk",
+    "state": "FL",
+    "prefix": "CJK",
+    "title": "CRIMINAL JUSTICE BASIC TRAINING (A.A.S OR VOCATIONAL)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjl",
+    "state": "FL",
+    "prefix": "CJL",
+    "title": "LAW &amp; PROCESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cjt",
+    "state": "FL",
+    "prefix": "CJT",
+    "title": "CRIMINAL JUSTICE TECHNOLOGIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cla",
+    "state": "FL",
+    "prefix": "CLA",
+    "title": "CLASSICAL AND ANCIENT STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-clp",
+    "state": "FL",
+    "prefix": "CLP",
+    "title": "CLINICAL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-clt",
+    "state": "FL",
+    "prefix": "CLT",
+    "title": "CLASSICAL CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cmc",
+    "state": "FL",
+    "prefix": "CMC",
+    "title": "CORPORATE MEDIA COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cmm",
+    "state": "FL",
+    "prefix": "CMM",
+    "title": "CREEK/MUSKOGEE/MIKASUKI LANGUAGES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cnt",
+    "state": "FL",
+    "prefix": "CNT",
+    "title": "COMPUTER NETWORKS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-coa",
+    "state": "FL",
+    "prefix": "COA",
+    "title": "HOME ECONOMICS: CONSUMER AFFAIRS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-coe",
+    "state": "FL",
+    "prefix": "COE",
+    "title": "COOPERATIVE EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-com",
+    "state": "FL",
+    "prefix": "COM",
+    "title": "COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cop",
+    "state": "FL",
+    "prefix": "COP",
+    "title": "COMPUTER PROGRAMMING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cos",
+    "state": "FL",
+    "prefix": "COS",
+    "title": "COSMETOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cot",
+    "state": "FL",
+    "prefix": "COT",
+    "title": "COMPUTING THEORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cpo",
+    "state": "FL",
+    "prefix": "CPO",
+    "title": "COMPARATIVE POLITICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cps",
+    "state": "FL",
+    "prefix": "CPS",
+    "title": "COMPARATIVE POLICY STUDIES (MULTINATIONAL)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cpt",
+    "state": "FL",
+    "prefix": "CPT",
+    "title": "OBSOLETE, USE CVT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-crw",
+    "state": "FL",
+    "prefix": "CRW",
+    "title": "CREATIVE WRITING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-csp",
+    "state": "FL",
+    "prefix": "CSP",
+    "title": "COSMETOLOGY - SPECIALIZED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cst",
+    "state": "FL",
+    "prefix": "CST",
+    "title": "COMPARATIVE STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cte",
+    "state": "FL",
+    "prefix": "CTE",
+    "title": "HOME ECONOMICS: CLOTHING AND TEXTILES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cts",
+    "state": "FL",
+    "prefix": "CTS",
+    "title": "COMPUTER TECHNOLOGY AND SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cvt",
+    "state": "FL",
+    "prefix": "CVT",
+    "title": "CARDIOVASCULAR TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cwr",
+    "state": "FL",
+    "prefix": "CWR",
+    "title": "CIVIL WATER RESOURCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cyp",
+    "state": "FL",
+    "prefix": "CYP",
+    "title": "COMMUNITY PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-cze",
+    "state": "FL",
+    "prefix": "CZE",
+    "title": "CZECH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-czt",
+    "state": "FL",
+    "prefix": "CZT",
+    "title": "CZECH CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-czw",
+    "state": "FL",
+    "prefix": "CZW",
+    "title": "CZECH LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-daa",
+    "state": "FL",
+    "prefix": "DAA",
+    "title": "DANCE, EMPHASIS ON ACTIVITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dae",
+    "state": "FL",
+    "prefix": "DAE",
+    "title": "DANCE EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dan",
+    "state": "FL",
+    "prefix": "DAN",
+    "title": "DANCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-das",
+    "state": "FL",
+    "prefix": "DAS",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dcp",
+    "state": "FL",
+    "prefix": "DCP",
+    "title": "DESIGN, CONSTRUCTION AND PLANNING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dea",
+    "state": "FL",
+    "prefix": "DEA",
+    "title": "DENTAL ASSISTING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dec",
+    "state": "FL",
+    "prefix": "DEC",
+    "title": "MARKETING AND DISTRIBUTIVE EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-deh",
+    "state": "FL",
+    "prefix": "DEH",
+    "title": "DENTAL HYGIENE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dem",
+    "state": "FL",
+    "prefix": "DEM",
+    "title": "DEMOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-den",
+    "state": "FL",
+    "prefix": "DEN",
+    "title": "DENTISTRY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dep",
+    "state": "FL",
+    "prefix": "DEP",
+    "title": "DEVELOPMENTAL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-des",
+    "state": "FL",
+    "prefix": "DES",
+    "title": "DENTAL SUPPORT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-die",
+    "state": "FL",
+    "prefix": "DIE",
+    "title": "DIETETICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dig",
+    "state": "FL",
+    "prefix": "DIG",
+    "title": "DIGITAL MEDIA",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dim",
+    "state": "FL",
+    "prefix": "DIM",
+    "title": "DIESEL,  HYBRID AND ALTERNATIVE FUEL TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dsc",
+    "state": "FL",
+    "prefix": "DSC",
+    "title": "DOMESTIC SECURITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dte",
+    "state": "FL",
+    "prefix": "DTE",
+    "title": "DENTAL LABORATORY TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-dut",
+    "state": "FL",
+    "prefix": "DUT",
+    "title": "DUTCH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eab",
+    "state": "FL",
+    "prefix": "EAB",
+    "title": "EXPERIMENTAL ANALYSIS OF BEHAVIOR",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eap",
+    "state": "FL",
+    "prefix": "EAP",
+    "title": "ENGLISH FOR ACADEMIC PURPOSES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eas",
+    "state": "FL",
+    "prefix": "EAS",
+    "title": "AEROSPACE ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ebd",
+    "state": "FL",
+    "prefix": "EBD",
+    "title": "EDUCATION: EMOTIONAL/BEHAVIORAL DISORDERS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ech",
+    "state": "FL",
+    "prefix": "ECH",
+    "title": "ENGINEERING: CHEMICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ecm",
+    "state": "FL",
+    "prefix": "ECM",
+    "title": "ENGINEERING: COMPUTER MATH",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eco",
+    "state": "FL",
+    "prefix": "ECO",
+    "title": "ECONOMICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ecp",
+    "state": "FL",
+    "prefix": "ECP",
+    "title": "ECONOMIC PROBLEMS &amp; POLICY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ecs",
+    "state": "FL",
+    "prefix": "ECS",
+    "title": "ECONOMIC SYSTEMS &amp; DEVELOPMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ect",
+    "state": "FL",
+    "prefix": "ECT",
+    "title": "EDUCATION: CAREER/TECHNICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ecw",
+    "state": "FL",
+    "prefix": "ECW",
+    "title": "EDUCATION: CAREER/WORKFORCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eda",
+    "state": "FL",
+    "prefix": "EDA",
+    "title": "EDUCATIONAL ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ede",
+    "state": "FL",
+    "prefix": "EDE",
+    "title": "EDUCATION: ELEMENTARY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-edf",
+    "state": "FL",
+    "prefix": "EDF",
+    "title": "EDUCATION: FOUNDATIONS AND POLICY STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-edg",
+    "state": "FL",
+    "prefix": "EDG",
+    "title": "EDUCATION: GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-edh",
+    "state": "FL",
+    "prefix": "EDH",
+    "title": "EDUCATION: HIGHER",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-edm",
+    "state": "FL",
+    "prefix": "EDM",
+    "title": "EDUCATION: MIDDLE SCHOOL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-edp",
+    "state": "FL",
+    "prefix": "EDP",
+    "title": "EDUCATIONAL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eds",
+    "state": "FL",
+    "prefix": "EDS",
+    "title": "EDUCATION SUPERVISION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eec",
+    "state": "FL",
+    "prefix": "EEC",
+    "title": "EDUCATION: EARLY CHILDHOOD",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eed",
+    "state": "FL",
+    "prefix": "EED",
+    "title": "EDUCATION: EMOTIONAL DISORDERS - SEE EBD",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eee",
+    "state": "FL",
+    "prefix": "EEE",
+    "title": "ENGINEERING: ELECTRICAL AND ELECTRONIC",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eel",
+    "state": "FL",
+    "prefix": "EEL",
+    "title": "ENGINEERING: ELECTRICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eer",
+    "state": "FL",
+    "prefix": "EER",
+    "title": "ELECTRICAL/ELECTRONICS REPAIR",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ees",
+    "state": "FL",
+    "prefix": "EES",
+    "title": "ENVIRONMENTAL ENGINEERING SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eet",
+    "state": "FL",
+    "prefix": "EET",
+    "title": "ELECTRONIC ENGINEERING TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eev",
+    "state": "FL",
+    "prefix": "EEV",
+    "title": "ELECTRICAL/ELECTRONIC: VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eex",
+    "state": "FL",
+    "prefix": "EEX",
+    "title": "EDUCATION: EXCEPTIONAL CHILD - CORE COMPETENCIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-egc",
+    "state": "FL",
+    "prefix": "EGC",
+    "title": "COUNSELOR EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-egi",
+    "state": "FL",
+    "prefix": "EGI",
+    "title": "EDUCATION: GIFTED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-egm",
+    "state": "FL",
+    "prefix": "EGM",
+    "title": "ENGINEERING SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-egn",
+    "state": "FL",
+    "prefix": "EGN",
+    "title": "ENGINEERING: GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-egs",
+    "state": "FL",
+    "prefix": "EGS",
+    "title": "ENGINEERING: SUPPORT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ehd",
+    "state": "FL",
+    "prefix": "EHD",
+    "title": "EDUCATION: HARD OF HEARING &amp; DEAF",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eia",
+    "state": "FL",
+    "prefix": "EIA",
+    "title": "EDUCATION: INDUSTRIAL ARTS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ein",
+    "state": "FL",
+    "prefix": "EIN",
+    "title": "INDUSTRIAL ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eiv",
+    "state": "FL",
+    "prefix": "EIV",
+    "title": "EDUCATION: INDUSTRIAL/VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eld",
+    "state": "FL",
+    "prefix": "ELD",
+    "title": "EDUCATION: SPECIFIC LEARNING DISABILITIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-elr",
+    "state": "FL",
+    "prefix": "ELR",
+    "title": "PREFIX DISCONTINUED. ALL COURSES REASSIGNED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ema",
+    "state": "FL",
+    "prefix": "EMA",
+    "title": "MATERIALS ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-emc",
+    "state": "FL",
+    "prefix": "EMC",
+    "title": "ENGINEERING: MECHANICAL &amp; CHEMICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eme",
+    "state": "FL",
+    "prefix": "EME",
+    "title": "EDUCATION: TECHNOLOGY AND MEDIA",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eml",
+    "state": "FL",
+    "prefix": "EML",
+    "title": "ENGINEERING: MECHANICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-emr",
+    "state": "FL",
+    "prefix": "EMR",
+    "title": "EDUCATION: MENTAL RETARDATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ems",
+    "state": "FL",
+    "prefix": "EMS",
+    "title": "EMERGENCY MEDICAL SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-enc",
+    "state": "FL",
+    "prefix": "ENC",
+    "title": "ENGLISH COMPOSITION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eng",
+    "state": "FL",
+    "prefix": "ENG",
+    "title": "ENGLISH - GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-enl",
+    "state": "FL",
+    "prefix": "ENL",
+    "title": "ENGLISH LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ens",
+    "state": "FL",
+    "prefix": "ENS",
+    "title": "ENGLISH FOR NON-NATIVE SPEAKERS (COLLEGE LVL) DISC. SEE EAP",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ent",
+    "state": "FL",
+    "prefix": "ENT",
+    "title": "ENTREPRENEURSHIP",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-enu",
+    "state": "FL",
+    "prefix": "ENU",
+    "title": "ENGINEERING: NUCLEAR",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-env",
+    "state": "FL",
+    "prefix": "ENV",
+    "title": "ENGINEERING: ENVIRONMENTAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eny",
+    "state": "FL",
+    "prefix": "ENY",
+    "title": "ENTOMOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eoc",
+    "state": "FL",
+    "prefix": "EOC",
+    "title": "OCEAN ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-epd",
+    "state": "FL",
+    "prefix": "EPD",
+    "title": "EDUCATION: PHYSICAL &amp; MULTIPLE DISABILITIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eph",
+    "state": "FL",
+    "prefix": "EPH",
+    "title": "EDUCATION: PHYSICAL &amp; MULTIPLE HANDICAPPED - SEE EPD",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-epi",
+    "state": "FL",
+    "prefix": "EPI",
+    "title": "EDUCATOR PREPARATION INSTITUTES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-esc",
+    "state": "FL",
+    "prefix": "ESC",
+    "title": "EARTH SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ese",
+    "state": "FL",
+    "prefix": "ESE",
+    "title": "EDUCATION: SECONDARY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-esi",
+    "state": "FL",
+    "prefix": "ESI",
+    "title": "INDUSTRIAL/SYSTEMS ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-esl",
+    "state": "FL",
+    "prefix": "ESL",
+    "title": "ENTIRE PREFIX OBSOLETE (DISC. SEE TSL)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-est",
+    "state": "FL",
+    "prefix": "EST",
+    "title": "OBSOLETE AS OF 8/2012",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etc",
+    "state": "FL",
+    "prefix": "ETC",
+    "title": "ENGINEERING TECHNOLOGY: CIVIL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etd",
+    "state": "FL",
+    "prefix": "ETD",
+    "title": "ENGINEERING TECHNOLOGY: DRAFTING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ete",
+    "state": "FL",
+    "prefix": "ETE",
+    "title": "EDUCATION: TECHNOLOGY EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etg",
+    "state": "FL",
+    "prefix": "ETG",
+    "title": "ENGINEERING TECHNOLOGY: GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eti",
+    "state": "FL",
+    "prefix": "ETI",
+    "title": "ENGINEERING TECHNOLOGY: INDUSTRIAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etm",
+    "state": "FL",
+    "prefix": "ETM",
+    "title": "ENGINEERING TECHNOLOGY: MECHANICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etn",
+    "state": "FL",
+    "prefix": "ETN",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-etp",
+    "state": "FL",
+    "prefix": "ETP",
+    "title": "ENGINEERING TECHNOLOGY: POWER",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ets",
+    "state": "FL",
+    "prefix": "ETS",
+    "title": "ENGINEERING TECHNOLOGY: SPECIALTY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-euh",
+    "state": "FL",
+    "prefix": "EUH",
+    "title": "EUROPEAN HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-eus",
+    "state": "FL",
+    "prefix": "EUS",
+    "title": "EUROPEAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-evi",
+    "state": "FL",
+    "prefix": "EVI",
+    "title": "EDUCATION: VISUALLY IMPAIRED-BLIND",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-evr",
+    "state": "FL",
+    "prefix": "EVR",
+    "title": "ENVIRONMENTAL STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-evs",
+    "state": "FL",
+    "prefix": "EVS",
+    "title": "ENVIRONMENTAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-evt",
+    "state": "FL",
+    "prefix": "EVT",
+    "title": "EDUCATION: VOCATIONAL/TECHNICAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-exp",
+    "state": "FL",
+    "prefix": "EXP",
+    "title": "EXPERIMENTAL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fad",
+    "state": "FL",
+    "prefix": "FAD",
+    "title": "HOME ECONOMICS: FAMILY DEVELOPMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fam",
+    "state": "FL",
+    "prefix": "FAM",
+    "title": "FASHION MODELING (OBSOLETE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fas",
+    "state": "FL",
+    "prefix": "FAS",
+    "title": "FISHERY &amp; AQUACULTURAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fes",
+    "state": "FL",
+    "prefix": "FES",
+    "title": "FIRE AND EMERGENCY SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ffp",
+    "state": "FL",
+    "prefix": "FFP",
+    "title": "FIRE FIGHTING &amp; PROTECTION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fil",
+    "state": "FL",
+    "prefix": "FIL",
+    "title": "FILM",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fin",
+    "state": "FL",
+    "prefix": "FIN",
+    "title": "FINANCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fit",
+    "state": "FL",
+    "prefix": "FIT",
+    "title": "FINANCIAL TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fle",
+    "state": "FL",
+    "prefix": "FLE",
+    "title": "FOREIGN LANGUAGE EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fnr",
+    "state": "FL",
+    "prefix": "FNR",
+    "title": "FORESTRY &amp; NATURAL RESOURCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fol",
+    "state": "FL",
+    "prefix": "FOL",
+    "title": "FOREIGN LANGUAGES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-for",
+    "state": "FL",
+    "prefix": "FOR",
+    "title": "FORESTRY (OBSOLETE, MOVED TO FNR)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fos",
+    "state": "FL",
+    "prefix": "FOS",
+    "title": "FOOD SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fot",
+    "state": "FL",
+    "prefix": "FOT",
+    "title": "FOREIGN LANGUAGES (IN TRANSLATION)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fow",
+    "state": "FL",
+    "prefix": "FOW",
+    "title": "FOREIGN LANGUAGES, COMPARATIVE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-frc",
+    "state": "FL",
+    "prefix": "FRC",
+    "title": "FRUIT CROPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fre",
+    "state": "FL",
+    "prefix": "FRE",
+    "title": "FRENCH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-frt",
+    "state": "FL",
+    "prefix": "FRT",
+    "title": "FRENCH CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-frw",
+    "state": "FL",
+    "prefix": "FRW",
+    "title": "FRENCH LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fse",
+    "state": "FL",
+    "prefix": "FSE",
+    "title": "FUNERAL SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fss",
+    "state": "FL",
+    "prefix": "FSS",
+    "title": "FOOD SERVICE SYSTEMS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-fyc",
+    "state": "FL",
+    "prefix": "FYC",
+    "title": "FAMILY, YOUTH AND COMMUNITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gco",
+    "state": "FL",
+    "prefix": "GCO",
+    "title": "GOLF COURSE OPERATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gea",
+    "state": "FL",
+    "prefix": "GEA",
+    "title": "GEOGRAPHY: REGIONAL AREAS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-geb",
+    "state": "FL",
+    "prefix": "GEB",
+    "title": "GENERAL BUSINESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-geo",
+    "state": "FL",
+    "prefix": "GEO",
+    "title": "GEOGRAPHY: SYSTEMATIC",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ger",
+    "state": "FL",
+    "prefix": "GER",
+    "title": "GERMAN",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-get",
+    "state": "FL",
+    "prefix": "GET",
+    "title": "GERMAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gew",
+    "state": "FL",
+    "prefix": "GEW",
+    "title": "GERMAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gey",
+    "state": "FL",
+    "prefix": "GEY",
+    "title": "GERONTOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gfd",
+    "state": "FL",
+    "prefix": "GFD",
+    "title": "GEOPHYSICAL FLUID DYNAMICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gis",
+    "state": "FL",
+    "prefix": "GIS",
+    "title": "GEOGRAPHY: INFORMATION SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gls",
+    "state": "FL",
+    "prefix": "GLS",
+    "title": "GRADUATE LIBERAL STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gly",
+    "state": "FL",
+    "prefix": "GLY",
+    "title": "GEOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gms",
+    "state": "FL",
+    "prefix": "GMS",
+    "title": "GRADUATE MEDICAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gmt",
+    "state": "FL",
+    "prefix": "GMT",
+    "title": "MODERN GREEK CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gmw",
+    "state": "FL",
+    "prefix": "GMW",
+    "title": "MODERN GREEK LITERATURE (OBSOLETE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gra",
+    "state": "FL",
+    "prefix": "GRA",
+    "title": "GRAPHIC ARTS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-gre",
+    "state": "FL",
+    "prefix": "GRE",
+    "title": "CLASSICAL GREEK (LANGUAGE STUDY)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-grg",
+    "state": "FL",
+    "prefix": "GRG",
+    "title": "GRAPHIC ARTS - GRADUATE-LEVEL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-grk",
+    "state": "FL",
+    "prefix": "GRK",
+    "title": "MODERN GREEK LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-grw",
+    "state": "FL",
+    "prefix": "GRW",
+    "title": "CLASSICAL GREEK LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hai",
+    "state": "FL",
+    "prefix": "HAI",
+    "title": "HAITIAN CREOLE LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hat",
+    "state": "FL",
+    "prefix": "HAT",
+    "title": "HAITIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hbr",
+    "state": "FL",
+    "prefix": "HBR",
+    "title": "MODERN HEBREW LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hbt",
+    "state": "FL",
+    "prefix": "HBT",
+    "title": "MODERN HEBREW CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hcp",
+    "state": "FL",
+    "prefix": "HCP",
+    "title": "HEALTH-CARE PROVIDERS (ASSISTANTS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hcw",
+    "state": "FL",
+    "prefix": "HCW",
+    "title": "HAITIAN CREOLE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-heb",
+    "state": "FL",
+    "prefix": "HEB",
+    "title": "ANCIENT HEBREW (DISCONTINUED - SEE HBR)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hec",
+    "state": "FL",
+    "prefix": "HEC",
+    "title": "HOME ECONOMICS/COMMUNITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hee",
+    "state": "FL",
+    "prefix": "HEE",
+    "title": "HOME ECONOMICS EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hev",
+    "state": "FL",
+    "prefix": "HEV",
+    "title": "HOME ECONOMICS - VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hft",
+    "state": "FL",
+    "prefix": "HFT",
+    "title": "HOSPITALITY MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hhd",
+    "state": "FL",
+    "prefix": "HHD",
+    "title": "HOUSING &amp; HOME DESIGN",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-him",
+    "state": "FL",
+    "prefix": "HIM",
+    "title": "HEALTH INFORMATION MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hin",
+    "state": "FL",
+    "prefix": "HIN",
+    "title": "HINDI LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-his",
+    "state": "FL",
+    "prefix": "HIS",
+    "title": "GENERAL HISTORY AND HISTORIOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hit",
+    "state": "FL",
+    "prefix": "HIT",
+    "title": "HINDI CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hiw",
+    "state": "FL",
+    "prefix": "HIW",
+    "title": "HINDI LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hlp",
+    "state": "FL",
+    "prefix": "HLP",
+    "title": "HEALTH/LEISURE/PHYSICAL EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hme",
+    "state": "FL",
+    "prefix": "HME",
+    "title": "HOME ECONOMICS: HOME MANAGEMENT AND EQUIPMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hmg",
+    "state": "FL",
+    "prefix": "HMG",
+    "title": "HOSPITALITY MANAGEMENT GRADUATE (HMG)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hmv",
+    "state": "FL",
+    "prefix": "HMV",
+    "title": "HOSPITALITY MANAGEMENT, VOCATIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hmw",
+    "state": "FL",
+    "prefix": "HMW",
+    "title": "MODERN HEBREW LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hng",
+    "state": "FL",
+    "prefix": "HNG",
+    "title": "HUNGARIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hnt",
+    "state": "FL",
+    "prefix": "HNT",
+    "title": "HUNGARIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hnw",
+    "state": "FL",
+    "prefix": "HNW",
+    "title": "HUNGARIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hoe",
+    "state": "FL",
+    "prefix": "HOE",
+    "title": "HOME ECONOMICS: GENERAL (OBSOLETE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hos",
+    "state": "FL",
+    "prefix": "HOS",
+    "title": "HORTICULTURAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hps",
+    "state": "FL",
+    "prefix": "HPS",
+    "title": "HISTORY AND PHILOSOPHY OF SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hrd",
+    "state": "FL",
+    "prefix": "HRD",
+    "title": "(DISCONTINUED--SEE FYC)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hsa",
+    "state": "FL",
+    "prefix": "HSA",
+    "title": "HEALTH SERVICES ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hsc",
+    "state": "FL",
+    "prefix": "HSC",
+    "title": "HEALTH SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hum",
+    "state": "FL",
+    "prefix": "HUM",
+    "title": "HUMANITIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hun",
+    "state": "FL",
+    "prefix": "HUN",
+    "title": "HUMAN NUTRITION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-hus",
+    "state": "FL",
+    "prefix": "HUS",
+    "title": "HUMAN SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-icm",
+    "state": "FL",
+    "prefix": "ICM",
+    "title": "INTERNATIONAL CONSTRUCTION MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-icw",
+    "state": "FL",
+    "prefix": "ICW",
+    "title": "ICELANDIC LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idc",
+    "state": "FL",
+    "prefix": "IDC",
+    "title": "INTERDISCIPLINARY COMPUTING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idd",
+    "state": "FL",
+    "prefix": "IDD",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idh",
+    "state": "FL",
+    "prefix": "IDH",
+    "title": "INTERDISCIPLINARY HONORS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idn",
+    "state": "FL",
+    "prefix": "IDN",
+    "title": "INDONESIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ids",
+    "state": "FL",
+    "prefix": "IDS",
+    "title": "INTERDISCIPLINARY STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idt",
+    "state": "FL",
+    "prefix": "IDT",
+    "title": "INDONESIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-idw",
+    "state": "FL",
+    "prefix": "IDW",
+    "title": "INDONESIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-iea",
+    "state": "FL",
+    "prefix": "IEA",
+    "title": "INDUSTRIAL EDUCATION APPLIED - DISCONTINUED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ifs",
+    "state": "FL",
+    "prefix": "IFS",
+    "title": "INTERDISCIPLINARY FSU COURSES (OBSOLETE 2018)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ihs",
+    "state": "FL",
+    "prefix": "IHS",
+    "title": "INTERDISCIPLINARY HEALTH SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ind",
+    "state": "FL",
+    "prefix": "IND",
+    "title": "INTERIOR DESIGN",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-inp",
+    "state": "FL",
+    "prefix": "INP",
+    "title": "INDUSTRIAL AND APPLIED PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-inr",
+    "state": "FL",
+    "prefix": "INR",
+    "title": "INTERNATIONAL RELATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ins",
+    "state": "FL",
+    "prefix": "INS",
+    "title": "INTERNATIONAL STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-int",
+    "state": "FL",
+    "prefix": "INT",
+    "title": "SIGN LANGUAGE INTERPRETING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ipm",
+    "state": "FL",
+    "prefix": "IPM",
+    "title": "INTEGRATED PEST MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-isc",
+    "state": "FL",
+    "prefix": "ISC",
+    "title": "INTERDISCIPLINARY SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ism",
+    "state": "FL",
+    "prefix": "ISM",
+    "title": "INFORMATION SYSTEMS MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-iss",
+    "state": "FL",
+    "prefix": "ISS",
+    "title": "INTERDISCIPLINARY SOCIAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ita",
+    "state": "FL",
+    "prefix": "ITA",
+    "title": "ITALIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-itt",
+    "state": "FL",
+    "prefix": "ITT",
+    "title": "ITALIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-itw",
+    "state": "FL",
+    "prefix": "ITW",
+    "title": "ITALIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-iuf",
+    "state": "FL",
+    "prefix": "IUF",
+    "title": "INTERDISCIPLINARY UF COURSES (OBSOLETE 2018)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jam",
+    "state": "FL",
+    "prefix": "JAM",
+    "title": "JAMAICAN PATOIS LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jmt",
+    "state": "FL",
+    "prefix": "JMT",
+    "title": "JAMAICAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jmw",
+    "state": "FL",
+    "prefix": "JMW",
+    "title": "JAMAICAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jou",
+    "state": "FL",
+    "prefix": "JOU",
+    "title": "JOURNALISM",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jpn",
+    "state": "FL",
+    "prefix": "JPN",
+    "title": "JAPANESE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jpt",
+    "state": "FL",
+    "prefix": "JPT",
+    "title": "JAPANESE CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jpw",
+    "state": "FL",
+    "prefix": "JPW",
+    "title": "JAPANESE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jrm",
+    "state": "FL",
+    "prefix": "JRM",
+    "title": "JURIS MASTER",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-jst",
+    "state": "FL",
+    "prefix": "JST",
+    "title": "JEWISH/JUDAIC STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-kor",
+    "state": "FL",
+    "prefix": "KOR",
+    "title": "KOREAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-kot",
+    "state": "FL",
+    "prefix": "KOT",
+    "title": "KOREAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-kow",
+    "state": "FL",
+    "prefix": "KOW",
+    "title": "KOREAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-laa",
+    "state": "FL",
+    "prefix": "LAA",
+    "title": "LANDSCAPE ARCHITECTURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lae",
+    "state": "FL",
+    "prefix": "LAE",
+    "title": "LANGUAGE ARTS AND ENGLISH EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lah",
+    "state": "FL",
+    "prefix": "LAH",
+    "title": "LATIN AMERICAN HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-las",
+    "state": "FL",
+    "prefix": "LAS",
+    "title": "LATIN AMERICAN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lat",
+    "state": "FL",
+    "prefix": "LAT",
+    "title": "LATIN (LANGUAGE STUDY)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-law",
+    "state": "FL",
+    "prefix": "LAW",
+    "title": "JURIS DOCTORATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lbs",
+    "state": "FL",
+    "prefix": "LBS",
+    "title": "LABOR STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lde",
+    "state": "FL",
+    "prefix": "LDE",
+    "title": "LANDSCAPE DESIGN",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ldr",
+    "state": "FL",
+    "prefix": "LDR",
+    "title": "LEADERSHIP STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lei",
+    "state": "FL",
+    "prefix": "LEI",
+    "title": "LEISURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lgl",
+    "state": "FL",
+    "prefix": "LGL",
+    "title": "LINGALA LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lgt",
+    "state": "FL",
+    "prefix": "LGT",
+    "title": "LINGALAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lgw",
+    "state": "FL",
+    "prefix": "LGW",
+    "title": "LINGALAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lin",
+    "state": "FL",
+    "prefix": "LIN",
+    "title": "LINGUISTICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lis",
+    "state": "FL",
+    "prefix": "LIS",
+    "title": "LIBRARY AND INFORMATION STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lit",
+    "state": "FL",
+    "prefix": "LIT",
+    "title": "LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-lnw",
+    "state": "FL",
+    "prefix": "LNW",
+    "title": "LATIN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-maa",
+    "state": "FL",
+    "prefix": "MAA",
+    "title": "MATHEMATICS - ANALYSIS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mac",
+    "state": "FL",
+    "prefix": "MAC",
+    "title": "MATHEMATICS - CALCULUS AND PRECALCULUS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mad",
+    "state": "FL",
+    "prefix": "MAD",
+    "title": "MATHEMATICS - DISCRETE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mae",
+    "state": "FL",
+    "prefix": "MAE",
+    "title": "MATHEMATICS EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mag",
+    "state": "FL",
+    "prefix": "MAG",
+    "title": "(DISCONTINUED--SEE AOM)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-man",
+    "state": "FL",
+    "prefix": "MAN",
+    "title": "MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-map",
+    "state": "FL",
+    "prefix": "MAP",
+    "title": "MATHEMATICS APPLIED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mar",
+    "state": "FL",
+    "prefix": "MAR",
+    "title": "MARKETING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mas",
+    "state": "FL",
+    "prefix": "MAS",
+    "title": "MATHEMATICS - ALGEBRAIC STRUCTURES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mat",
+    "state": "FL",
+    "prefix": "MAT",
+    "title": "MATHEMATICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mcb",
+    "state": "FL",
+    "prefix": "MCB",
+    "title": "MICROBIOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mcc",
+    "state": "FL",
+    "prefix": "MCC",
+    "title": "OBSOLETE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdc",
+    "state": "FL",
+    "prefix": "MDC",
+    "title": "MEDICINE CLINICAL CLERKSHIPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mde",
+    "state": "FL",
+    "prefix": "MDE",
+    "title": "MEDICAL ELECTIVES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdi",
+    "state": "FL",
+    "prefix": "MDI",
+    "title": "MEDICAL INTERNSHIPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdr",
+    "state": "FL",
+    "prefix": "MDR",
+    "title": "MEDICAL RESEARCH",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mds",
+    "state": "FL",
+    "prefix": "MDS",
+    "title": "MEDICAL SELECTIVES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdt",
+    "state": "FL",
+    "prefix": "MDT",
+    "title": "SPECIAL TOPICS, ELECTED TOPICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdu",
+    "state": "FL",
+    "prefix": "MDU",
+    "title": "UNDERGRADUATE MEDICINE COURSES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdw",
+    "state": "FL",
+    "prefix": "MDW",
+    "title": "MIDWIFERY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mdx",
+    "state": "FL",
+    "prefix": "MDX",
+    "title": "MEDICAL EXTERNSHIPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mea",
+    "state": "FL",
+    "prefix": "MEA",
+    "title": "MEDICAL ASSISTING TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mel",
+    "state": "FL",
+    "prefix": "MEL",
+    "title": "ENTIRE PREFIX OBSOLETE (DISCONTINUED 8/1/2013)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mem",
+    "state": "FL",
+    "prefix": "MEM",
+    "title": "MEDIEVAL AND EARLY MODERN STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-met",
+    "state": "FL",
+    "prefix": "MET",
+    "title": "METEOROLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mgf",
+    "state": "FL",
+    "prefix": "MGF",
+    "title": "MATHEMATICS - GENERAL AND FINITE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mhf",
+    "state": "FL",
+    "prefix": "MHF",
+    "title": "MATHEMATICS - HISTORY AND FOUNDATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mhs",
+    "state": "FL",
+    "prefix": "MHS",
+    "title": "MENTAL HEALTH SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mis",
+    "state": "FL",
+    "prefix": "MIS",
+    "title": "PREFIX OBSOLETE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mka",
+    "state": "FL",
+    "prefix": "MKA",
+    "title": "MARKETING APPLICATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mls",
+    "state": "FL",
+    "prefix": "MLS",
+    "title": "MEDICAL LABORATORY SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mlt",
+    "state": "FL",
+    "prefix": "MLT",
+    "title": "MEDICAL LABORATORY TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mmc",
+    "state": "FL",
+    "prefix": "MMC",
+    "title": "MASS MEDIA COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mna",
+    "state": "FL",
+    "prefix": "MNA",
+    "title": "MANAGEMENT: APPLIED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mob",
+    "state": "FL",
+    "prefix": "MOB",
+    "title": "MOLECULAR BIOPHYSICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mom",
+    "state": "FL",
+    "prefix": "MOM",
+    "title": "MOTORCYCLE MECHANICS (OBSOLETE - NO LONGER BEING TAUGHT IN FL)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mre",
+    "state": "FL",
+    "prefix": "MRE",
+    "title": "MEDICAL RECORDS (DISCONTINUED--SEE HIM)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-msl",
+    "state": "FL",
+    "prefix": "MSL",
+    "title": "MILITARY SCIENCE AND LEADERSHIP",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mss",
+    "state": "FL",
+    "prefix": "MSS",
+    "title": "MASSAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mtb",
+    "state": "FL",
+    "prefix": "MTB",
+    "title": "MATHEMATICS - TECHNICAL AND BUSINESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mte",
+    "state": "FL",
+    "prefix": "MTE",
+    "title": "MARINE TECHNOLOGY AND NAUTICAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mtg",
+    "state": "FL",
+    "prefix": "MTG",
+    "title": "MATHEMATICS - TOPOLOGY AND GEOMETRY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mts",
+    "state": "FL",
+    "prefix": "MTS",
+    "title": "MEDICAL TRANSCRIPTION SCIENCE (DISCONTINUED)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-muc",
+    "state": "FL",
+    "prefix": "MUC",
+    "title": "MUSIC: COMPOSITION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mue",
+    "state": "FL",
+    "prefix": "MUE",
+    "title": "MUSIC EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mug",
+    "state": "FL",
+    "prefix": "MUG",
+    "title": "MUSIC: CONDUCTING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-muh",
+    "state": "FL",
+    "prefix": "MUH",
+    "title": "MUSIC: HISTORY/MUSICOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mul",
+    "state": "FL",
+    "prefix": "MUL",
+    "title": "MUSIC LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mum",
+    "state": "FL",
+    "prefix": "MUM",
+    "title": "MUSIC: COMMERCIAL/MANAGEMENT/ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mun",
+    "state": "FL",
+    "prefix": "MUN",
+    "title": "MUSIC ENSEMBLES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-muo",
+    "state": "FL",
+    "prefix": "MUO",
+    "title": "MUSIC: OPERA/MUSICAL THEATRE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mur",
+    "state": "FL",
+    "prefix": "MUR",
+    "title": "MUSIC: CHURCH",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mus",
+    "state": "FL",
+    "prefix": "MUS",
+    "title": "MUSIC",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mut",
+    "state": "FL",
+    "prefix": "MUT",
+    "title": "MUSIC: THEORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-muy",
+    "state": "FL",
+    "prefix": "MUY",
+    "title": "MUSIC: THERAPY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvb",
+    "state": "FL",
+    "prefix": "MVB",
+    "title": "APPLIED MUSIC: BRASSES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvh",
+    "state": "FL",
+    "prefix": "MVH",
+    "title": "HISTORICAL INSTRUMENTS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvj",
+    "state": "FL",
+    "prefix": "MVJ",
+    "title": "APPLIED MUSIC: JAZZ",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvk",
+    "state": "FL",
+    "prefix": "MVK",
+    "title": "APPLIED MUSIC: KEYBOARD",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvo",
+    "state": "FL",
+    "prefix": "MVO",
+    "title": "APPLIED MUSIC: OTHER",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvp",
+    "state": "FL",
+    "prefix": "MVP",
+    "title": "APPLIED MUSIC: PERCUSSION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvs",
+    "state": "FL",
+    "prefix": "MVS",
+    "title": "APPLIED MUSIC: STRINGS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvv",
+    "state": "FL",
+    "prefix": "MVV",
+    "title": "APPLIED MUSIC: VOICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-mvw",
+    "state": "FL",
+    "prefix": "MVW",
+    "title": "APPLIED MUSIC: WOODWINDS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nem",
+    "state": "FL",
+    "prefix": "NEM",
+    "title": "NEMATOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ngr",
+    "state": "FL",
+    "prefix": "NGR",
+    "title": "NURSING, GRADUATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nmt",
+    "state": "FL",
+    "prefix": "NMT",
+    "title": "NUCLEAR MEDICINE TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nsc",
+    "state": "FL",
+    "prefix": "NSC",
+    "title": "NAVAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nsg",
+    "state": "FL",
+    "prefix": "NSG",
+    "title": "NURSING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nsp",
+    "state": "FL",
+    "prefix": "NSP",
+    "title": "NURSING: SPECIAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-nur",
+    "state": "FL",
+    "prefix": "NUR",
+    "title": "NURSING, GENERIC UNDERGRADUATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-oca",
+    "state": "FL",
+    "prefix": "OCA",
+    "title": "OFFICE COMPUTER APPLICATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ocb",
+    "state": "FL",
+    "prefix": "OCB",
+    "title": "BIOLOGICAL OCEANOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-occ",
+    "state": "FL",
+    "prefix": "OCC",
+    "title": "CHEMICAL OCEANOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-oce",
+    "state": "FL",
+    "prefix": "OCE",
+    "title": "GENERAL OCEANOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ocg",
+    "state": "FL",
+    "prefix": "OCG",
+    "title": "GEOLOGICAL OCEANOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ocp",
+    "state": "FL",
+    "prefix": "OCP",
+    "title": "PHYSICAL OCEANOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-oft",
+    "state": "FL",
+    "prefix": "OFT",
+    "title": "OCCUPATIONAL OFFICE TECHNOLOGY (DISCONTINUED)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-opt",
+    "state": "FL",
+    "prefix": "OPT",
+    "title": "OPHTHALMIC TECHNOLOGY/VISION CARE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-orh",
+    "state": "FL",
+    "prefix": "ORH",
+    "title": "ORNAMENTAL HORTICULTURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ori",
+    "state": "FL",
+    "prefix": "ORI",
+    "title": "ORAL INTERPRETATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-orv",
+    "state": "FL",
+    "prefix": "ORV",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ose",
+    "state": "FL",
+    "prefix": "OSE",
+    "title": "OPTICAL SCIENCE AND ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ost",
+    "state": "FL",
+    "prefix": "OST",
+    "title": "OFFICE SYSTEMS TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ota",
+    "state": "FL",
+    "prefix": "OTA",
+    "title": "OFFICE TECHNOLOGY APPLICATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-oth",
+    "state": "FL",
+    "prefix": "OTH",
+    "title": "OCCUPATIONAL THERAPY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pad",
+    "state": "FL",
+    "prefix": "PAD",
+    "title": "PUBLIC ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-paf",
+    "state": "FL",
+    "prefix": "PAF",
+    "title": "PUBLIC AFFAIRS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pas",
+    "state": "FL",
+    "prefix": "PAS",
+    "title": "PHYSICIAN ASSISTANT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pax",
+    "state": "FL",
+    "prefix": "PAX",
+    "title": "PEACE STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-paz",
+    "state": "FL",
+    "prefix": "PAZ",
+    "title": "PARKS AND ZOOS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pcb",
+    "state": "FL",
+    "prefix": "PCB",
+    "title": "PROCESS BIOLOGY (CELL/MOLECULAR/ECOLOGY/GENETICS/PHYSIOLOGY)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pco",
+    "state": "FL",
+    "prefix": "PCO",
+    "title": "PSYCHOLOGY FOR COUNSELING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pel",
+    "state": "FL",
+    "prefix": "PEL",
+    "title": "PHYS ED ACTS (GEN)-OBJECT CENTRD, LAND",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pem",
+    "state": "FL",
+    "prefix": "PEM",
+    "title": "PHYS ED ACTS (GEN)-PERFORM CENTRD, LAND",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pen",
+    "state": "FL",
+    "prefix": "PEN",
+    "title": "PHYS ED ACTIVITIES (GEN)-WATER, SNOW, ICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-peo",
+    "state": "FL",
+    "prefix": "PEO",
+    "title": "PHYS ED ACTS (PROFNL)-OBJECT CENTRD, LAND",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pep",
+    "state": "FL",
+    "prefix": "PEP",
+    "title": "PHYS ED ACTS (PROFNL)-PERFORM CENTRD, LAND",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-peq",
+    "state": "FL",
+    "prefix": "PEQ",
+    "title": "PHYS ED ACTS (PROFNL) - WATER, SNOW, ICE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pet",
+    "state": "FL",
+    "prefix": "PET",
+    "title": "PHYSICAL EDUCATION THEORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pgy",
+    "state": "FL",
+    "prefix": "PGY",
+    "title": "PHOTOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pha",
+    "state": "FL",
+    "prefix": "PHA",
+    "title": "PHARMACY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phc",
+    "state": "FL",
+    "prefix": "PHC",
+    "title": "PUBLIC HEALTH CONCENTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phh",
+    "state": "FL",
+    "prefix": "PHH",
+    "title": "PHILOSOPHY, HISTORY OF",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phi",
+    "state": "FL",
+    "prefix": "PHI",
+    "title": "PHILOSOPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phm",
+    "state": "FL",
+    "prefix": "PHM",
+    "title": "PHILOSOPHY OF MAN AND SOCIETY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-php",
+    "state": "FL",
+    "prefix": "PHP",
+    "title": "PHILOSOPHERS AND SCHOOLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pht",
+    "state": "FL",
+    "prefix": "PHT",
+    "title": "PHYSICAL THERAPY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phy",
+    "state": "FL",
+    "prefix": "PHY",
+    "title": "PHYSICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-phz",
+    "state": "FL",
+    "prefix": "PHZ",
+    "title": "PHYSICS (CONTINUED)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pkg",
+    "state": "FL",
+    "prefix": "PKG",
+    "title": "PACKAGING SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pla",
+    "state": "FL",
+    "prefix": "PLA",
+    "title": "PARALEGAL/LEGAL ASSISTANT/LEGAL ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-plp",
+    "state": "FL",
+    "prefix": "PLP",
+    "title": "PLANT PATHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pls",
+    "state": "FL",
+    "prefix": "PLS",
+    "title": "PLANT SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-plt",
+    "state": "FL",
+    "prefix": "PLT",
+    "title": "POLISH CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-plw",
+    "state": "FL",
+    "prefix": "PLW",
+    "title": "POLISH LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pma",
+    "state": "FL",
+    "prefix": "PMA",
+    "title": "PEST MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pmt",
+    "state": "FL",
+    "prefix": "PMT",
+    "title": "PRECISION METALS TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pol",
+    "state": "FL",
+    "prefix": "POL",
+    "title": "POLISH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-por",
+    "state": "FL",
+    "prefix": "POR",
+    "title": "PORTUGUESE LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pos",
+    "state": "FL",
+    "prefix": "POS",
+    "title": "POLITICAL SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pot",
+    "state": "FL",
+    "prefix": "POT",
+    "title": "POLITICAL THEORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pow",
+    "state": "FL",
+    "prefix": "POW",
+    "title": "PORTUGUESE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ppe",
+    "state": "FL",
+    "prefix": "PPE",
+    "title": "PERSONALITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-prn",
+    "state": "FL",
+    "prefix": "PRN",
+    "title": "PRACTICAL NURSING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pro",
+    "state": "FL",
+    "prefix": "PRO",
+    "title": "PROSTHETICS/ORTHOTICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-prt",
+    "state": "FL",
+    "prefix": "PRT",
+    "title": "PORTUGUESE CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psb",
+    "state": "FL",
+    "prefix": "PSB",
+    "title": "PSYCHOBIOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psc",
+    "state": "FL",
+    "prefix": "PSC",
+    "title": "PHYSICAL SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pse",
+    "state": "FL",
+    "prefix": "PSE",
+    "title": "(DISCONTINUED--SEE ANS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psg",
+    "state": "FL",
+    "prefix": "PSG",
+    "title": "POLYSOMNOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psn",
+    "state": "FL",
+    "prefix": "PSN",
+    "title": "PERSIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pst",
+    "state": "FL",
+    "prefix": "PST",
+    "title": "PERSIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psw",
+    "state": "FL",
+    "prefix": "PSW",
+    "title": "PERSIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-psy",
+    "state": "FL",
+    "prefix": "PSY",
+    "title": "PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pta",
+    "state": "FL",
+    "prefix": "PTA",
+    "title": "PRECISION TECHNOLOGY APPRENTICESHIPS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ptn",
+    "state": "FL",
+    "prefix": "PTN",
+    "title": "PHARMACY TECHNICIAN",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pup",
+    "state": "FL",
+    "prefix": "PUP",
+    "title": "PUBLIC POLICY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-pur",
+    "state": "FL",
+    "prefix": "PUR",
+    "title": "PUBLIC RELATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-qmb",
+    "state": "FL",
+    "prefix": "QMB",
+    "title": "QUANTITATIVE METHODS IN BUSINESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rat",
+    "state": "FL",
+    "prefix": "RAT",
+    "title": "RADIATION THERAPY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rcs",
+    "state": "FL",
+    "prefix": "RCS",
+    "title": "REHABILITATION COUNSELING SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rea",
+    "state": "FL",
+    "prefix": "REA",
+    "title": "READING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-red",
+    "state": "FL",
+    "prefix": "RED",
+    "title": "READING EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ree",
+    "state": "FL",
+    "prefix": "REE",
+    "title": "REAL ESTATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rel",
+    "state": "FL",
+    "prefix": "REL",
+    "title": "RELIGION UNDERGRADUATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ret",
+    "state": "FL",
+    "prefix": "RET",
+    "title": "RESPIRATORY CARE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rht",
+    "state": "FL",
+    "prefix": "RHT",
+    "title": "RADIATION HEALTH/RADIATION PROTECTION TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rlg",
+    "state": "FL",
+    "prefix": "RLG",
+    "title": "RELIGION - GRADUATE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rmi",
+    "state": "FL",
+    "prefix": "RMI",
+    "title": "RISK MANAGEMENT &amp; INSURANCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rot",
+    "state": "FL",
+    "prefix": "ROT",
+    "title": "REACTOR OPERATOR TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rsd",
+    "state": "FL",
+    "prefix": "RSD",
+    "title": "REHABILITATION SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rte",
+    "state": "FL",
+    "prefix": "RTE",
+    "title": "RADIOLOGIC TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rtt",
+    "state": "FL",
+    "prefix": "RTT",
+    "title": "RADIO/TELEVISION TECHNOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rtv",
+    "state": "FL",
+    "prefix": "RTV",
+    "title": "RADIO-TELEVISION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rus",
+    "state": "FL",
+    "prefix": "RUS",
+    "title": "RUSSIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-rut",
+    "state": "FL",
+    "prefix": "RUT",
+    "title": "RUSSIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ruw",
+    "state": "FL",
+    "prefix": "RUW",
+    "title": "RUSSIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sal",
+    "state": "FL",
+    "prefix": "SAL",
+    "title": "SOUTH ASIAN LANGUAGES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sbm",
+    "state": "FL",
+    "prefix": "SBM",
+    "title": "SMALL BUSINESS MGMT: OCCUPATIONAL/TECHNICAL VARIABLE PACED",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sca",
+    "state": "FL",
+    "prefix": "SCA",
+    "title": "SCANDINAVIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-scc",
+    "state": "FL",
+    "prefix": "SCC",
+    "title": "SECURITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sce",
+    "state": "FL",
+    "prefix": "SCE",
+    "title": "SCIENCE EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-scm",
+    "state": "FL",
+    "prefix": "SCM",
+    "title": "SUPPLY CHAIN MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sct",
+    "state": "FL",
+    "prefix": "SCT",
+    "title": "SCANDINAVIAN CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-scw",
+    "state": "FL",
+    "prefix": "SCW",
+    "title": "SERBO-CROATIAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-scy",
+    "state": "FL",
+    "prefix": "SCY",
+    "title": "SECURITY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sds",
+    "state": "FL",
+    "prefix": "SDS",
+    "title": "STUDENT DEVELOPMENT SERVICES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sec",
+    "state": "FL",
+    "prefix": "SEC",
+    "title": "SERBO-CROATIAN LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sed",
+    "state": "FL",
+    "prefix": "SED",
+    "title": "SPEECH EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ser",
+    "state": "FL",
+    "prefix": "SER",
+    "title": "SMALL ENGINE MECHANICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sho",
+    "state": "FL",
+    "prefix": "SHO",
+    "title": "SHONA LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sht",
+    "state": "FL",
+    "prefix": "SHT",
+    "title": "SHONA CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sla",
+    "state": "FL",
+    "prefix": "SLA",
+    "title": "OBSOLETE -- SEE TSL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sll",
+    "state": "FL",
+    "prefix": "SLL",
+    "title": "SLAVIC LANGUAGES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sls",
+    "state": "FL",
+    "prefix": "SLS",
+    "title": "STUDENT LIFE SKILLS (LEARNING)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-slt",
+    "state": "FL",
+    "prefix": "SLT",
+    "title": "SLAVIC CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-slw",
+    "state": "FL",
+    "prefix": "SLW",
+    "title": "SLAVIC LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-smt",
+    "state": "FL",
+    "prefix": "SMT",
+    "title": "SCIENCE OR MATHEMATICS TEACHING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-snw",
+    "state": "FL",
+    "prefix": "SNW",
+    "title": "SCANDINAVIAN LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-son",
+    "state": "FL",
+    "prefix": "SON",
+    "title": "SONOGRAPHY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sop",
+    "state": "FL",
+    "prefix": "SOP",
+    "title": "SOCIAL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sos",
+    "state": "FL",
+    "prefix": "SOS",
+    "title": "SOIL SCIENCE (OBSOLETE -- SEE SWS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sow",
+    "state": "FL",
+    "prefix": "SOW",
+    "title": "SOCIAL WORK",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spa",
+    "state": "FL",
+    "prefix": "SPA",
+    "title": "SPEECH PATHOLOGY AND AUDIOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spb",
+    "state": "FL",
+    "prefix": "SPB",
+    "title": "SPORTS BUSINESS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spc",
+    "state": "FL",
+    "prefix": "SPC",
+    "title": "SPEECH COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spm",
+    "state": "FL",
+    "prefix": "SPM",
+    "title": "SPORTS MANAGEMENT",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spn",
+    "state": "FL",
+    "prefix": "SPN",
+    "title": "SPANISH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sps",
+    "state": "FL",
+    "prefix": "SPS",
+    "title": "SCHOOL PSYCHOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spt",
+    "state": "FL",
+    "prefix": "SPT",
+    "title": "SPANISH CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-spw",
+    "state": "FL",
+    "prefix": "SPW",
+    "title": "SPANISH LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-srk",
+    "state": "FL",
+    "prefix": "SRK",
+    "title": "SANSKRIT LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-srt",
+    "state": "FL",
+    "prefix": "SRT",
+    "title": "SANSKRIT CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-srw",
+    "state": "FL",
+    "prefix": "SRW",
+    "title": "SANSKRIT LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ssa",
+    "state": "FL",
+    "prefix": "SSA",
+    "title": "SUB-SAHARAN AFRICAN LANGUAGES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sse",
+    "state": "FL",
+    "prefix": "SSE",
+    "title": "SOCIAL STUDIES EDUCATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sst",
+    "state": "FL",
+    "prefix": "SST",
+    "title": "SUB-SAHARAN AFRICAN CULTURE IN TRANSLATION OR TRANS. SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-ssw",
+    "state": "FL",
+    "prefix": "SSW",
+    "title": "SUB-SAHARAN AFRICAN LITERATURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sta",
+    "state": "FL",
+    "prefix": "STA",
+    "title": "STATISTICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sts",
+    "state": "FL",
+    "prefix": "STS",
+    "title": "SURGICAL TECHNOLOGY STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sur",
+    "state": "FL",
+    "prefix": "SUR",
+    "title": "SURVEYING &amp; RELATED AREAS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-svl",
+    "state": "FL",
+    "prefix": "SVL",
+    "title": "SAVINGS AND LOAN (IFE COURSES ONLY)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-swa",
+    "state": "FL",
+    "prefix": "SWA",
+    "title": "SWAHILI LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sws",
+    "state": "FL",
+    "prefix": "SWS",
+    "title": "SOIL AND WATER SCIENCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-swt",
+    "state": "FL",
+    "prefix": "SWT",
+    "title": "SWAHILI CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sww",
+    "state": "FL",
+    "prefix": "SWW",
+    "title": "SWAHILI LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-sya",
+    "state": "FL",
+    "prefix": "SYA",
+    "title": "SOCIOLOGICAL ANALYSIS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-syd",
+    "state": "FL",
+    "prefix": "SYD",
+    "title": "SOCIOLOGY OF DEMOGRAPHY/AREA STUDIES/SOCIOLOGICAL MINORITIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-syg",
+    "state": "FL",
+    "prefix": "SYG",
+    "title": "SOCIOLOGY, GENERAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-syo",
+    "state": "FL",
+    "prefix": "SYO",
+    "title": "SOCIAL ORGANIZATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-syp",
+    "state": "FL",
+    "prefix": "SYP",
+    "title": "SOCIAL PROCESSES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tar",
+    "state": "FL",
+    "prefix": "TAR",
+    "title": "TECHNICAL ARCHITECTURE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tax",
+    "state": "FL",
+    "prefix": "TAX",
+    "title": "TAXATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tcn",
+    "state": "FL",
+    "prefix": "TCN",
+    "title": "TELECOMMUNICATIONS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tdr",
+    "state": "FL",
+    "prefix": "TDR",
+    "title": "TECHNICAL DRAFTING (PSAV LEVEL)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-the",
+    "state": "FL",
+    "prefix": "THE",
+    "title": "THEATRE STUDIES AND GENERAL RESOURCES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tpa",
+    "state": "FL",
+    "prefix": "TPA",
+    "title": "THEATRE PRODUCTION AND ADMINISTRATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tpp",
+    "state": "FL",
+    "prefix": "TPP",
+    "title": "THEATRE PERFORMANCE AND PERFORMANCE TRAINING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tra",
+    "state": "FL",
+    "prefix": "TRA",
+    "title": "TRANSPORTATION AND LOGISTICS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tsl",
+    "state": "FL",
+    "prefix": "TSL",
+    "title": "TEACHING ENGLISH AS A SECOND LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tte",
+    "state": "FL",
+    "prefix": "TTE",
+    "title": "TRANSPORTATION ENGINEERING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tur",
+    "state": "FL",
+    "prefix": "TUR",
+    "title": "TURKISH LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tut",
+    "state": "FL",
+    "prefix": "TUT",
+    "title": "TURKISH CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-tuw",
+    "state": "FL",
+    "prefix": "TUW",
+    "title": "TURKISH LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-urp",
+    "state": "FL",
+    "prefix": "URP",
+    "title": "URBAN AND REGIONAL PLANNING",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-urs",
+    "state": "FL",
+    "prefix": "URS",
+    "title": "URBAN AND REGIONAL STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-var",
+    "state": "FL",
+    "prefix": "VAR",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vec",
+    "state": "FL",
+    "prefix": "VEC",
+    "title": "OBSOLETE, NO LONGER IN USE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vem",
+    "state": "FL",
+    "prefix": "VEM",
+    "title": "VETERINARY MEDICINE PROFESSIONAL",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vic",
+    "state": "FL",
+    "prefix": "VIC",
+    "title": "VISUAL COMMUNICATION",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vme",
+    "state": "FL",
+    "prefix": "VME",
+    "title": "VETERINARY MEDICINE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vpi",
+    "state": "FL",
+    "prefix": "VPI",
+    "title": "VOCATIONAL PREPARATORY INSTRUCTION (DISC 8/1/2015)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vtn",
+    "state": "FL",
+    "prefix": "VTN",
+    "title": "VIETNAMESE LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vtt",
+    "state": "FL",
+    "prefix": "VTT",
+    "title": "VIETNAMESE CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-vtw",
+    "state": "FL",
+    "prefix": "VTW",
+    "title": "VIETNAMESE LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wcl",
+    "state": "FL",
+    "prefix": "WCL",
+    "title": "WARD CLERK (DISCONTINUED, OBSOLETE)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wds",
+    "state": "FL",
+    "prefix": "WDS",
+    "title": "(OBSOLETE - NO LONGER USED)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wis",
+    "state": "FL",
+    "prefix": "WIS",
+    "title": "WILDLIFE SCIENCE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-woh",
+    "state": "FL",
+    "prefix": "WOH",
+    "title": "WORLD HISTORY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wol",
+    "state": "FL",
+    "prefix": "WOL",
+    "title": "WOLOF LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wot",
+    "state": "FL",
+    "prefix": "WOT",
+    "title": "WOLOF CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wow",
+    "state": "FL",
+    "prefix": "WOW",
+    "title": "WOLOF LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-wst",
+    "state": "FL",
+    "prefix": "WST",
+    "title": "WOMEN&#39;S STUDIES",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-xho",
+    "state": "FL",
+    "prefix": "XHO",
+    "title": "XHOSA LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-xht",
+    "state": "FL",
+    "prefix": "XHT",
+    "title": "XHOSA CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-xhw",
+    "state": "FL",
+    "prefix": "XHW",
+    "title": "XHOSAN LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-yor",
+    "state": "FL",
+    "prefix": "YOR",
+    "title": "YORUBA LANGUAGE",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-yot",
+    "state": "FL",
+    "prefix": "YOT",
+    "title": "YORUBA CULTURE IN TRANSLATION OR TRANSLATION SKILLS",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-yrw",
+    "state": "FL",
+    "prefix": "YRW",
+    "title": "YORUBA LITERATURE (WRITINGS)",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  },
+  {
+    "id": "fl-prefix-zoo",
+    "state": "FL",
+    "prefix": "ZOO",
+    "title": "ZOOLOGY",
+    "source": {
+      "type": "OTHER",
+      "name": "Florida SCNS Taxonomy List (Prefix options)",
+      "url": "https://flscns.fldoe.org/TaxonomyList.aspx"
+    }
+  }
+]

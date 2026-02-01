@@ -1,0 +1,233 @@
+{
+  "courses": [
+    {
+      "id": "harvard-math-1a",
+      "institutionId": "harvard",
+      "code": "MATH 1A",
+      "name": "Introduction to Calculus",
+      "credits": 4,
+      "department": "Mathematics"
+    },
+    {
+      "id": "harvard-math-1b",
+      "institutionId": "harvard",
+      "code": "MATH 1B",
+      "name": "Calculus, Series, and Differential Equations",
+      "credits": 4,
+      "department": "Mathematics"
+    },
+    {
+      "id": "yale-math-112",
+      "institutionId": "yale",
+      "code": "MATH 0112",
+      "name": "Calculus I",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "yale-math-115",
+      "institutionId": "yale",
+      "code": "MATH 0115",
+      "name": "Calculus II",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "yale-chem-161",
+      "institutionId": "yale",
+      "code": "CHEM 1610",
+      "name": "General Chemistry I",
+      "credits": 1,
+      "department": "Chemistry"
+    },
+    {
+      "id": "yale-phys-180",
+      "institutionId": "yale",
+      "code": "PHYS 0180",
+      "name": "University Physics I",
+      "credits": 1,
+      "department": "Physics"
+    },
+    {
+      "id": "columbia-chem-1403",
+      "institutionId": "columbia",
+      "code": "CHEM 1403",
+      "name": "General Chemistry I",
+      "credits": 3,
+      "department": "Chemistry"
+    },
+    {
+      "id": "columbia-econ-1105",
+      "institutionId": "columbia",
+      "code": "ECON 1105",
+      "name": "Principles of Economics",
+      "credits": 4,
+      "department": "Economics"
+    },
+    {
+      "id": "upenn-cis-1100",
+      "institutionId": "upenn",
+      "code": "CIS 1100",
+      "name": "Introduction to Computer Programming",
+      "credits": 1,
+      "department": "Computer Science"
+    },
+    {
+      "id": "upenn-math-1400",
+      "institutionId": "upenn",
+      "code": "MATH 1400",
+      "name": "Calculus I",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "upenn-math-1300",
+      "institutionId": "upenn",
+      "code": "MATH 1300",
+      "name": "Calculus I (2025+)",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "upenn-phys-0150",
+      "institutionId": "upenn",
+      "code": "PHYS 0150",
+      "name": "Principles of Physics I",
+      "credits": 1.5,
+      "department": "Physics"
+    },
+    {
+      "id": "upenn-phys-0151",
+      "institutionId": "upenn",
+      "code": "PHYS 0151",
+      "name": "Principles of Physics II",
+      "credits": 1.5,
+      "department": "Physics"
+    },
+    {
+      "id": "upenn-econ-0100",
+      "institutionId": "upenn",
+      "code": "ECON 0100",
+      "name": "Introduction to Micro Economics",
+      "credits": 1,
+      "department": "Economics"
+    },
+    {
+      "id": "upenn-econ-0200",
+      "institutionId": "upenn",
+      "code": "ECON 0200",
+      "name": "Introduction to Macro Economics",
+      "credits": 1,
+      "department": "Economics"
+    },
+    {
+      "id": "brown-math-0090",
+      "institutionId": "brown",
+      "code": "MATH 0090",
+      "name": "Single Variable Calculus I",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "brown-math-0100",
+      "institutionId": "brown",
+      "code": "MATH 0100",
+      "name": "Single Variable Calculus II",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "brown-biol-0200",
+      "institutionId": "brown",
+      "code": "BIOL 0200",
+      "name": "The Foundation of Living Systems",
+      "credits": 1,
+      "department": "Biology"
+    },
+    {
+      "id": "brown-econ-0110",
+      "institutionId": "brown",
+      "code": "ECON 0110",
+      "name": "Principles of Economics",
+      "credits": 1,
+      "department": "Economics"
+    },
+    {
+      "id": "dartmouth-math-3",
+      "institutionId": "dartmouth",
+      "code": "MATH 3",
+      "name": "Calculus",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "dartmouth-math-8",
+      "institutionId": "dartmouth",
+      "code": "MATH 8",
+      "name": "Calculus of Functions of One and Several Variables",
+      "credits": 1,
+      "department": "Mathematics"
+    },
+    {
+      "id": "dartmouth-chem-5",
+      "institutionId": "dartmouth",
+      "code": "CHEM 5",
+      "name": "General Chemistry I",
+      "credits": 1,
+      "department": "Chemistry"
+    },
+    {
+      "id": "dartmouth-phys-3",
+      "institutionId": "dartmouth",
+      "code": "PHYS 3",
+      "name": "Introductory Physics I",
+      "credits": 1,
+      "department": "Physics"
+    },
+    {
+      "id": "dartmouth-phys-4",
+      "institutionId": "dartmouth",
+      "code": "PHYS 4",
+      "name": "Introductory Physics II",
+      "credits": 1,
+      "department": "Physics"
+    },
+    {
+      "id": "dartmouth-econ-1",
+      "institutionId": "dartmouth",
+      "code": "ECON 1",
+      "name": "Introduction to Economics",
+      "credits": 1,
+      "department": "Economics"
+    },
+    {
+      "id": "cornell-math-1110",
+      "institutionId": "cornell",
+      "code": "MATH 1110",
+      "name": "Calculus I",
+      "credits": 4,
+      "department": "Mathematics"
+    },
+    {
+      "id": "cornell-chem-2070",
+      "institutionId": "cornell",
+      "code": "CHEM 2070",
+      "name": "General Chemistry I",
+      "credits": 4,
+      "department": "Chemistry"
+    },
+    {
+      "id": "cornell-cs-1110",
+      "institutionId": "cornell",
+      "code": "CS 1110",
+      "name": "Introduction to Computing Using Python",
+      "credits": 4,
+      "department": "Computer Science"
+    }
+  ],
+  "metadata": {
+    "source": "Official university course catalogs",
+    "scrapedAt": "2026-02-01T17:45:00Z",
+    "notes": "Sample courses from Ivy League schools. Credit systems vary (some use credit units, some use course units)."
+  }
+}

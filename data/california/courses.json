@@ -1,0 +1,4832 @@
+[
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 7",
+    "title": "Calculus 1",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 8",
+    "title": "Calculus 2",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 11",
+    "title": "Multivariable Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 13",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 15",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "MATH 10",
+    "title": "Discrete Structures",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CS 20A",
+    "title": "Data Structures with C++",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CS 17",
+    "title": "Assembly Language Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "BIOL 21",
+    "title": "Cell Biology and Evolution",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CHEM 11",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "PHYSCS 21",
+    "title": "Mechanics with Lab",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYSCS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "PHYSCS 22",
+    "title": "Electricity and Magnetism with Lab",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYSCS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "ENGR 21",
+    "title": "Circuit Analysis",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CS 56",
+    "title": "Advanced JAVA Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CS 55",
+    "title": "JAVA Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "ANTHRO 2",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHRO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "ANTHRO 3",
+    "title": "World Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHRO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "GEOG 2",
+    "title": "Introduction to Human Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "HIST 1",
+    "title": "History of Western Civilization I",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "HIST 2",
+    "title": "History of Western Civilization II",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "HIST 11",
+    "title": "United States History through Reconstruction",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "HIST 12",
+    "title": "United States History since Reconstruction",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "SOCIOL 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "SOCIOL 32",
+    "title": "Asian American in Contemporary Society",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "CHEM 12",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "GEOL 4",
+    "title": "Physical Geology with Laboratory",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "GEOL 5",
+    "title": "Earth History",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "GEOG 3",
+    "title": "Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_137",
+    "code": "PHYSCS 23",
+    "title": "Fluids, Waves, Thermodynamics, Optics with Lab",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYSCS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 31A",
+    "title": "Differential and Integral Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 31B",
+    "title": "Integration and Infinite Series",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 32A",
+    "title": "Calculus of Several Variables",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 32B",
+    "title": "Calculus of Several Variables",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 33A",
+    "title": "Linear Algebra and Applications",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 33B",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_117",
+    "code": "MATH 61",
+    "title": "Introduction to Discrete Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "CSE 12",
+    "title": "Basic Data Structures and Object-Oriented Design",
+    "description": null,
+    "credits": "4.00",
+    "department": "CSE",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "CSE 30",
+    "title": "Computer Organization and Systems Programming",
+    "description": null,
+    "credits": "4.00",
+    "department": "CSE",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "MATH 18",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "MATH 20A",
+    "title": "Calculus for Science and Engineering",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "MATH 20B",
+    "title": "Calculus for Science and Engineering",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "BILD 1",
+    "title": "The Cell",
+    "description": null,
+    "credits": "4.00",
+    "department": "BILD",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "BILD 2",
+    "title": "Multicellular Life",
+    "description": null,
+    "credits": "4.00",
+    "department": "BILD",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "BILD 3",
+    "title": "Organismic and Evolutionary Biology",
+    "description": null,
+    "credits": "4.00",
+    "department": "BILD",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "CHEM 6A",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "4.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "CHEM 6B",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "4.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "PHYS 2A",
+    "title": "Physics - Mechanics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_7",
+    "code": "PHYS 2B",
+    "title": "Physics - Electricity and Magnetism",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "EECS 70A",
+    "title": "NETWORK ANALYSIS I",
+    "description": null,
+    "credits": "4.00",
+    "department": "EECS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "EECS 40",
+    "title": "Object-Oriented Systems and Programming",
+    "description": null,
+    "credits": "4.00",
+    "department": "EECS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "MATH 2E",
+    "title": "Multivariable Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "MATH 2B",
+    "title": "Single-Variable Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "MATH 2D",
+    "title": "Multivariable Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "MATH 3A",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "MATH 3D",
+    "title": "Elementary Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "EECS 12",
+    "title": "Introduction to Programming",
+    "description": null,
+    "credits": "4.00",
+    "department": "EECS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "EECS 22",
+    "title": "Advanced C Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "EECS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "EECS 31",
+    "title": "Introduction to Digital Systems",
+    "description": null,
+    "credits": "4.00",
+    "department": "EECS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "ENGR 7A",
+    "title": "Introduction to Engineering I",
+    "description": null,
+    "credits": "2.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_120",
+    "code": "ENGR 7B",
+    "title": "Introduction to Engineering II",
+    "description": null,
+    "credits": "2.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "CIS 2830",
+    "title": "Introduction to Application Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "ANTH 1500",
+    "title": "Introduction to Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "ANTH 2700",
+    "title": "Great Archaeological Discoveries of the Past",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "GEOG 1550",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "HIST 1010",
+    "title": "World History to 1500 CE",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "HIST 1020",
+    "title": "World History since 1500 CE",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "HIST 2010",
+    "title": "Early American History",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "HIST 2020",
+    "title": "Recent United States History",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "SOC 2010",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "SOC 2630",
+    "title": "Asian-American Experience",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "ECON 2010",
+    "title": "Principles of Economics I Microeconomics",
+    "description": null,
+    "credits": "3.00",
+    "department": "ECON",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "CIS 1200",
+    "title": "Information and Technology Literacy",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "ART 2090",
+    "title": "Perspectives on Art and Cultural Diversity",
+    "description": null,
+    "credits": "3.00",
+    "department": "ART",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "ENGL 2600",
+    "title": "Literary Los Angeles",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "LBS 2500",
+    "title": "Social Change and Social Movements in the U.S.",
+    "description": null,
+    "credits": "3.00",
+    "department": "LBS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "SPAN 2420",
+    "title": "Hispanic Societies through Literature",
+    "description": null,
+    "credits": "3.00",
+    "department": "SPAN",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "WGSS 2030",
+    "title": "Gender and Race in the United States",
+    "description": null,
+    "credits": "3.00",
+    "department": "WGSS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "LAS 1500",
+    "title": "Introduction to Latin American Studies",
+    "description": null,
+    "credits": "3.00",
+    "department": "LAS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "HIST 2050",
+    "title": "Race and Ethnicity in United States History",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_76",
+    "code": "LBS 2340",
+    "title": "Multicultural Arts, L.A.",
+    "description": null,
+    "credits": "3.00",
+    "department": "LBS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "MATH 31",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "MATH 42",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "MATH 39",
+    "title": "Linear Algebra I",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "MATH 32",
+    "title": "Calculus III",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "BIOL 31",
+    "title": "Principles of Biology II",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CHEM 1B",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "GEOL 1",
+    "title": "General Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "GEOL 7",
+    "title": "Earth, Time and Life",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "METR 10",
+    "title": "Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "METR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "PHYS 50",
+    "title": "General Physics/Mechanics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "PHYS 51",
+    "title": "General Physics/Electricity and Magnetism",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "PHYS 52",
+    "title": "General Physics/Heat and Light",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "ENGL 2",
+    "title": "Critical Thinking and Writing",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CS 46B",
+    "title": "Introduction to Data Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "BIOL 30",
+    "title": "Principles of Biology I",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CS 49C",
+    "title": "Programming in C",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CS 49J",
+    "title": "Programming in Java",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "GEOL 4L",
+    "title": "Earth Systems Lab",
+    "description": null,
+    "credits": "1.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_39",
+    "code": "CS 47",
+    "title": "Introduction to Computer Systems",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 1A",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 1B",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 1C",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 1D",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 2B",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 2A",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MATH 22",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 22C",
+    "title": "Data Abstraction and Structures",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "BIOL 6A",
+    "title": "Form and Function in the Biological World",
+    "description": null,
+    "credits": "6.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CHEM 1A",
+    "title": "General Chemistry---",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CHEM 1B",
+    "title": "General Chemistry---",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "PHYS 4A",
+    "title": "Physics for Scientists and Engineers: Mechanics",
+    "description": null,
+    "credits": "6.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 22A",
+    "title": "Beginning Programming Methodologies in C++",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "ENGR 37",
+    "title": "Introduction to Circuit Analysis",
+    "description": null,
+    "credits": "5.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 22B",
+    "title": "Intermediate Programming Methodologies in C++",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 35A",
+    "title": "Java Programming",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "ECON 2",
+    "title": "Principles of Microeconomics",
+    "description": null,
+    "credits": "4.00",
+    "department": "ECON",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 3",
+    "title": "Business Information Systems",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "ANTH 3",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "4.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "GEO 4",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "HIST 17A",
+    "title": "History of the United States to Early National Era",
+    "description": null,
+    "credits": "4.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "HIST 17B",
+    "title": "History of the United States from 1800 to 1900",
+    "description": null,
+    "credits": "4.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "SOC 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "4.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "EWRT 2",
+    "title": "Critical Reading, Writing and Thinking",
+    "description": null,
+    "credits": "5.00",
+    "department": "EWRT",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "GEOL 10",
+    "title": "Introductory Geology",
+    "description": null,
+    "credits": "5.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "MET 10",
+    "title": "Weather and Climate Processes",
+    "description": null,
+    "credits": "5.00",
+    "department": "MET",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_113",
+    "code": "CIS 26A",
+    "title": "C as a Second Programming Language",
+    "description": null,
+    "credits": "4.50",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "MATH 005C",
+    "title": "Multivariable Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "MATH 010",
+    "title": "Linear Algebra and Applications",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "MATH 055",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "MATH 022",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "BIOL 010A",
+    "title": "Cellular Biology, Genetics and Evolution",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CHEM 001A",
+    "title": "General Chemistry and Chemical Analysis I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "PHYS 001A",
+    "title": "Physics for Scientists and Engineers I: Mechanics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "PHYS 001C",
+    "title": "General Physics---",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "MATH 005B",
+    "title": "Single Variable Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CIS 014",
+    "title": "C++ Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "ENGR 016",
+    "title": "Engineering Circuits",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CS 006",
+    "title": "Introduction to Applied Logic Design",
+    "description": null,
+    "credits": "4.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CS 003B",
+    "title": "Fundamentals of Computer Science II (JAVA)",
+    "description": null,
+    "credits": "4.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CIS 016",
+    "title": "Java Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "ANTH 002",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "ANTH 003",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "ART 005",
+    "title": "Art Fundamentals",
+    "description": null,
+    "credits": "3.00",
+    "department": "ART",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "ENGL 054",
+    "title": "California Literature",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "GEOG 002",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "HIST 002A",
+    "title": "History of World Civilizations to 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "HIST 007A",
+    "title": "United States History to 1876",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "HIST 007B",
+    "title": "United States History from 1876",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "SOC 002",
+    "title": "Contemporary Social Problems",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "SOC 001",
+    "title": "Introductory Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "SPAN 012",
+    "title": "Spanish Literature in Translation",
+    "description": null,
+    "credits": "3.00",
+    "department": "SPAN",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "HIST 025B",
+    "title": "Women in American Society",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_49",
+    "code": "CHEM 001B",
+    "title": "General Chemistry and Chemical Analysis",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 192",
+    "title": "Analytic Geometry and Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 193",
+    "title": "Analytic Geometry and Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 292",
+    "title": "Analytic Geometry and Calculus III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 194",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 294",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "MATH 195",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "COMSC 210",
+    "title": "Program Design and Data Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "COMSC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "BIOSC 130",
+    "title": "Principles of Cellular and Molecular Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOSC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "CHEM 120",
+    "title": "General College Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "ANTHR 125",
+    "title": "Introduction to Archaeology and Prehistory",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "GEOG 130",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "HIST 120",
+    "title": "History of the United States before 1865",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "HIST 121",
+    "title": "History of the United States after 1865",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "SOCIO 120",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCIO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "CHEM 121",
+    "title": "General College Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "GEOL 120",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "GEOL 121",
+    "title": "Earth and Life Through Time",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "GEOG 140",
+    "title": "Introduction to Weather",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_114",
+    "code": "COMSC 165",
+    "title": "Advanced Programming with C and C++",
+    "description": null,
+    "credits": "4.00",
+    "department": "COMSC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "MATH 5A",
+    "title": "Mathematical Analysis I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "MATH 5B",
+    "title": "Mathematical Analysis II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "MATH 6",
+    "title": "Mathematical Analysis III",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "MATH 26",
+    "title": "Elementary Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "CSCI 26",
+    "title": "Discrete Mathematics for Computer Science",
+    "description": null,
+    "credits": "4.00",
+    "department": "CSCI",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "CSCI 41",
+    "title": "Programming Concepts and Methodology II",
+    "description": null,
+    "credits": "4.00",
+    "department": "CSCI",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "BIOL 11A",
+    "title": "Biology for Science Majors I",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "PHYS 4A",
+    "title": "Physics for Scientists and Engineers",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "PHYS 4B",
+    "title": "Physics for Scientists and Engineers",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "MATH 7",
+    "title": "Introduction to Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "ENGR 6",
+    "title": "Circuits with Lab",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "CIT 15",
+    "title": "Computer Concepts",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIT",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "ANTHRO 2",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHRO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "ANTHRO 3",
+    "title": "Archaeology and---World Prehistory",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHRO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "ART 2",
+    "title": "Art Appreciation",
+    "description": null,
+    "credits": "3.00",
+    "department": "ART",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "GEOG 2",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "HIST 11",
+    "title": "History of the United States to 1877",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "SOC 1A",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "ENGL 3",
+    "title": "Critical Reading & Writing",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "CHEM 1B",
+    "title": "General Chemistry and Qualitative Analysis",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "GEOL 1",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "GEOL 9",
+    "title": "Introduction to Earth Science",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "GEOL 2",
+    "title": "Historical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "GEOG 8",
+    "title": "Physical Geography: Weather and Climate",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_35",
+    "code": "PHYS 4C",
+    "title": "Physics for Scientists and Engineers",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 150",
+    "title": "Calculus with Analytic Geometry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 151",
+    "title": "Calculus with Analytic Geometry II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 252",
+    "title": "Calculus with Analytic Geometry III",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 254",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 255",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "MATH 245",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "CISC 187",
+    "title": "Data Structures in C++",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "BIOL 210A",
+    "title": "Introduction to the Biological Sciences I",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "CHEM 200",
+    "title": "General Chemistry I - Lecture",
+    "description": null,
+    "credits": "3.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "PHYS 195",
+    "title": "Mechanics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "PHYS 196",
+    "title": "Electricity and Magnetism",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "CISC 190",
+    "title": "Java Programming---",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "ENGE 240",
+    "title": "Digital Systems",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGE",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "ANTH 107",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "GEOG 102",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "HIST 100",
+    "title": "World History I",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "HIST 110",
+    "title": "History of the United States II",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "SOCO 101",
+    "title": "Principles of Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "BIOL 210B",
+    "title": "Introduction to the Biological Sciences II",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "CHEM 201",
+    "title": "General Chemistry II - Lecture",
+    "description": null,
+    "credits": "3.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "GEOL 100",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "GEOL 111",
+    "title": "The Earth Through Time",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_101",
+    "code": "PHYS 197",
+    "title": "Waves, Optics and Modern Physics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 151",
+    "title": "Calculus I",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 152",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 251",
+    "title": "Multivariable Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 252",
+    "title": "Linear Algebra and Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 171",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "CSCI 133",
+    "title": "Data Structures in C++",
+    "description": null,
+    "credits": "4.00",
+    "department": "CSCI",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "BIOL 170",
+    "title": "Organismal Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "PHYS 221",
+    "title": "General Physics I",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "PHYS 222",
+    "title": "General Physics II",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 172",
+    "title": "Graph Theory and--- OrLinear--- Algebra",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "ENGR 203",
+    "title": "Electric Circuits",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "ANTH 102",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "ANTH 103",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "GEOG 160",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "HIST 112",
+    "title": "World Civilizations---toOr1550---",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "HIST 113",
+    "title": "World Civilizations since 1550",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "HIST 170",
+    "title": "History of the United States to 1877",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "HIST 171",
+    "title": "History of the United States since 1877",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "MATH 170",
+    "title": "Discrete Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "ESC 100",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ESC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_134",
+    "code": "PHYS 223",
+    "title": "General Physics III",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 3A",
+    "title": "Analytic Geometry---andOr ---Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 3B",
+    "title": "Analytic Geometry and Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 3C",
+    "title": "Analytic Geometry and Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 26",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 24",
+    "title": "Elementary Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "CS 1D",
+    "title": "Data Structures",
+    "description": null,
+    "credits": "3.50",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "PHYS 4A",
+    "title": "General Physics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "PHYS 4B",
+    "title": "General Physics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "ANTH 9",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "GEOG 2",
+    "title": "Cultural Geography---",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "HIST 5",
+    "title": "World History since 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "HIST 16",
+    "title": "History of the United States to 1876",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "HIST 17",
+    "title": "History of the United States since 1876",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "SOC 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "ENG 1B",
+    "title": "Principles of Composition II",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "MATH 30A",
+    "title": "Computer Discrete Mathematics I",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "CHEM 1B",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "GEOL 1",
+    "title": "Introduction to Physical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "GEOL 2",
+    "title": "Historical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_65",
+    "code": "PHYS 4C",
+    "title": "General Physics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "MATH 400",
+    "title": "Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "MATH 401",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "MATH 402",
+    "title": "Calculus III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "MATH 410",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "MATH 420",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "CISP 440",
+    "title": "Discrete Structures for Computer Science",
+    "description": null,
+    "credits": "3.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "CISP 430",
+    "title": "Data Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "BIOL 400",
+    "title": "Principles of Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "CHEM 400",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "PHYS 410",
+    "title": "Mechanics of Solids and Fluids",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "PHYS 421",
+    "title": "Electricity and Magnetism",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "CISP 401",
+    "title": "Object Oriented Programming with Java",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "ANTH 320",
+    "title": "Introduction to Archaeology and World Prehistory",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "HIST 307",
+    "title": "History of World Civilizations to 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "SOC 300",
+    "title": "Introductory Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "ENGWR 301",
+    "title": "College Composition and Literature",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGWR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "BIOL 410",
+    "title": "Principles of Botany---",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "CHEM 401",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "GEOL 300",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "GEOL 301",
+    "title": "Physical Geology Laboratory",
+    "description": null,
+    "credits": "1.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "GEOL 310",
+    "title": "Historical Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_27",
+    "code": "PHYS 431",
+    "title": "Heat, Waves, Light and Modern Physics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "MATH 60",
+    "title": "First Calculus Course",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "MATH 70",
+    "title": "Second Calculus Course",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "MATH 80",
+    "title": "Third Calculus Course",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "MATH 84",
+    "title": "Intro to Differential Equations and Linear Algebra",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "CS 22",
+    "title": "Data Structures and Algorithms",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "BIO 1A",
+    "title": "Biology for Science Majors",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.50",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "PHYS 3A",
+    "title": "Physics for Sci & Eng. - Mechanics",
+    "description": null,
+    "credits": "5.50",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "PHYS 3B",
+    "title": "Physics for Sci. &Eng. -E & M",
+    "description": null,
+    "credits": "4.50",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "ENGR 17",
+    "title": "Electrical Engineering Circuits",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "ANTHR 2",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "ANTHR 3",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "GEOG 2",
+    "title": "Elements of Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "HIST 1A",
+    "title": "History of Western (European) Civilization",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "HIST 2C",
+    "title": "World History Since 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "HIST 10",
+    "title": "History of Early America (Colonial-Reconstruction)",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "HIST 11",
+    "title": "Hist./Modern America (Reconstr-Present)",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "HIST 8A",
+    "title": "History of the Americas",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "SOCIO 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCIO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "ENGL 3",
+    "title": "Argumentative and Critical Writing",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "CS 61",
+    "title": "Discrete Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "CHEM 1B",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.50",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "GEOL 2",
+    "title": "General Geology: Physical",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "PGEOG 2",
+    "title": "Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "PGEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_135",
+    "code": "PHYS 3C",
+    "title": "Physics for Sci. and Eng.- Modern Physics",
+    "description": null,
+    "credits": "4.50",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "MATH 400",
+    "title": "Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "MATH 401",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "MATH 402",
+    "title": "Calculus III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "MATH 410",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "MATH 420",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "CISP 440",
+    "title": "Discrete Structures for Computer Science",
+    "description": null,
+    "credits": "3.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "CISP 430",
+    "title": "Data Structures",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "BIOL 402",
+    "title": "Cell and Molecular Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "CHEM 400",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "PHYS 410",
+    "title": "Mechanics of Solids and Fluids",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "PHYS 420",
+    "title": "Electricity and Magnetism",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "ENGR 400",
+    "title": "Introduction to Electrical Circuits and Devices",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "CISP 401",
+    "title": "Object Oriented Programming with Java",
+    "description": null,
+    "credits": "4.00",
+    "department": "CISP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "ANTH 310",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "ANTH 320",
+    "title": "Introduction to Archaeology and World Prehistory",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "HIST 307",
+    "title": "History of World Civilizations to 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "HIST 308",
+    "title": "History of World Civilizations, 1500 to Present",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "SOC 300",
+    "title": "Introductory Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "SOC 321",
+    "title": "Race, Ethnicity and Inequality in the United States",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "ETHNS 330",
+    "title": "The Asian American Experience in America",
+    "description": null,
+    "credits": "3.00",
+    "department": "ETHNS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "BIOL 412",
+    "title": "Plant Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "CHEM 401",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "GEOL 302",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "GEOL 308",
+    "title": "Introduction to Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "GEOG 306",
+    "title": "Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_126",
+    "code": "PHYS 430",
+    "title": "Heat, Waves, Light and Modern Physics",
+    "description": null,
+    "credits": "5.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 1B",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 22",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 2B",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 1A",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "BIOL 1A",
+    "title": "Principles of Cell Biology",
+    "description": null,
+    "credits": "6.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "CHEM 1B",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "PHYS 4A",
+    "title": "General Physics (Calculus)",
+    "description": null,
+    "credits": "6.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "PHYS 4B",
+    "title": "General Physics (Calculus)",
+    "description": null,
+    "credits": "6.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 1D",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 2A",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "ENGR 37",
+    "title": "Introduction to Circuit Analysis",
+    "description": null,
+    "credits": "5.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "ECON 1B",
+    "title": "Principles of Microeconomics",
+    "description": null,
+    "credits": "5.00",
+    "department": "ECON",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "ANTH 8",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "4.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "GEOG 2",
+    "title": "Human Geography",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "HIST 17A",
+    "title": "History of the United States to 1815",
+    "description": null,
+    "credits": "4.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "HIST 17B",
+    "title": "History of the United States from 1812 to 1914",
+    "description": null,
+    "credits": "4.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "SOC 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "5.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "THTR 8",
+    "title": "Multicultural Theatre Arts in Modern America",
+    "description": null,
+    "credits": "4.00",
+    "department": "THTR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "ENGL 31",
+    "title": "Latino/a Literature",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "MATH 1C",
+    "title": "Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "BIOL 1B",
+    "title": "Form & Function in Plants & Animals",
+    "description": null,
+    "credits": "6.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_51",
+    "code": "PHYS 4C",
+    "title": "General Physics (Calculus)",
+    "description": null,
+    "credits": "6.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "MATH 1",
+    "title": "Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "MATH 2",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "MATH 3",
+    "title": "Vector Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "MATH 5",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "MATH 4",
+    "title": "Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CS 55",
+    "title": "Discrete Structures for Computer Science",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CSP 25",
+    "title": "Assembly Language Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CSP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "BIOL 1",
+    "title": "Molecular and Genomic Biology",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CHEM 1A",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "PHYSC 4A",
+    "title": "Principles of Physics: Mechanics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYSC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "PHYSC 4C",
+    "title": "Principles of Physics: Electricity and Magnetism",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYSC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CSP 26A",
+    "title": "JAVA Programming---",
+    "description": null,
+    "credits": "3.00",
+    "department": "CSP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CSP 26B",
+    "title": "Data Structures with Java",
+    "description": null,
+    "credits": "3.00",
+    "department": "CSP",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "ANTHR 10",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "BIOL 2",
+    "title": "Zoology/Animal Diversity and Evolution",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "CHEM 1B",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "GEOL 1A",
+    "title": "Physical Geology w/Lab",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_109",
+    "code": "GEOL 1B",
+    "title": "Historical Geology w/Lab",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 251",
+    "title": "Calculus with Analytic Geometry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 252",
+    "title": "Calculus with Analytic Geometry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 253",
+    "title": "Calculus with Analytic Geometry III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 270",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 275",
+    "title": "Ordinary Differential Equations",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "MATH 268",
+    "title": "Discrete Mathematics",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "CIS 256",
+    "title": "(CS2) Data Structures: Java",
+    "description": null,
+    "credits": "4.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "CIS 264",
+    "title": "Computer Organization and Systems Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "BIOL 210",
+    "title": "General Zoology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "CHEM 210",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "PHYS 250",
+    "title": "Physics with Calculus I",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "PHYS 260",
+    "title": "Physics with Calculus II",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "ENGR 260",
+    "title": "Circuits and Devices",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "ANTH 110",
+    "title": "Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "GEOG 150",
+    "title": "World Regional Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "HIST 104",
+    "title": "World History I",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "HIST 106",
+    "title": "World History II",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "HIST 201",
+    "title": "United States History I",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "HIST 202",
+    "title": "United States History II",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "SOCI 100",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCI",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "ENGL 110",
+    "title": "Composition, Literature and Critical Thinking",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "BIOL 230",
+    "title": "Introductory Cell Biology",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "CHEM 220",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "PHYS 270",
+    "title": "Physics with Calculus III",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_5",
+    "code": "CIS 278",
+    "title": "(CS1)Programming Methods I: C++",
+    "description": null,
+    "credits": "4.00",
+    "department": "CIS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "MATH 261",
+    "title": "Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "MATH 262",
+    "title": "Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "MATH 263",
+    "title": "Calculus III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "MATH 270",
+    "title": "Linear Algebra",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "MATH 275",
+    "title": "Ordinary Differential Equations",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "CHEM 101",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "CS 113",
+    "title": "Programming in JAVA",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "ANTHRO 102",
+    "title": "Human Ways of Life: Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTHRO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "GEOG 002",
+    "title": "Cultural Elements of Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "SOC 001",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_3",
+    "code": "CHEM 102",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "MATH 220",
+    "title": "Multi-Variable Calculus",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "MATH 270",
+    "title": "Differential Equations with Linear Algebra",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "MATH 210",
+    "title": "Introduction to Discrete Structures",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "MATH 190",
+    "title": "Single Variable Calculus and Analytic Geometry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "MATH 191",
+    "title": "Single Variable Calculus and Analytic Geometry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "BIOL 101",
+    "title": "Principles of Biology I",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "CHEM 150",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "PHYS 150",
+    "title": "Mechanics of Solids",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "PHYS 250",
+    "title": "Electricity and Magnetism",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "ANTH 102",
+    "title": "Introduction to Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "ANTH 103",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "ART 101",
+    "title": "Art and Visual Culture: A Global Perspective",
+    "description": null,
+    "credits": "3.00",
+    "department": "ART",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "GEOG 102",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "HIST 140",
+    "title": "History of Early Civilizations",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "HIST 141",
+    "title": "History of Modern Civilizations",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "HIST 101",
+    "title": "United States History to 1877",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "HIST 102",
+    "title": "United States History from 1877 to the Present",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_34",
+    "code": "SOCI 101",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOCI",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 3A",
+    "title": "Analytic Geometry---andOr ---Calculus I",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 3B",
+    "title": "Analytic Geometry---andOr ---Calculus II",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 4A",
+    "title": "Analytic Geometry and Calculus III",
+    "description": null,
+    "credits": "5.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 26",
+    "title": "Introduction to Linear Algebra",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 24",
+    "title": "Elementary Differential Equations",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "MATH 30",
+    "title": "Computer Discrete Mathematics I",
+    "description": null,
+    "credits": "3.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CS 41",
+    "title": "Data Structures",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "BIO 2",
+    "title": "Plant Biology",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CHEM 1A",
+    "title": "General Chemistry I",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "PHYS 4A",
+    "title": "General Physics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "PHYS 4B",
+    "title": "General Physics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CS 36",
+    "title": "C Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "ENGR 70",
+    "title": "Introduction to Network Analysis",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CS 37",
+    "title": "C++ Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "ENGR 7",
+    "title": "Introduction to Engineering Methods",
+    "description": null,
+    "credits": "4.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CSCS 11H",
+    "title": "I-ntroduction to Computer Systems",
+    "description": null,
+    "credits": "3.00",
+    "department": "CSCS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CS 38",
+    "title": "Java Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "ANTH 2",
+    "title": "Cultural Anthropology--- Or",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "ANTH 9",
+    "title": "Introduction to Archeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "GEOG 2",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "HIST 1",
+    "title": "The History of World Civilizations to 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "HIST 2",
+    "title": "The History of World Civilizations Since 1500",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "HIST 20",
+    "title": "American History Through the Civil War",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "HIST 21",
+    "title": "American History Since the Civil War",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "SOC 1",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "HIST 30",
+    "title": "History of Ethnicity and Culture in the United States",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "BIO 16",
+    "title": "Cellular Biology",
+    "description": null,
+    "credits": "4.00",
+    "department": "BIO",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "CHEM 1B",
+    "title": "General Chemistry II",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "GEOL 1",
+    "title": "Physical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "GEOL 2",
+    "title": "Historical Geology",
+    "description": null,
+    "credits": "4.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "GEOG 10",
+    "title": "Introduction to Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_124",
+    "code": "PHYS 4C",
+    "title": "General Physics",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "MATH 185",
+    "title": "Single Variable Calculus II",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "MATH 280",
+    "title": "Intermediate Calculus",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "MATH 180",
+    "title": "Single Variable Calculus I",
+    "description": null,
+    "credits": "4.00",
+    "department": "MATH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "BIOL 211",
+    "title": "Cellular and Molecular Biology",
+    "description": null,
+    "credits": "5.00",
+    "department": "BIOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "CHEM 219",
+    "title": "General Chemistry",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "PHYS 217",
+    "title": "Engineering Physics I",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "PHYS 227",
+    "title": "Engineering Physics II",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "ENGR 250",
+    "title": "Electric Circuits",
+    "description": null,
+    "credits": "3.00",
+    "department": "ENGR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "CMPR 112",
+    "title": "JAVA Programming",
+    "description": null,
+    "credits": "3.00",
+    "department": "CMPR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "ANTH 100",
+    "title": "Introduction to Cultural Anthropology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "ANTH 103",
+    "title": "Introduction to Archaeology",
+    "description": null,
+    "credits": "3.00",
+    "department": "ANTH",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "GEOG 102",
+    "title": "Cultural Geography",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "HIST 101",
+    "title": "World Civilizations---to theOr ---16th Century",
+    "description": null,
+    "credits": "3.00",
+    "department": "HIST",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "SOC 100",
+    "title": "Introduction to Sociology",
+    "description": null,
+    "credits": "3.00",
+    "department": "SOC",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "CMPR 140",
+    "title": "Discrete Structures for Computer Science",
+    "description": null,
+    "credits": "3.00",
+    "department": "CMPR",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "CHEM 229",
+    "title": "General Chemistry and Qualitative Analysis",
+    "description": null,
+    "credits": "5.00",
+    "department": "CHEM",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "GEOL 101",
+    "title": "Introduction to Geology",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOL",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "GEOG 130",
+    "title": "Introduction to Weather and Climate",
+    "description": null,
+    "credits": "3.00",
+    "department": "GEOG",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  },
+  {
+    "institutionIpedsCode": "ASSIST_14",
+    "code": "PHYS 237",
+    "title": "Engineering Physics III",
+    "description": null,
+    "credits": "4.00",
+    "department": "PHYS",
+    "level": "LOWER_DIVISION",
+    "isActive": true
+  }
+]

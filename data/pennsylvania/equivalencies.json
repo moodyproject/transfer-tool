@@ -1,0 +1,686 @@
+[
+  {
+    "id": "eq-pa-35096635",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385764",
+    "targetCourseId": "course-pa-47981929",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35097353",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156849",
+    "targetCourseId": "course-pa-47982095",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35097354",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156851",
+    "targetCourseId": "course-pa-47982099",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35097355",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156870",
+    "targetCourseId": "course-pa-47982716",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35097356",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156874",
+    "targetCourseId": "course-pa-47982716",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35101892",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43829636",
+    "targetCourseId": "course-pa-47982324",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35427582",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32435762",
+    "targetCourseId": "course-pa-47982099",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35444923",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-48319130",
+    "targetCourseId": "course-pa-48568192",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35444924",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385760",
+    "targetCourseId": "course-pa-48568183",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35444925",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385761",
+    "targetCourseId": "course-pa-47982095",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35444926",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385762",
+    "targetCourseId": "course-pa-47982099",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35444927",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-48319131",
+    "targetCourseId": "course-pa-48568178",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445750",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156844",
+    "targetCourseId": "course-pa-48568183",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445751",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156855",
+    "targetCourseId": "course-pa-48568183",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445752",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156856",
+    "targetCourseId": "course-pa-48568192",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445753",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156871",
+    "targetCourseId": "course-pa-48568177",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445754",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156875",
+    "targetCourseId": "course-pa-48568177",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35445755",
+    "sourceInstitutionId": "pa-delaware-county-community-college-621",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32156883",
+    "targetCourseId": "course-pa-48568180",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450498",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32435758",
+    "targetCourseId": "course-pa-48568183",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450503",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43829638",
+    "targetCourseId": "course-pa-48568250",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450505",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43829639",
+    "targetCourseId": "course-pa-48568163",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450508",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43829640",
+    "targetCourseId": "course-pa-48568161",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450510",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43825146",
+    "targetCourseId": "course-pa-48568161",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450512",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-44208082",
+    "targetCourseId": "course-pa-48568224",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35450514",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43829641",
+    "targetCourseId": "course-pa-48568188",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-35478454",
+    "sourceInstitutionId": "pa-community-college-of-philadelphia-644",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-43815214",
+    "targetCourseId": "course-pa-48568312",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36121669",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-48697026",
+    "targetCourseId": "course-pa-48568192",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36121670",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385775",
+    "targetCourseId": "course-pa-48568185",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36121671",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385776",
+    "targetCourseId": "course-pa-48568185",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36121672",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-commonwealth-university-of-pennsylvania-9250",
+    "sourceCourseId": "course-pa-32385777",
+    "targetCourseId": "course-pa-48568185",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: D-",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448569",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-44382678",
+    "targetCourseId": "course-pa-32298771",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448570",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-44382679",
+    "targetCourseId": "course-pa-32298772",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448571",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385760",
+    "targetCourseId": "course-pa-32298770",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448572",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385761",
+    "targetCourseId": "course-pa-32298771",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448573",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385762",
+    "targetCourseId": "course-pa-32298772",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448574",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385764",
+    "targetCourseId": "course-pa-48767083",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448575",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385765",
+    "targetCourseId": "course-pa-38969587",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-pa-36448576",
+    "sourceInstitutionId": "pa-bucks-county-community-college-1",
+    "targetInstitutionId": "pa-indiana-university-of-pennsylvania-218",
+    "sourceCourseId": "course-pa-32385766",
+    "targetCourseId": "course-pa-38969587",
+    "creditsTransferred": 0,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "PA College Transfer – Course Equivalencies",
+      "url": "https://collegetransfer.pa.gov/Search-Tools/Course-Equivalencies"
+    },
+    "notes": "Minimum Grade: C",
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  }
+]

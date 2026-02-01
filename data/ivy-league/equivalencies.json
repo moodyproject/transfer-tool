@@ -1,0 +1,428 @@
+{
+  "equivalencies": [
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus AB",
+      "minScore": 5,
+      "creditAwarded": 0.5,
+      "notes": "Half credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "Full credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Biology",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "Full credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Chemistry",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "Full credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C Mechanics",
+      "minScore": 5,
+      "creditAwarded": 0.5,
+      "notes": "Half credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "harvard",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C E&M",
+      "minScore": 5,
+      "creditAwarded": 0.5,
+      "notes": "Half credit toward Advanced Standing only"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus AB",
+      "minScore": 4,
+      "creditAwarded": 1,
+      "notes": "MATH 0090 acceleration credit"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 4,
+      "creditAwarded": 1,
+      "notes": "MATH 0090 acceleration credit"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 5,
+      "creditAwarded": 2,
+      "notes": "MATH 0090 and MATH 0100 acceleration credits"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP English",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "Either Lang or Lit exam"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C Mechanics",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "With requisite Calculus score"
+    },
+    {
+      "targetInstitutionId": "yale",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C E&M",
+      "minScore": 5,
+      "creditAwarded": 1,
+      "notes": "With requisite Calculus score"
+    },
+    {
+      "targetInstitutionId": "columbia",
+      "sourceType": "AP",
+      "sourceExam": "AP Biology",
+      "minScore": 5,
+      "creditAwarded": 6,
+      "notes": "Max 16 points total from AP"
+    },
+    {
+      "targetInstitutionId": "columbia",
+      "sourceType": "AP",
+      "sourceExam": "AP Chemistry",
+      "minScore": 5,
+      "creditAwarded": 6,
+      "notes": "Max 16 points total from AP"
+    },
+    {
+      "targetInstitutionId": "columbia",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 5,
+      "creditAwarded": 4,
+      "notes": "Max 16 points total from AP"
+    },
+    {
+      "targetInstitutionId": "columbia",
+      "sourceType": "IB",
+      "sourceExam": "IB Higher Level (any)",
+      "minScore": 6,
+      "creditAwarded": 6,
+      "notes": "One year credit per HL exam with 6 or 7"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Computer Science A",
+      "minScore": 5,
+      "targetCourseCode": "CIS 1100",
+      "creditAwarded": 1,
+      "notes": "1 course unit"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 5,
+      "targetCourseCode": "MATH 1400",
+      "creditAwarded": 1,
+      "notes": "MATH 1400 for 2024 and earlier; MATH 1300 for 2025+"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C Mechanics",
+      "minScore": 5,
+      "targetCourseCode": "PHYS 0150",
+      "creditAwarded": 1.5,
+      "notes": "1.5 course units"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C E&M",
+      "minScore": 5,
+      "targetCourseCode": "PHYS 0151",
+      "creditAwarded": 1.5,
+      "notes": "1.5 course units"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics 1",
+      "minScore": 5,
+      "targetCourseCode": "PHYS 0101",
+      "creditAwarded": 1.5,
+      "notes": "1.5 course units"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics 2",
+      "minScore": 5,
+      "targetCourseCode": "PHYS 0102",
+      "creditAwarded": 1.5,
+      "notes": "1.5 course units"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Microeconomics",
+      "minScore": 5,
+      "targetCourseCode": "ECON 0100",
+      "creditAwarded": 0,
+      "notes": "Waiver only, no credit"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Macroeconomics",
+      "minScore": 5,
+      "targetCourseCode": "ECON 0200",
+      "creditAwarded": 0,
+      "notes": "Waiver only, no credit"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP French Language",
+      "minScore": 5,
+      "targetCourseCode": "FREN 1000",
+      "creditAwarded": 1,
+      "notes": "Fulfills language requirement"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Spanish Language",
+      "minScore": 5,
+      "targetCourseCode": "SPAN 1000",
+      "creditAwarded": 1,
+      "notes": "Fulfills language requirement"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "AP",
+      "sourceExam": "AP Psychology",
+      "minScore": 5,
+      "targetCourseCode": "PSYC 0001",
+      "creditAwarded": 0,
+      "notes": "Waiver only"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "IB",
+      "sourceExam": "IB Economics HL",
+      "minScore": 6,
+      "targetCourseCode": "ECON 0100/0200",
+      "creditAwarded": 0,
+      "notes": "Waiver for both Micro and Macro"
+    },
+    {
+      "targetInstitutionId": "upenn",
+      "sourceType": "IB",
+      "sourceExam": "IB Physics HL",
+      "minScore": 6,
+      "targetCourseCode": "PHYS 0150/0102",
+      "creditAwarded": 3,
+      "notes": "1.5 c.u. for each course"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus AB",
+      "minScore": 4,
+      "targetCourseCode": "MATH 0090",
+      "creditAwarded": 0,
+      "notes": "Placement notation only - does NOT count toward 30 course graduation requirement"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 4,
+      "targetCourseCode": "MATH 0090/0100",
+      "creditAwarded": 0,
+      "notes": "Placement notation for both - does NOT count toward graduation"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP Biology",
+      "minScore": 4,
+      "targetCourseCode": "BIOL 0200",
+      "creditAwarded": 0,
+      "notes": "Placement notation only"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP Chemistry",
+      "minScore": 4,
+      "targetCourseCode": "CHEM 0100",
+      "creditAwarded": 0,
+      "notes": "Retroactive placement with CHEM 0330 completion"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP Microeconomics + Macroeconomics",
+      "minScore": 4,
+      "targetCourseCode": "ECON 0110",
+      "creditAwarded": 0,
+      "notes": "Both exams required. Notation only."
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP French Language",
+      "minScore": 5,
+      "targetCourseCode": "FREN 0500",
+      "creditAwarded": 0,
+      "notes": "Placement notation only"
+    },
+    {
+      "targetInstitutionId": "brown",
+      "sourceType": "AP",
+      "sourceExam": "AP French Language",
+      "minScore": 4,
+      "targetCourseCode": "FREN 0400",
+      "creditAwarded": 0,
+      "notes": "Placement notation only"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus AB",
+      "minScore": 4,
+      "targetCourseCode": "MATH 3",
+      "creditAwarded": 1,
+      "notes": "Credit on entrance, does NOT count toward 35 graduation credits"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Calculus BC",
+      "minScore": 4,
+      "targetCourseCode": "MATH 3/8",
+      "creditAwarded": 2,
+      "notes": "Credit for Math 3 and 8, does NOT count toward graduation"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Chemistry",
+      "minScore": 4,
+      "targetCourseCode": "CHEM 5",
+      "creditAwarded": 1,
+      "notes": "Credit for Chem 5, exemption for Chem 6, placement into Chem 11"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Computer Science A",
+      "minScore": 4,
+      "targetCourseCode": "CS 1",
+      "creditAwarded": 1,
+      "notes": "Credit on entrance"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Microeconomics",
+      "minScore": 5,
+      "targetCourseCode": "ECON 1",
+      "creditAwarded": 1,
+      "notes": "Score of 5 required for Econ credit"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C Mechanics",
+      "minScore": 4,
+      "targetCourseCode": "PHYS 3",
+      "creditAwarded": 1,
+      "notes": "Credit on entrance"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Physics C E&M",
+      "minScore": 4,
+      "targetCourseCode": "PHYS 4",
+      "creditAwarded": 1,
+      "notes": "Credit on entrance"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "AP",
+      "sourceExam": "AP Statistics",
+      "minScore": 4,
+      "targetCourseCode": "MATH 10",
+      "creditAwarded": 1,
+      "notes": "Credit on entrance"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "IB",
+      "sourceExam": "IB Chemistry HL",
+      "minScore": 6,
+      "targetCourseCode": "CHEM 5",
+      "creditAwarded": 1,
+      "notes": "Same as AP Chemistry"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "IB",
+      "sourceExam": "IB Economics HL",
+      "minScore": 6,
+      "targetCourseCode": "ECON 1",
+      "creditAwarded": 1,
+      "notes": "Credit for Econ 1"
+    },
+    {
+      "targetInstitutionId": "dartmouth",
+      "sourceType": "IB",
+      "sourceExam": "IB Mathematics HL",
+      "minScore": 6,
+      "targetCourseCode": "MATH 3",
+      "creditAwarded": 1,
+      "notes": "Credit for Math 3, placement into Math 8"
+    },
+    {
+      "targetInstitutionId": "cornell",
+      "sourceType": "TRANSFER",
+      "sourceInstitution": "Various",
+      "notes": "Cornell uses TES database for equivalencies. 80% similarity required for equivalency. Max 60 credits transfer (66 for Engineering, 64 for Architecture)."
+    },
+    {
+      "targetInstitutionId": "cornell",
+      "sourceType": "AP",
+      "sourceExam": "Various",
+      "notes": "AP policies vary by college within Cornell. CALS has its own transfer equivalency database. Engineering requires courses to be approximately 80% similar."
+    }
+  ],
+  "metadata": {
+    "source": "Official university websites, registrar pages, and course catalogs",
+    "scrapedAt": "2026-02-01T17:45:00Z",
+    "notes": "AP/IB equivalencies for Ivy League schools. Key insight: Most Ivies give placement credit only - not graduation credit. Harvard requires 4 scores of 5 for Advanced Standing. Brown explicitly does NOT count AP toward 30-course requirement. Dartmouth credit on entrance does NOT count toward 35 graduation credits."
+  }
+}

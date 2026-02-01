@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pa-bucks-county-community-college-1",
+    "name": "Bucks County Community College",
+    "shortName": "Bucks County Community College",
+    "state": "PA",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "PA_COLLEGE_TRANSFER",
+    "sourceOrgId": "1"
+  },
+  {
+    "id": "pa-commonwealth-university-of-pennsylvania-9250",
+    "name": "Commonwealth University of Pennsylvania",
+    "shortName": "Commonwealth University of Pennsylvania",
+    "state": "PA",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "PA_COLLEGE_TRANSFER",
+    "sourceOrgId": "9250"
+  },
+  {
+    "id": "pa-community-college-of-philadelphia-644",
+    "name": "Community College of Philadelphia",
+    "shortName": "Community College of Philadelphia",
+    "state": "PA",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "PA_COLLEGE_TRANSFER",
+    "sourceOrgId": "644"
+  },
+  {
+    "id": "pa-delaware-county-community-college-621",
+    "name": "Delaware County Community College",
+    "shortName": "Delaware County Community College",
+    "state": "PA",
+    "country": "US",
+    "type": "COMMUNITY_COLLEGE",
+    "website": null,
+    "sourceSystem": "PA_COLLEGE_TRANSFER",
+    "sourceOrgId": "621"
+  },
+  {
+    "id": "pa-indiana-university-of-pennsylvania-218",
+    "name": "Indiana University of Pennsylvania",
+    "shortName": "Indiana University of Pennsylvania",
+    "state": "PA",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": null,
+    "sourceSystem": "PA_COLLEGE_TRANSFER",
+    "sourceOrgId": "218"
+  }
+]

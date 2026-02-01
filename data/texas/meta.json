@@ -1,0 +1,106 @@
+{
+  "state": "TX",
+  "generatedAt": "2026-02-01T17:47:36.801Z",
+  "sourceSystem": "UT_AUSTIN_ATE",
+  "targetInstitutionId": "tx-ut-austin",
+  "sendingInstitutionsCount": 16,
+  "queriedCourses": [
+    {
+      "dept": "ENGL",
+      "num": "1301"
+    },
+    {
+      "dept": "ENGL",
+      "num": "1302"
+    },
+    {
+      "dept": "MATH",
+      "num": "1314"
+    },
+    {
+      "dept": "MATH",
+      "num": "2412"
+    },
+    {
+      "dept": "MATH",
+      "num": "2413"
+    },
+    {
+      "dept": "HIST",
+      "num": "1301"
+    },
+    {
+      "dept": "HIST",
+      "num": "1302"
+    },
+    {
+      "dept": "GOVT",
+      "num": "2305"
+    },
+    {
+      "dept": "GOVT",
+      "num": "2306"
+    },
+    {
+      "dept": "ECON",
+      "num": "2301"
+    },
+    {
+      "dept": "ECON",
+      "num": "2302"
+    },
+    {
+      "dept": "PSYC",
+      "num": "2301"
+    },
+    {
+      "dept": "SOCI",
+      "num": "1301"
+    },
+    {
+      "dept": "BIOL",
+      "num": "1406"
+    },
+    {
+      "dept": "BIOL",
+      "num": "1407"
+    },
+    {
+      "dept": "CHEM",
+      "num": "1411"
+    },
+    {
+      "dept": "CHEM",
+      "num": "1412"
+    },
+    {
+      "dept": "PHYS",
+      "num": "2425"
+    },
+    {
+      "dept": "PHYS",
+      "num": "2426"
+    },
+    {
+      "dept": "SPAN",
+      "num": "1411"
+    },
+    {
+      "dept": "SPAN",
+      "num": "1412"
+    },
+    {
+      "dept": "PHIL",
+      "num": "1301"
+    },
+    {
+      "dept": "ARTS",
+      "num": "1301"
+    },
+    {
+      "dept": "COMM",
+      "num": "1315"
+    }
+  ],
+  "note": "Seed dataset: queries a small set of high-frequency Texas common courses from selected Texas institutions against UT Austin ATE. Expand by adding more courses and/or iterating departments/course ranges."
+}

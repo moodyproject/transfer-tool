@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "ucta_1",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENGLISH101",
+    "targetCourseId": "uwmadison__801-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_2",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENGLISH101",
+    "targetCourseId": "uwmadison__801-136",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_3",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG101",
+    "targetCourseId": "uwmadison__801-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_4",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG101",
+    "targetCourseId": "uwmadison__801-136",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_5",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG1130",
+    "targetCourseId": "uwmadison__801-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_6",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG1130",
+    "targetCourseId": "uwmadison__801-136",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_7",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG100",
+    "targetCourseId": "uwmadison__801-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_8",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ENG100",
+    "targetCourseId": "uwmadison__801-136",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_9",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CJ203",
+    "targetCourseId": "uwmadison__801-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_10",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CJ203",
+    "targetCourseId": "uwmadison__801-136",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_11",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL120",
+    "targetCourseId": "uwmadison__809-166",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_12",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHILOS103",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_13",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHILOS103",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_14",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL230",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_15",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL230",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_16",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL121",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_17",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL121",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_18",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__LOG250",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_19",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__LOG250",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_20",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL212",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_21",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHIL212",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_22",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC251",
+    "targetCourseId": "uwmadison__809-103",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_23",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC251",
+    "targetCourseId": "uwmadison__809-159",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_24",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH303",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_25",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCHLGY4430",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_26",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC325",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_27",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC362",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_28",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC230",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_29",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH203",
+    "targetCourseId": "uwmadison__809-188",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_30",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC100",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_31",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH102",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_32",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSY100",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_33",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC202",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_34",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH101",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_35",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSY202",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_36",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC101",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_37",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC1130",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_38",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYC110",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_39",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH211",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_40",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSY205",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_41",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__GEL999",
+    "targetCourseId": "uwmadison__809-199",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_42",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCHLGY2030",
+    "targetCourseId": "uwmadison__809-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_43",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PSYCH104",
+    "targetCourseId": "uwmadison__809-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_44",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL102",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_45",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL102",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_46",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC130",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_47",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC130",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_48",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI210",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_49",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI210",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_50",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__STUD213",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_51",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__STUD213",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_52",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC225",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_53",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC225",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_54",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL224",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_55",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL224",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_56",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC234",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_57",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC234",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_58",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ETHNSTDY1030",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_59",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ETHNSTDY1030",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_60",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI220",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_61",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI220",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_62",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI273",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_63",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCI273",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_64",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC101",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_65",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC101",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_66",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL101",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_67",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOCIOL101",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_68",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC110",
+    "targetCourseId": "uwmadison__809-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_69",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SOC110",
+    "targetCourseId": "uwmadison__809-172",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_70",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__POLS110",
+    "targetCourseId": "uwmadison__809-122",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_71",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__SCI101",
+    "targetCourseId": "uwmadison__809-122",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_72",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__POL101",
+    "targetCourseId": "uwmadison__809-122",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_73",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__POLS104",
+    "targetCourseId": "uwmadison__809-195",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_74",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON201",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_75",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON100",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_76",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECO101",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_77",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON101",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_78",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON1010",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_79",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON110",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_80",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__ECON235",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_81",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS103",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_82",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS121",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_83",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHY121",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_84",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__AST171",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_85",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS105",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_86",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS1350",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_87",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS114",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_88",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__BIOL105",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_89",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__BIOLOGY201",
+    "targetCourseId": "uwmadison__806-114",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_90",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS211",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_91",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS103",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_92",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHY103",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_93",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS120",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_94",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHY120",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_95",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__AST171",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_96",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS105",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_97",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS1350",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_98",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS121",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_99",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS241",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_100",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYS107",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_101",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__PHYSICS140",
+    "targetCourseId": "uwmadison__806-186",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_102",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHEM102",
+    "targetCourseId": "uwmadison__806-134",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_103",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHEM215",
+    "targetCourseId": "uwmadison__806-134",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_104",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHEM189",
+    "targetCourseId": "uwmadison__806-134",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_105",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHEM103",
+    "targetCourseId": "uwmadison__806-134",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_106",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHEM103",
+    "targetCourseId": "uwmadison__806-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_107",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHE204",
+    "targetCourseId": "uwmadison__806-134",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_108",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__CHE204",
+    "targetCourseId": "uwmadison__806-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_109",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__BIO306",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_110",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__BIOL355",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_111",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH112",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_112",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH104",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_113",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MTH151",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_114",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH114",
+    "targetCourseId": "uwmadison__804-197",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_115",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__BIO324",
+    "targetCourseId": "uwmadison__804-198",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_116",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH111",
+    "targetCourseId": "uwmadison__804-198",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_117",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH202",
+    "targetCourseId": "uwmadison__804-198",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_118",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MTH207",
+    "targetCourseId": "uwmadison__804-198",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  },
+  {
+    "id": "ucta_119",
+    "sourceInstitutionId": "wtcs",
+    "targetInstitutionId": "uwmadison",
+    "creditsTransferred": 0,
+    "equivalencyType": "ELECTIVE",
+    "electiveCategory": "UCTA Table 2 (snapshot)",
+    "sourceCourseId": "wtcs__MATH113",
+    "targetCourseId": "uwmadison__804-196",
+    "source": {
+      "type": "OTHER",
+      "name": "UW System/WTCS Universal Credit Transfer Agreement (UCTA) Table 2",
+      "url": "https://www.wisconsin.edu/transfer/download/UCTA_UWS_WTCS-2022Jan12-Final.pdf"
+    }
+  }
+]

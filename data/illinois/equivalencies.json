@@ -1,0 +1,2990 @@
+[
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWT1IweEpNVEV3TVE9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TUE",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVOR0xJMTEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa1ZPUnpFd01RPT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01B",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkVORzEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZSVTVITVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNQQ",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZSVTVITVRBeFFURXc9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TUE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTAxQTEw",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UlU1SFRERXdNdz0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDEwMw",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZSVTVITVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNQQ",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6RU5HMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwRlRrZE1NVFl3PT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01B",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpFTkdMMTYw",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwU1NFVlVNVEF4PT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01B",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWT1IweEpNVEV3TWc9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TVZJ",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVOR0xJMTEwMg",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa1ZPUnpFd01nPT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01WSQ",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkVORzEwMg",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZSVTVITVRRMT0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNVkk",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTQ1",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZSVTVITVRRMVFURXo9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TVZJ",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RU5HMTQ1QTEz",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UlU1SFRESXdNdz0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNVkk",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDIwMw",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UlU1SFRESXdOQT0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNVkk",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6RU5HTDIwNA",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZSVTVITVRBeT0-Y291cnNlLWFXd3RhV0ZwT2pwRE1Ua3dNVkk",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6RU5HMTAy",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwRlRrZE1NVFl4PT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01WSQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpFTkdMMTYx",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRFRVNHhNVEU9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TVZJ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDTU4xMTE",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRFRVNHhNVEU9PmNvdXJzZS1hV3d0YVdGcE9qcERNVGt3TVZJ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDTU4xMTE",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwU1NFVlVNVEF5PT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01WSQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTAy",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwU1NFVlVNVEExPT5jb3Vyc2UtYVd3dGFXRnBPanBETVRrd01WSQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpSSEVUMTA1",
+    "targetCourseId": "course-aWwtaWFpOjpDMTkwMVI",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C1901R"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2xOUVJVVkRNVEV3TUE9PmNvdXJzZS1hV3d0YVdGcE9qcERNamt3TUE",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNQRUVDMTEwMA",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2xOUVJVVkRNVEV3TUNoUFRreEpUa1VwPT5jb3Vyc2UtYVd3dGFXRnBPanBETWprd01B",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNQRUVDMTEwMChPTkxJTkUp",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPbE5RUlRFd01RPT5jb3Vyc2UtYVd3dGFXRnBPanBETWprd01B",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OlNQRTEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRMDlOTVRFdz0-Y291cnNlLWFXd3RhV0ZwT2pwRE1qa3dNQQ",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q09NMTEw",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRMDlOTVRFd1FUQXg9PmNvdXJzZS1hV3d0YVdGcE9qcERNamt3TUE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q09NMTEwQTAx",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UTA5TlV6RXdNQT0-Y291cnNlLWFXd3RhV0ZwT2pwRE1qa3dNQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q09NUzEwMA",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRMDlOTVRBej0-Y291cnNlLWFXd3RhV0ZwT2pwRE1qa3dNQQ",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q09NMTAz",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRMDlOTVRBelQwNU1TVTVGPT5jb3Vyc2UtYVd3dGFXRnBPanBETWprd01B",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q09NMTAzT05MSU5F",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwRFQwMU5NVEF3PT5jb3Vyc2UtYVd3dGFXRnBPanBETWprd01B",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpDT01NMTAw",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwQlRFVkRNVEUxPT5jb3Vyc2UtYVd3dGFXRnBPanBETWprd01B",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBTEVDMTE1",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRFRVNHhNREU9PmNvdXJzZS1hV3d0YVdGcE9qcERNamt3TUE",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDTU4xMDE",
+    "targetCourseId": "course-aWwtaWFpOjpDMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=C2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3lNak14PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHg",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMx",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RJd01BPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHg",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMA",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVUZVTVRRMT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB4",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ1",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VFVGVVNESXlPUT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB4",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIyOQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRJND0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB4",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTI4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwTlFWUklNVGd3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHg",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTgw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwTlFWUklNakl3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHg",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjIw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0x",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-1"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3lNak15PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHk",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMy",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RJd01RPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHk",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVUZVTVRRMj0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB5",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ2",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VFVGVVNESXpNQT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB5",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIzMA",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRJNT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB5",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTI5",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwTlFWUklNVGd4PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHk",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTgx",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwTlFWUklNak14PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHk",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjMx",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0y",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-2"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3lNak16PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHo",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMjMz",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RJd01nPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHo",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIwMg",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVUZVTVRRMz0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB6",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTQ3",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VFVGVVNESXpNZz0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB6",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIzMg",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTWpJND0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzB6",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMjI4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwTlFWUklNakV3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHo",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMjEw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwTlFWUklNalF4PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMHo",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjQx",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC0z",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-3"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3lNVE0wPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMUM",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgyMTM0",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RFek5BPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMUM",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDEzNA",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VFVGVVNESXhNUT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzFD",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDIxMQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRRej0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNQzFD",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTQz",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwTlFWUklNVFkxPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMUM",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpNQVRIMTY1",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwTlFWUklNak0wPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01DMUM",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQVRIMjM0",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMC1C",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1900-B"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3hNakl3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01R",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxMjIw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VFVGVVNERXdNUT0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNUQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6TUFUSDEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3hOak0xPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxNjM1",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2xCVFdVTklNakk0TUE9PmNvdXJzZS1hV3d0YVdGcE9qcE5NVGt3TWc",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlBTWUNIMjI4MA",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2xOUFEwbFBNakl3TlE9PmNvdXJzZS1hV3d0YVdGcE9qcE5NVGt3TWc",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OlNPQ0lPMjIwNQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RFMk5RPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDE2NQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RJeU5RPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDIyNQ",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZSVU5QTVRNND0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNZw",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6RUNPMTM4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVWRVTVRBdz0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNZw",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUdUMTAw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZVRk5aTVRNND0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNZw",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6UFNZMTM4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRBND0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNZw",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTA4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRZdz0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dNZw",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTYw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRlVGTlpNamd3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpFUFNZMjgw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwUVUxbERNak0xPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpQU1lDMjM1",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwVFQwTXlPREE9PmNvdXJzZS1hV3d0YVdGcE9qcE5NVGt3TWc",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpTT0MyODA",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwVFZFRlVNVEF3PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd01n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpTVEFUMTAw",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2sxQlZFZ3hNakU0PT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd05B",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6Ok1BVEgxMjE4",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwNA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPazFVU0RFd01nPT5jb3Vyc2UtYVd3dGFXRnBPanBOTVRrd05B",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6Ok1USDEwMg",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwNA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVUZVTVRFej0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dOQQ",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTEz",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwNA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZUVUZVTVRFelFUQXg9PmNvdXJzZS1hV3d0YVdGcE9qcE5NVGt3TkE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6TUFUMTEzQTAx",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwNA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZUVUZVTVRBMz0-Y291cnNlLWFXd3RhV0ZwT2pwTk1Ua3dOQQ",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6TUFUMTA3",
+    "targetCourseId": "course-aWwtaWFpOjpNMTkwNA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=M1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFd01RPT5jb3Vyc2UtYVd3dGFXRnBPanBNTVRrd01B",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UWtsUFV6RXdNdz0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dNQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwMw",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tKSlQweFBNVEV3TUE9PmNvdXJzZS1hV3d0YVdGcE9qcE1NVGt3TUV3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTEwMA",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFeE1BPT5jb3Vyc2UtYVd3dGFXRnBPanBNTVRrd01Fdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExMA",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRbE5ETVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dNRXc",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRbE5ETVRBeFFUQXg9PmNvdXJzZS1hV3d0YVdGcE9qcE1NVGt3TUV3",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTAxQTAx",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UWtsUFV6RXdOUT0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dNRXc",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwNQ",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 1,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRa2xQTVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dNRXc",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwMEw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1900L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UWtsUFV6RXdPUT0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dOQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzEwOQ",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRa2xQTVRBMT0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dORXc",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTA1",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNEw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1904L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFd013PT5jb3Vyc2UtYVd3dGFXRnBPanBNTVRrd05R",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwMw",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1905"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwSlFqRXdOUT0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dOUQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpJQjEwNQ",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1905"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tKSlQweFBNVEV4TUE9PmNvdXJzZS1hV3d0YVdGcE9qcE1NVGt3TlV3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTExMA",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNUw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1905L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFd05BPT5jb3Vyc2UtYVd3dGFXRnBPanBNTVRrd05Vdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzEwNA",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNUw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1905L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRa2xQTVRBMD0-Y291cnNlLWFXd3RhV0ZwT2pwTU1Ua3dOVXc",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTA0",
+    "targetCourseId": "course-aWwtaWFpOjpMMTkwNUw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=L1905L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRMGhGTVRFdz0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNZw",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTEw",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UTBoRlRURXhNQT0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNZw",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTExMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UTBoRlRUSXhNQT0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNZw",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTIxMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRFNFVk5NVEF4PT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd01n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDSEVNMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwRFNFVk5NVEF5SmpFd013PT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd01n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpDSEVNMTAyJjEwMw",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tOSVJVMUpNVEl4TVE9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3TWt3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkNIRU1JMTIxMQ",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tOSVJVMUpNVFUxTVE9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3TWt3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkNIRU1JMTU1MQ",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa05JVFRFd01BPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd01rdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTEwMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa05JVFRFeE1BPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd01rdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTExMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa05JVFRFeU1RPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd01rdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkNITTEyMQ",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRMGhGTVRFeT0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTEy",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 1,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRMGhGTVRRdz0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Q0hFMTQw",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UTBoRlRURXhNUT0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTExMQ",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 1,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UTBoRlRUSXhNZz0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Q0hFTTIxMg",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 1,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRMGhGTVRBdz0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTAw",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRMGhGTVRBMj0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTA2",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRMGhGTVRReD0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dNa3c",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6Q0hFMTQx",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwRFNFVk5NVEl5SmtOSVJVMHhNak09PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3TWt3",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpDSEVNMTIyJkNIRU0xMjM",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwMkw",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1902L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWQlVsUklNVEV5TUE9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3Tmc",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0ZUVkRFd01BPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05n",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDEwMA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82VUVoWlV6RTJNZz0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dOZw",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6UEhZUzE2Mg",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwQlUxUlNNVEF3PT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBU1RSMTAw",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwQlUxUlNNVEl4PT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05n",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpBU1RSMTIx",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNg",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWQlVsUklNVEV5TWc9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3Tmt3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyMg",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWQlVsUklNVEV5TkE9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3Tmt3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyNA",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tWQlVsUklNVEV5Tmc9PmNvdXJzZS1hV3d0YVdGcE9qcFFNVGt3Tmt3",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkVBUlRIMTEyNg",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0ZUVkRFeE1nPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05rdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDExMg",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0ZUVkRFeE5RPT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05rdw",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFTVDExNQ",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRVk5VTVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dOa3c",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QVNUMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRVk5VTVRBeT0-Y291cnNlLWFXd3RhV0ZwT2pwUU1Ua3dOa3c",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QVNUMTAy",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwUVNGbFRNVEV5PT5jb3Vyc2UtYVd3dGFXRnBPanBRTVRrd05rdw",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpQSFlTMTEy",
+    "targetCourseId": "course-aWwtaWFpOjpQMTkwNkw",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=P1906L"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2toSlUxUlBNVEV6TUE9PmNvdXJzZS1hV3d0YVdGcE9qcFRNamt3TUE",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMTEzMA",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa2hUVkRFeE1RPT5jb3Vyc2UtYVd3dGFXRnBPanBUTWprd01B",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDExMQ",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82U0VsVFZESTJNQT0-Y291cnNlLWFXd3RhV0ZwT2pwVE1qa3dNQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6SElTVDI2MA",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZTRWxUTVRBMD0-Y291cnNlLWFXd3RhV0ZwT2pwVE1qa3dNQQ",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTA0",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwSVNWTlVNVEF6PT5jb3Vyc2UtYVd3dGFXRnBPanBUTWprd01B",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpISVNUMTAz",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMA",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2900"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2toSlUxUlBNVEUwTUE9PmNvdXJzZS1hV3d0YVdGcE9qcFRNamt3TVE",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMTE0MA",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2toSlUxUlBNakkyTUE9PmNvdXJzZS1hV3d0YVdGcE9qcFRNamt3TVE",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkhJU1RPMjI2MA",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa2hUVkRFeE1nPT5jb3Vyc2UtYVd3dGFXRnBPanBUTWprd01R",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDExMg",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82U0VsVFZESTJNUT0-Y291cnNlLWFXd3RhV0ZwT2pwVE1qa3dNUQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6SElTVDI2MQ",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZTRWxUTVRBMT0-Y291cnNlLWFXd3RhV0ZwT2pwVE1qa3dNUQ",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTA1",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwSVNWTlVNVEEwPT5jb3Vyc2UtYVd3dGFXRnBPanBUTWprd01R",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpISVNUMTA0",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2901"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa2hUVkRFME1RPT5jb3Vyc2UtYVd3dGFXRnBPanBUTWprd01n",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkhTVDE0MQ",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZTRWxUTVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwVE1qa3dNZw",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6SElTMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpTMjkwMg",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listGECCCourses.aspx?courses=S2902"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tKSlQweFBNVEUxTVE9PmNvdXJzZS1hV3d0YVdGcE9qcENTVTg1TVRB",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTE1MQ",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tKSlQweFBNVEUxTWc9PmNvdXJzZS1hV3d0YVdGcE9qcENTVTg1TVRB",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkJJT0xPMTE1Mg",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFeE5RPT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExNQ",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0pKVHpFeE5nPT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkJJTzExNg",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRbE5ETVRrMj0-Y291cnNlLWFXd3RhV0ZwT2pwQ1NVODVNVEE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTk2",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRbE5ETVRrMz0-Y291cnNlLWFXd3RhV0ZwT2pwQ1NVODVNVEE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QlNDMTk3",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UWtsUFV6SXdPQ1l5TVRBPT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzIwOCYyMTA",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UWtsUFV6SXdPU1l5TVRFPT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QklPUzIwOSYyMTE",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRa2xQTVRReD0-Y291cnNlLWFXd3RhV0ZwT2pwQ1NVODVNVEE",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTQx",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRa2xQTVRReT0-Y291cnNlLWFXd3RhV0ZwT2pwQ1NVODVNVEE",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QklPMTQy",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwQ1NVOVRNVEV3PT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpCSU9TMTEw",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwQ1NVOVRNVEl3PT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpCSU9TMTIw",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwSlFqRTFNQzh4TlRFPT5jb3Vyc2UtYVd3dGFXRnBPanBDU1U4NU1UQQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpJQjE1MC8xNTE",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxMWNtSmhibUV0WTJoaGJYQmhhV2R1T2pwTlEwSXhOVEF2TVRVeD0-Y291cnNlLWFXd3RhV0ZwT2pwQ1NVODVNVEE",
+    "sourceInstitutionId": "il-university-of-illinois-at-urbana-champaign",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC11cmJhbmEtY2hhbXBhaWduOjpNQ0IxNTAvMTUx",
+    "targetCourseId": "course-aWwtaWFpOjpCSU85MTA",
+    "creditsTransferred": 5,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BIO910"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tGRFEwOVZNakUwTUE9PmNvdXJzZS1hV3d0YVdGcE9qcENWVk01TURN",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkFDQ09VMjE0MA",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0ZEUXpFd01RPT5jb3Vyc2UtYVd3dGFXRnBPanBDVlZNNU1ETQ",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFDQzEwMQ",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRVU5ETVRNeD0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRE0",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QUNDMTMx",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UVVORFdUSXdOZz0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRE0",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNg",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UVVORFdUSXdOZz0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRE0",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNg",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRVU5ETVRBeD0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRE0",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QUNDMTAx",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwQlExUkhNakV3PT5jb3Vyc2UtYVd3dGFXRnBPanBDVlZNNU1ETQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpBQ1RHMjEw",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDM",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS903"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OmNvdXJzZS1hV3d0WTI5c2JHVm5aUzF2Wmkxa2RYQmhaMlU2T2tGRFEwOVZNakUxTUE9PmNvdXJzZS1hV3d0YVdGcE9qcENWVk01TURR",
+    "sourceInstitutionId": "il-college-of-dupage",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtY29sbGVnZS1vZi1kdXBhZ2U6OkFDQ09VMjE1MA",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 4,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaGFycGVyLWNvbGxlZ2U6OmNvdXJzZS1hV3d0YUdGeWNHVnlMV052Ykd4bFoyVTZPa0ZEUXpFd01nPT5jb3Vyc2UtYVd3dGFXRnBPanBDVlZNNU1EUQ",
+    "sourceInstitutionId": "il-harper-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaGFycGVyLWNvbGxlZ2U6OkFDQzEwMg",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RhV3hzYVc1dmFYTXRjM1JoZEdVdGRXNXBkbVZ5YzJsMGVUbzZRVU5ETVRNeT0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRFE",
+    "sourceInstitutionId": "il-illinois-state-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtaWxsaW5vaXMtc3RhdGUtdW5pdmVyc2l0eTo6QUNDMTMy",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UVVORFdUSXdOdz0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRFE",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNw",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6Y291cnNlLWFXd3RibTl5ZEdobGNtNHRhV3hzYVc1dmFYTXRkVzVwZG1WeWMybDBlVG82UVVORFdUSXdOdz0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRFE",
+    "sourceInstitutionId": "il-northern-illinois-university",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtbm9ydGhlcm4taWxsaW5vaXMtdW5pdmVyc2l0eTo6QUNDWTIwNw",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtcGFya2xhbmQtY29sbGVnZTo6Y291cnNlLWFXd3RjR0Z5YTJ4aGJtUXRZMjlzYkdWblpUbzZRVU5ETVRBeT0-Y291cnNlLWFXd3RhV0ZwT2pwQ1ZWTTVNRFE",
+    "sourceInstitutionId": "il-parkland-college",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtcGFya2xhbmQtY29sbGVnZTo6QUNDMTAy",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  },
+  {
+    "id": "eq-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpjb3Vyc2UtYVd3dGRXNXBkbVZ5YzJsMGVTMXZaaTFwYkd4cGJtOXBjeTFoZEMxamFHbGpZV2R2T2pwQlExUkhNakV4PT5jb3Vyc2UtYVd3dGFXRnBPanBDVlZNNU1EUQ",
+    "sourceInstitutionId": "il-university-of-illinois-at-chicago",
+    "targetInstitutionId": "il-iai",
+    "sourceCourseId": "course-aWwtdW5pdmVyc2l0eS1vZi1pbGxpbm9pcy1hdC1jaGljYWdvOjpBQ1RHMjEx",
+    "targetCourseId": "course-aWwtaWFpOjpCVVM5MDQ",
+    "creditsTransferred": 3,
+    "equivalencyType": "EXACT",
+    "electiveCategory": null,
+    "source": {
+      "type": "OTHER",
+      "name": "Illinois Articulation Initiative (IAI) / iManage (iTransfer.org)",
+      "url": "https://imanage.itransfer.org/OUCampusIAI/courses/listMajorCourses.aspx?courses=BUS904"
+    },
+    "notes": null,
+    "effectiveFrom": null,
+    "effectiveUntil": null
+  }
+]

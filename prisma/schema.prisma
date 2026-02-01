@@ -1,0 +1,256 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================
+// ENUMS
+// ============================================
+
+enum InstitutionType {
+  COMMUNITY_COLLEGE
+  STATE_UNIVERSITY
+  PRIVATE_UNIVERSITY
+  TECHNICAL_COLLEGE
+  FOR_PROFIT
+  OTHER
+}
+
+enum CourseLevel {
+  REMEDIAL
+  LOWER_DIVISION
+  UPPER_DIVISION
+  GRADUATE
+  PROFESSIONAL
+}
+
+enum EquivalencyType {
+  EXACT
+  PARTIAL
+  ELECTIVE
+  CONDITIONAL
+  SERIES
+  NO_CREDIT
+}
+
+enum SourceType {
+  ASSIST
+  MANUAL
+  CSV_IMPORT
+  API
+  OTHER
+}
+
+enum PlanStatus {
+  DRAFT
+  ACTIVE
+  ARCHIVED
+}
+
+enum PlanItemType {
+  SOURCE_COURSE // a course taken / planned at the source institution
+  TARGET_COURSE // a requirement / course at the target institution
+  NOTE
+}
+
+// ============================================
+// MODELS
+// ============================================
+
+model Institution {
+  id        String          @id @default(cuid())
+  name      String
+  shortName String?
+  ipedsCode String?         @unique
+  ceebCode  String?
+  state     String?
+  country   String          @default("US")
+  type      InstitutionType @default(OTHER)
+  website   String?
+  isActive  Boolean         @default(true)
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+
+  // Relations
+  courses               Course[]
+  sourcePlans           Plan[]        @relation("PlanSourceInstitution")
+  targetPlans           Plan[]        @relation("PlanTargetInstitution")
+  outgoingEquivalencies Equivalency[] @relation("EquivalencySourceInstitution")
+  incomingEquivalencies Equivalency[] @relation("EquivalencyTargetInstitution")
+
+  @@index([name])
+  @@index([state])
+  @@index([type])
+  @@map("institutions")
+}
+
+model Course {
+  id             String    @id @default(cuid())
+  institutionId  String
+  code           String
+  title          String
+  description    String?
+  credits        Decimal   @db.Decimal(4, 2)
+  minCredits     Decimal?  @db.Decimal(4, 2)
+  maxCredits     Decimal?  @db.Decimal(4, 2)
+  department     String?
+  level          CourseLevel?
+  isActive       Boolean   @default(true)
+  effectiveFrom  DateTime?
+  effectiveUntil DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  // Relations
+  institution       Institution   @relation(fields: [institutionId], references: [id], onDelete: Restrict)
+  outgoingTransfers Equivalency[] @relation("EquivalencySourceCourse")
+  incomingTransfers Equivalency[] @relation("EquivalencyTargetCourse")
+  planItems         PlanItem[]
+
+  @@unique([institutionId, code])
+  @@index([institutionId])
+  @@index([code])
+  @@index([department])
+  @@index([title])
+  @@map("courses")
+}
+
+model Source {
+  id        String     @id @default(cuid())
+  type      SourceType @default(OTHER)
+  name      String?
+  url       String?
+  notes     String?
+  createdAt DateTime   @default(now())
+
+  equivalencies Equivalency[]
+
+  @@index([type])
+  @@index([name])
+  @@map("sources")
+}
+
+model Equivalency {
+  id String @id @default(cuid())
+
+  // Denormalized institution pointers (useful when targetCourseId is null for electives)
+  sourceInstitutionId String
+  targetInstitutionId String
+
+  sourceCourseId String
+  targetCourseId String?
+
+  // Credit info
+  creditsTransferred Decimal         @db.Decimal(4, 2)
+  equivalencyType    EquivalencyType
+  electiveCategory   String?
+
+  // Provenance
+  sourceId String?
+
+  // Metadata
+  minimumGrade   String?  @default("D")
+  notes          String?
+  isVerified     Boolean  @default(false)
+  verifiedDate   DateTime?
+  verifiedBy     String?
+  effectiveFrom  DateTime?
+  effectiveUntil DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  // Relations
+  sourceInstitution Institution @relation("EquivalencySourceInstitution", fields: [sourceInstitutionId], references: [id], onDelete: Restrict)
+  targetInstitution Institution @relation("EquivalencyTargetInstitution", fields: [targetInstitutionId], references: [id], onDelete: Restrict)
+
+  sourceCourse Course  @relation("EquivalencySourceCourse", fields: [sourceCourseId], references: [id], onDelete: Cascade)
+  targetCourse Course? @relation("EquivalencyTargetCourse", fields: [targetCourseId], references: [id], onDelete: SetNull)
+
+  source Source? @relation(fields: [sourceId], references: [id], onDelete: SetNull)
+
+  @@index([sourceInstitutionId])
+  @@index([targetInstitutionId])
+  @@index([sourceCourseId])
+  @@index([targetCourseId])
+  @@index([equivalencyType])
+  @@index([sourceId])
+  @@unique([sourceCourseId, targetInstitutionId, targetCourseId, equivalencyType])
+  @@map("equivalencies")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  plans Plan[]
+
+  @@map("users")
+}
+
+model Plan {
+  id String @id @default(cuid())
+
+  userId String
+
+  name   String
+  status PlanStatus @default(DRAFT)
+
+  // The student's plan generally maps from a source institution to a target institution
+  sourceInstitutionId String
+  targetInstitutionId String
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user              User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sourceInstitution Institution @relation("PlanSourceInstitution", fields: [sourceInstitutionId], references: [id], onDelete: Restrict)
+  targetInstitution Institution @relation("PlanTargetInstitution", fields: [targetInstitutionId], references: [id], onDelete: Restrict)
+
+  items PlanItem[]
+
+  @@index([userId])
+  @@index([sourceInstitutionId])
+  @@index([targetInstitutionId])
+  @@index([status])
+  @@map("plans")
+}
+
+model PlanItem {
+  id String @id @default(cuid())
+
+  planId String
+  type   PlanItemType
+
+  // Optional link to a known course. (Notes can be freeform.)
+  courseId String?
+
+  // For ordering in UI
+  sortOrder Int @default(0)
+
+  // Optional freeform fields (useful when the course isn't in the catalog yet)
+  titleOverride   String?
+  creditsOverride Decimal? @db.Decimal(4, 2)
+  note            String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  plan   Plan    @relation(fields: [planId], references: [id], onDelete: Cascade)
+  course Course? @relation(fields: [courseId], references: [id], onDelete: SetNull)
+
+  @@index([planId])
+  @@index([courseId])
+  @@index([type])
+  @@unique([planId, sortOrder])
+  @@map("plan_items")
+}

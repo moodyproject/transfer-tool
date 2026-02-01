@@ -1,0 +1,155 @@
+[
+  {
+    "id": "wi-blackhawk",
+    "name": "Blackhawk Tech Col",
+    "shortName": "Blackhawk",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004951"
+  },
+  {
+    "id": "wi-chippewa-valley",
+    "name": "Chippewa Valley Tech Col",
+    "shortName": "CVTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004954"
+  },
+  {
+    "id": "wi-fox-valley",
+    "name": "Fox Valley Tech Col",
+    "shortName": "FVTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004957"
+  },
+  {
+    "id": "wi-gateway-tech",
+    "name": "Gateway Tech Col",
+    "shortName": "Gateway",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004958"
+  },
+  {
+    "id": "wi-lakeshore-tech",
+    "name": "Lakeshore Tech College",
+    "shortName": "LTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004959"
+  },
+  {
+    "id": "wi-madison-college",
+    "name": "Madison Area Tech Col (MATC)",
+    "shortName": "Madison College",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004960"
+  },
+  {
+    "id": "wi-milwaukee-area-tech",
+    "name": "Milwaukee Area Tech Col",
+    "shortName": "MATC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004963"
+  },
+  {
+    "id": "wi-moraine-park",
+    "name": "Moraine Park Tech Col",
+    "shortName": "MPTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004965"
+  },
+  {
+    "id": "wi-northcentral-tech",
+    "name": "Northcentral Tech Col",
+    "shortName": "NTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004968"
+  },
+  {
+    "id": "wi-northeast-wisc-tech",
+    "name": "Northeast Wisc Tech Col",
+    "shortName": "NWTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004969"
+  },
+  {
+    "id": "wi-midstate-tech",
+    "name": "Mid-State Tech Col",
+    "shortName": "MSTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004962"
+  },
+  {
+    "id": "wi-waukesha-county-tech",
+    "name": "Waukesha County Tech Col",
+    "shortName": "WCTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004997"
+  },
+  {
+    "id": "wi-western-tech",
+    "name": "Western Tech Col",
+    "shortName": "WTC",
+    "state": "WI",
+    "country": "US",
+    "type": "TECHNICAL_COLLEGE",
+    "website": null,
+    "sourceSystem": "UWM_TED",
+    "sourceOrgId": "0004998"
+  },
+  {
+    "id": "wi-uwm",
+    "name": "University of Wisconsin–Milwaukee",
+    "shortName": "UWM",
+    "state": "WI",
+    "country": "US",
+    "type": "STATE_UNIVERSITY",
+    "website": "https://uwm.edu",
+    "sourceSystem": "UWM_TED"
+  }
+]
